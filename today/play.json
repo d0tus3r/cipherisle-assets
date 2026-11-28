@@ -1,24 +1,24 @@
 {
- "date": "2026-11-27",
+ "date": "2026-11-28",
  "feeds": {
   "quote": {
    "title": "Quote of the Day",
-   "cipher": "KJ KM D HXXP ULSLPN KR MXSL EDMLM YXU D SDR JX DIIVN BKSMLVY JX EKGKV DYYDKUM DRP IFQVKE QFMKRLMM; DRP NLJ, KR JBKM MJDJL XY VKYL JXX, CBDJ QLJCKZJ DSQKJKXR DRP EDVFSRN, KJ KM BDUPVN MDYL JX QL BXRLMJ.",
-   "text": "It is a good remedy in some cases for a man to apply himself to civil affairs and public business; and yet, in this state of life too, what betwixt ambition and calumny, it is hardly safe to be honest.",
-   "credit": "Lucius Annaeus Seneca",
+   "cipher": "WRXVFSR AUNBRTE LFAU AWIR BFHJTFSFAN, DQY HVYRBAN; DQY AUDA DTT HFYYTR AUFQMB KRALRRQ OFWAIR DQY OFSR DWR FQYFEERWRQA IQAV AURR.",
+   "text": "Rejoice thyself with true simplicity, and modesty; and that all middle things between virtue and vice are indifferent unto thee.",
+   "credit": "Marcus Aurelius",
    "hint": [
-    "K",
-    "I"
+    "R",
+    "E"
    ]
   },
   "verse": {
    "title": "Verse of the Day",
-   "cipher": "VI UPI NEI GQREN AB NEI JAPGZ. U WQNV NEUN QO OIN AL UL EQGG WULLAN XI EQZ.",
-   "text": "Ye are the light of the world. A city that is set on an hill cannot be hid.",
-   "credit": "Matthew 5:14",
+   "cipher": "RYH, EVKJBV Q SHWX EVMKJBV EVY LHWWYR KG EVY NVHUKS KG UYHEV, Q SQWW GYHM FK YLQW: GKM EVKJ HME SQEV PY; EVR MKU HFU EVR NEHGG EVYR IKPGKME PY.",
+   "text": "Yea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy rod and thy staff they comfort me.",
+   "credit": "Psalm 23:4",
    "hint": [
-    "N",
-    "T"
+    "V",
+    "H"
    ]
   }
  },
@@ -26,45 +26,45 @@
   {
    "name": "word",
    "title": "Forgotten word of the day",
-   "big": "sparhawk",
+   "big": "debatement",
    "sub": "noun",
    "prompt": "What does it mean?",
    "options": [
-    "Indifference.",
-    "A speaking to another; an address.",
-    "The sparrow hawk.",
-    "Penuriousness."
+    "Controversy; deliberation; debate.",
+    "The quality or state of being renewable.",
+    "A separator.",
+    "The atmosphere."
    ],
-   "answer": 2,
-   "note": "The sparrow hawk."
+   "answer": 0,
+   "note": "Controversy; deliberation; debate."
   },
   {
    "name": "fact",
    "title": "Fact of the day",
-   "big": "Who painted Whistler's Mother?",
+   "big": "In what year did the Battle of the Boyne take place?",
    "options": [
-    "Gustave Courbet",
-    "James McNeill Whistler",
-    "Francisco Goya",
-    "Edouard Manet"
+    "1690",
+    "1682",
+    "1710",
+    "1692"
    ],
-   "answer": 1,
-   "note": "Whistler's Mother was painted by James McNeill Whistler in 1871."
+   "answer": 0,
+   "note": "The Battle of the Boyne took place in 1690."
   },
   {
    "name": "history",
    "title": "Today in history",
-   "big": "November 27",
-   "sub": "Born on this day: Bruce Lee, Hong Kong-American martial artist and actor",
+   "big": "November 28",
+   "sub": "Born on this day: Friedrich Engels, German philosopher, sociologist and economist",
    "prompt": "What year was it?",
    "options": [
-    "1937",
-    "1938",
-    "1939",
-    "1940"
+    "1790",
+    "1820",
+    "1830",
+    "1835"
    ],
-   "answer": 3,
-   "note": "November 27, 1940"
+   "answer": 1,
+   "note": "November 28, 1820"
   }
  ]
 }
