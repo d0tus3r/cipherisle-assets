@@ -1,24 +1,24 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "feeds": {
   "quote": {
    "title": "Quote of the Day",
-   "cipher": "WRXVFSR AUNBRTE LFAU AWIR BFHJTFSFAN, DQY HVYRBAN; DQY AUDA DTT HFYYTR AUFQMB KRALRRQ OFWAIR DQY OFSR DWR FQYFEERWRQA IQAV AURR.",
-   "text": "Rejoice thyself with true simplicity, and modesty; and that all middle things between virtue and vice are indifferent unto thee.",
-   "credit": "Marcus Aurelius",
+   "cipher": "OWTQ ZTD IVKMA BVTQGQCFA JK OAXX TJ QWTQ T LTD JWKCXF DAMAV EA JTQGJNGAF, JWKCXF DAMAV AMAD ADQAVQTGD QWA WKIA KN LTPGDB TDH TFASCTQA VAQCVD NKV OWTQ WA WTJ VAZAGMAF?",
+   "text": "What can prove gratitude so well as that a man should never be satisfied, should never even entertain the hope of making any adequate return for what he has received?",
+   "credit": "Lucius Annaeus Seneca",
    "hint": [
-    "R",
+    "A",
     "E"
    ]
   },
   "verse": {
    "title": "Verse of the Day",
-   "cipher": "RYH, EVKJBV Q SHWX EVMKJBV EVY LHWWYR KG EVY NVHUKS KG UYHEV, Q SQWW GYHM FK YLQW: GKM EVKJ HME SQEV PY; EVR MKU HFU EVR NEHGG EVYR IKPGKME PY.",
-   "text": "Yea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy rod and thy staff they comfort me.",
-   "credit": "Psalm 23:4",
+   "cipher": "C DX JTA YCKA, OA DPA JTA LPDKBTAI: TA JTDJ DLCFAJT CK XA, DKF C CK TCX, JTA IDXA LPCKEAJT NHPJT XMBT NPMCJ: NHP VCJTHMJ XA OA BDK FH KHJTCKE.",
+   "text": "I am the vine, ye are the branches: He that abideth in me, and I in him, the same bringeth forth much fruit: for without me ye can do nothing.",
+   "credit": "John 15:5",
    "hint": [
-    "E",
-    "T"
+    "A",
+    "E"
    ]
   }
  },
@@ -26,45 +26,45 @@
   {
    "name": "word",
    "title": "Forgotten word of the day",
-   "big": "debatement",
+   "big": "strond",
    "sub": "noun",
    "prompt": "What does it mean?",
    "options": [
-    "Controversy; deliberation; debate.",
-    "The quality or state of being renewable.",
-    "A separator.",
-    "The atmosphere."
+    "Strand; beach.",
+    "The missel thrush.",
+    "A chorister boy.",
+    "An opening in a wall in a coal mine."
    ],
    "answer": 0,
-   "note": "Controversy; deliberation; debate."
+   "note": "Strand; beach."
   },
   {
    "name": "fact",
    "title": "Fact of the day",
-   "big": "In what year did the Battle of the Boyne take place?",
+   "big": "Which element has the chemical symbol Mg?",
    "options": [
-    "1690",
-    "1682",
-    "1710",
-    "1692"
+    "aluminum",
+    "magnesium",
+    "phosphorus",
+    "sodium"
    ],
-   "answer": 0,
-   "note": "The Battle of the Boyne took place in 1690."
+   "answer": 1,
+   "note": "The chemical symbol for magnesium is Mg, and its atomic number is 12."
   },
   {
    "name": "history",
    "title": "Today in history",
-   "big": "November 28",
-   "sub": "Born on this day: Friedrich Engels, German philosopher, sociologist and economist",
+   "big": "November 29",
+   "sub": "Born on this day: Louisa May Alcott, American novelist",
    "prompt": "What year was it?",
    "options": [
-    "1790",
-    "1820",
-    "1830",
-    "1835"
+    "1817",
+    "1827",
+    "1832",
+    "1837"
    ],
-   "answer": 1,
-   "note": "November 28, 1820"
+   "answer": 2,
+   "note": "November 29, 1832"
   }
  ]
 }
