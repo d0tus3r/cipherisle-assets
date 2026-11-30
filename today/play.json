@@ -1,11 +1,11 @@
 {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "feeds": {
   "quote": {
    "title": "Quote of the Day",
-   "cipher": "OWTQ ZTD IVKMA BVTQGQCFA JK OAXX TJ QWTQ T LTD JWKCXF DAMAV EA JTQGJNGAF, JWKCXF DAMAV AMAD ADQAVQTGD QWA WKIA KN LTPGDB TDH TFASCTQA VAQCVD NKV OWTQ WA WTJ VAZAGMAF?",
-   "text": "What can prove gratitude so well as that a man should never be satisfied, should never even entertain the hope of making any adequate return for what he has received?",
-   "credit": "Lucius Annaeus Seneca",
+   "cipher": "VQEABWA OVG JDD UORHLE JBA BAZABBAT UV UOA VHA RHUADDRLAHKA VZ UORE QARHL; OVG JDD UORHLE JKU VH VHA RYFPDEA; OVG JDD UORHLE JBA KVHKPBBAHU KJPEAE VZ JDD VUOABE; JHT OVG JDD UORHLE JBA KVHHAKUAT JHT RHUABUGRHAT.",
+   "text": "Observe how all things are referred to the one intelligence of this being; how all things act on one impulse; how all things are concurrent causes of all others; and how all things are connected and intertwined.",
+   "credit": "Marcus Aurelius",
    "hint": [
     "A",
     "E"
@@ -13,12 +13,12 @@
   },
   "verse": {
    "title": "Verse of the Day",
-   "cipher": "C DX JTA YCKA, OA DPA JTA LPDKBTAI: TA JTDJ DLCFAJT CK XA, DKF C CK TCX, JTA IDXA LPCKEAJT NHPJT XMBT NPMCJ: NHP VCJTHMJ XA OA BDK FH KHJTCKE.",
-   "text": "I am the vine, ye are the branches: He that abideth in me, and I in him, the same bringeth forth much fruit: for without me ye can do nothing.",
-   "credit": "John 15:5",
+   "cipher": "ZVF XCVG DFX LE CVMH, V TVFI JVI: XCVG DFX LE XFGKX ZFVL LE EVGXC.",
+   "text": "For thou art my hope, O Lord GOD: thou art my trust from my youth.",
+   "credit": "Psalm 71:5",
    "hint": [
-    "A",
-    "E"
+    "V",
+    "O"
    ]
   }
  },
@@ -26,45 +26,45 @@
   {
    "name": "word",
    "title": "Forgotten word of the day",
-   "big": "strond",
-   "sub": "noun",
+   "big": "skyed",
+   "sub": "adjective",
    "prompt": "What does it mean?",
    "options": [
-    "Strand; beach.",
-    "The missel thrush.",
-    "A chorister boy.",
-    "An opening in a wall in a coal mine."
+    "Surrounded by sky.",
+    "Costly; expensive.",
+    "Milky; full of white juice like milk.",
+    "Like; similar; resembling."
    ],
    "answer": 0,
-   "note": "Strand; beach."
+   "note": "Surrounded by sky."
   },
   {
    "name": "fact",
    "title": "Fact of the day",
-   "big": "Which element has the chemical symbol Mg?",
+   "big": "Who was the 30th President of the United States?",
    "options": [
-    "aluminum",
-    "magnesium",
-    "phosphorus",
-    "sodium"
+    "Woodrow Wilson",
+    "Franklin Delano Roosevelt",
+    "Calvin Coolidge",
+    "Warren G. Harding"
    ],
-   "answer": 1,
-   "note": "The chemical symbol for magnesium is Mg, and its atomic number is 12."
+   "answer": 2,
+   "note": "Calvin Coolidge was the 30th President of the United States, taking office in 1923."
   },
   {
    "name": "history",
    "title": "Today in history",
-   "big": "November 29",
-   "sub": "Born on this day: Louisa May Alcott, American novelist",
+   "big": "November 30",
+   "sub": "Born on this day: Winston Churchill, British statesman, soldier and writer",
    "prompt": "What year was it?",
    "options": [
-    "1817",
-    "1827",
-    "1832",
-    "1837"
+    "1844",
+    "1874",
+    "1884",
+    "1889"
    ],
-   "answer": 2,
-   "note": "November 29, 1832"
+   "answer": 1,
+   "note": "November 30, 1874"
   }
  ]
 }
