@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-02",
+ "feeds": {
+  "quote": {
+   "title": "Quote of the Day",
+   "cipher": "XQ MKZQ KEE KHGBVQH CMQ BEEIDCVKCQH AKAQVD, KYH YWCQH MWX OWBDCQVWIDET UWEET CMQT OQFWGQ KC FMVBDCGKD CBGQ.",
+   "text": "We have all admired the illustrated papers, and noted how boisterously jolly they become at Christmas time.",
+   "credit": "William Makepeace Thackeray",
+   "hint": [
+    "Q",
+    "E"
+   ]
+  },
+  "verse": {
+   "title": "Verse of the Day",
+   "cipher": "BNAQ WMV VPT AB WMV VRNWM KOHH O INJ SPWA WMVV, KMVP QJ MVRNW OX AFVNKMVHQVT: HVRT QV WA WMV NAIU WMRW OX MODMVN WMRP O.",
+   "text": "From the end of the earth will I cry unto thee, when my heart is overwhelmed: lead me to the rock that is higher than I.",
+   "credit": "Psalm 61:2",
+   "hint": [
+    "V",
+    "E"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "name": "word",
+   "title": "Forgotten word of the day",
+   "big": "hornpike",
+   "sub": "noun",
+   "prompt": "What does it mean?",
+   "options": [
+    "The garfish.",
+    "Silver plate or vessels.",
+    "The wood warbler.",
+    "The redshank."
+   ],
+   "answer": 0,
+   "note": "The garfish."
+  },
+  {
+   "name": "fact",
+   "title": "Fact of the day",
+   "big": "Sarajevo is the capital of which country?",
+   "options": [
+    "Guyana",
+    "Bulgaria",
+    "Slovenia",
+    "Bosnia and Herzegovina"
+   ],
+   "answer": 3,
+   "note": "The capital of Bosnia and Herzegovina is Sarajevo."
+  },
+  {
+   "name": "history",
+   "title": "Today in history",
+   "big": "December 2",
+   "sub": "On this day: Battle of Austerlitz",
+   "prompt": "What year was it?",
+   "options": [
+    "1790",
+    "1800",
+    "1805",
+    "1810"
+   ],
+   "answer": 2,
+   "note": "December 2, 1805"
+  }
+ ]
+}
