@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-03",
+ "feeds": {
+  "quote": {
+   "title": "Quote of the Day",
+   "cipher": "RDNF HGVW VJJ HGF AGNCKHRVK SCXHK CW HGF UDNJI, GF UVWHFI VH HGVH HCRF GCK RDHGFN VWI XVHGFN VWI XNCFWIK.",
+   "text": "More than all the Christmas gifts in the world, he wanted at that time his mother and father and friends.",
+   "credit": "Cyrus Townsend Brady",
+   "hint": [
+    "H",
+    "T"
+   ]
+  },
+  "verse": {
+   "title": "Verse of the Day",
+   "cipher": "XSMDFQOKOI DSJ SMRT GCRTODS DQ TQ, TQ CD XCDS DSJ BCHSD; GQI DSOIO CF RQ XQIZ, RQI TOKCLO, RQI ZRQXYOTHO, RQI XCFTQB, CR DSO HIMKO, XSCDSOI DSQP HQOFD.",
+   "text": "Whatsoever thy hand findeth to do, do it with thy might; for there is no work, nor device, nor knowledge, nor wisdom, in the grave, whither thou goest.",
+   "credit": "Ecclesiastes 9:10",
+   "hint": [
+    "Q",
+    "O"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "name": "word",
+   "title": "Forgotten word of the day",
+   "big": "skaddon",
+   "sub": "noun",
+   "prompt": "What does it mean?",
+   "options": [
+    "The larva of a bee.",
+    "A quarter of a crown.",
+    "The curate of a chapel; a chaplain.",
+    "The number four."
+   ],
+   "answer": 0,
+   "note": "The larva of a bee."
+  },
+  {
+   "name": "fact",
+   "title": "Fact of the day",
+   "big": "Who painted Olympia?",
+   "options": [
+    "John Everett Millais",
+    "John Constable",
+    "Vincent van Gogh",
+    "Edouard Manet"
+   ],
+   "answer": 3,
+   "note": "Olympia was painted by Edouard Manet in 1863."
+  },
+  {
+   "name": "history",
+   "title": "Today in history",
+   "big": "December 3",
+   "sub": "Born on this day: Joseph Conrad, Polish-British writer",
+   "prompt": "What year was it?",
+   "options": [
+    "1857",
+    "1867",
+    "1872",
+    "1887"
+   ],
+   "answer": 0,
+   "note": "December 3, 1857"
+  }
+ ]
+}

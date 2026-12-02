@@ -1,24 +1,24 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "feeds": {
   "quote": {
    "title": "Quote of the Day",
-   "cipher": "QANWIH RZQO, JBI BU EWKAUISBU, PQKQ UXBAO BOV KRBUIQV, UTGUAVABKH DABOVU A VR ORI ERTOI; IWBI BXX IWQ PRKXV SANWI WBDQ ROQ NRRV VAOOQK.",
-   "text": "Eighty oxen, fat as Christmas, were slain and roasted, subsidiary viands I do not count; that all the world might have one good dinner.",
-   "credit": "Thomas Carlyle",
+   "cipher": "XQ MKZQ KEE KHGBVQH CMQ BEEIDCVKCQH AKAQVD, KYH YWCQH MWX OWBDCQVWIDET UWEET CMQT OQFWGQ KC FMVBDCGKD CBGQ.",
+   "text": "We have all admired the illustrated papers, and noted how boisterously jolly they become at Christmas time.",
+   "credit": "William Makepeace Thackeray",
    "hint": [
-    "B",
-    "A"
+    "Q",
+    "E"
    ]
   },
   "verse": {
    "title": "Verse of the Day",
-   "cipher": "VE WCP JPTVEEVET ROX WCP RIDH, OEH WCP RIDH ROX RVWC TIH, OEH WCP RIDH ROX TIH.",
-   "text": "In the beginning was the Word, and the Word was with God, and the Word was God.",
-   "credit": "John 1:1",
+   "cipher": "BNAQ WMV VPT AB WMV VRNWM KOHH O INJ SPWA WMVV, KMVP QJ MVRNW OX AFVNKMVHQVT: HVRT QV WA WMV NAIU WMRW OX MODMVN WMRP O.",
+   "text": "From the end of the earth will I cry unto thee, when my heart is overwhelmed: lead me to the rock that is higher than I.",
+   "credit": "Psalm 61:2",
    "hint": [
-    "R",
-    "W"
+    "V",
+    "E"
    ]
   }
  },
@@ -26,45 +26,45 @@
   {
    "name": "word",
    "title": "Forgotten word of the day",
-   "big": "retrait",
+   "big": "hornpike",
    "sub": "noun",
    "prompt": "What does it mean?",
    "options": [
-    "A little pig.",
-    "Achievement; deed; performance.",
-    "A portrait; a likeness.",
-    "A heaping up; accumulation."
+    "The garfish.",
+    "Silver plate or vessels.",
+    "The wood warbler.",
+    "The redshank."
    ],
-   "answer": 2,
-   "note": "A portrait; a likeness."
+   "answer": 0,
+   "note": "The garfish."
   },
   {
    "name": "fact",
    "title": "Fact of the day",
-   "big": "Salt Lake City is the capital of which US state?",
+   "big": "Sarajevo is the capital of which country?",
    "options": [
-    "Maryland",
-    "Connecticut",
-    "Utah",
-    "Iowa"
+    "Guyana",
+    "Bulgaria",
+    "Slovenia",
+    "Bosnia and Herzegovina"
    ],
-   "answer": 2,
-   "note": "The capital of Utah is Salt Lake City."
+   "answer": 3,
+   "note": "The capital of Bosnia and Herzegovina is Sarajevo."
   },
   {
    "name": "history",
    "title": "Today in history",
-   "big": "December 1",
-   "sub": "Born on this day: Francis Fisher Browne, American journalist and literary critic",
+   "big": "December 2",
+   "sub": "On this day: Battle of Austerlitz",
    "prompt": "What year was it?",
    "options": [
-    "1823",
-    "1838",
-    "1843",
-    "1853"
+    "1790",
+    "1800",
+    "1805",
+    "1810"
    ],
    "answer": 2,
-   "note": "December 1, 1843"
+   "note": "December 2, 1805"
   }
  ]
 }
