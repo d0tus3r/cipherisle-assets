@@ -1,24 +1,24 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "feeds": {
   "quote": {
    "title": "Quote of the Day",
-   "cipher": "XQ MKZQ KEE KHGBVQH CMQ BEEIDCVKCQH AKAQVD, KYH YWCQH MWX OWBDCQVWIDET UWEET CMQT OQFWGQ KC FMVBDCGKD CBGQ.",
-   "text": "We have all admired the illustrated papers, and noted how boisterously jolly they become at Christmas time.",
-   "credit": "William Makepeace Thackeray",
+   "cipher": "RDNF HGVW VJJ HGF AGNCKHRVK SCXHK CW HGF UDNJI, GF UVWHFI VH HGVH HCRF GCK RDHGFN VWI XVHGFN VWI XNCFWIK.",
+   "text": "More than all the Christmas gifts in the world, he wanted at that time his mother and father and friends.",
+   "credit": "Cyrus Townsend Brady",
    "hint": [
-    "Q",
-    "E"
+    "H",
+    "T"
    ]
   },
   "verse": {
    "title": "Verse of the Day",
-   "cipher": "BNAQ WMV VPT AB WMV VRNWM KOHH O INJ SPWA WMVV, KMVP QJ MVRNW OX AFVNKMVHQVT: HVRT QV WA WMV NAIU WMRW OX MODMVN WMRP O.",
-   "text": "From the end of the earth will I cry unto thee, when my heart is overwhelmed: lead me to the rock that is higher than I.",
-   "credit": "Psalm 61:2",
+   "cipher": "XSMDFQOKOI DSJ SMRT GCRTODS DQ TQ, TQ CD XCDS DSJ BCHSD; GQI DSOIO CF RQ XQIZ, RQI TOKCLO, RQI ZRQXYOTHO, RQI XCFTQB, CR DSO HIMKO, XSCDSOI DSQP HQOFD.",
+   "text": "Whatsoever thy hand findeth to do, do it with thy might; for there is no work, nor device, nor knowledge, nor wisdom, in the grave, whither thou goest.",
+   "credit": "Ecclesiastes 9:10",
    "hint": [
-    "V",
-    "E"
+    "Q",
+    "O"
    ]
   }
  },
@@ -26,45 +26,45 @@
   {
    "name": "word",
    "title": "Forgotten word of the day",
-   "big": "hornpike",
+   "big": "skaddon",
    "sub": "noun",
    "prompt": "What does it mean?",
    "options": [
-    "The garfish.",
-    "Silver plate or vessels.",
-    "The wood warbler.",
-    "The redshank."
+    "The larva of a bee.",
+    "A quarter of a crown.",
+    "The curate of a chapel; a chaplain.",
+    "The number four."
    ],
    "answer": 0,
-   "note": "The garfish."
+   "note": "The larva of a bee."
   },
   {
    "name": "fact",
    "title": "Fact of the day",
-   "big": "Sarajevo is the capital of which country?",
+   "big": "Who painted Olympia?",
    "options": [
-    "Guyana",
-    "Bulgaria",
-    "Slovenia",
-    "Bosnia and Herzegovina"
+    "John Everett Millais",
+    "John Constable",
+    "Vincent van Gogh",
+    "Edouard Manet"
    ],
    "answer": 3,
-   "note": "The capital of Bosnia and Herzegovina is Sarajevo."
+   "note": "Olympia was painted by Edouard Manet in 1863."
   },
   {
    "name": "history",
    "title": "Today in history",
-   "big": "December 2",
-   "sub": "On this day: Battle of Austerlitz",
+   "big": "December 3",
+   "sub": "Born on this day: Joseph Conrad, Polish-British writer",
    "prompt": "What year was it?",
    "options": [
-    "1790",
-    "1800",
-    "1805",
-    "1810"
+    "1857",
+    "1867",
+    "1872",
+    "1887"
    ],
-   "answer": 2,
-   "note": "December 2, 1805"
+   "answer": 0,
+   "note": "December 3, 1857"
   }
  ]
 }
