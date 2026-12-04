@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-05",
+ "feeds": {
+  "quote": {
+   "title": "Quote of the Day",
+   "cipher": "LWE, PZ'K ZWC ICUE ZPHC ZM RCZ EMBU KSGSUE USPKCF, PK OWUPKZHSK; SAF AML ZWC KCOUCZ PK MBZ, P XAML P KWSGG ACICU NC DMURPICA NE ZWC WCSFK MD DPUHK, LWM LPGG NC YMBAFK MBZ MD YMOXCZ PA DBZBUC.",
+   "text": "Why, it's the very time to get your salary raised, is Christmas; and now the secret is out, I know I shall never be forgiven by the heads of firms, who will be pounds out of pocket in future.",
+   "credit": "George Manville Fenn",
+   "hint": [
+    "C",
+    "E"
+   ]
+  },
+  "verse": {
+   "title": "Verse of the Day",
+   "cipher": "AXCLCRWLC JCEDQ GVHAERECU JT RPEAX, MC XPFC ZCPOC MEAX QWU AXLWVQX WVL NWLU GCHVH OXLEHA.",
+   "text": "Therefore being justified by faith, we have peace with God through our Lord Jesus Christ.",
+   "credit": "Romans 5:1",
+   "hint": [
+    "C",
+    "E"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "name": "word",
+   "title": "Forgotten word of the day",
+   "big": "tirma",
+   "sub": "noun",
+   "prompt": "What does it mean?",
+   "options": [
+    "An allaying; that which allays; mitigation.",
+    "Anything given as a help; bestowal.",
+    "The oyster catcher.",
+    "The pintail duck."
+   ],
+   "answer": 2,
+   "note": "The oyster catcher."
+  },
+  {
+   "name": "fact",
+   "title": "Fact of the day",
+   "big": "Which element has the chemical symbol Ar?",
+   "options": [
+    "potassium",
+    "calcium",
+    "phosphorus",
+    "argon"
+   ],
+   "answer": 3,
+   "note": "The chemical symbol for argon is Ar, and its atomic number is 18."
+  },
+  {
+   "name": "history",
+   "title": "Today in history",
+   "big": "December 5",
+   "sub": "Born on this day: Walt Disney",
+   "prompt": "What year was it?",
+   "options": [
+    "1897",
+    "1900",
+    "1901",
+    "1903"
+   ],
+   "answer": 2,
+   "note": "December 5, 1901"
+  }
+ ]
+}

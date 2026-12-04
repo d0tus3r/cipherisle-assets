@@ -1,24 +1,24 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "feeds": {
   "quote": {
    "title": "Quote of the Day",
-   "cipher": "RDNF HGVW VJJ HGF AGNCKHRVK SCXHK CW HGF UDNJI, GF UVWHFI VH HGVH HCRF GCK RDHGFN VWI XVHGFN VWI XNCFWIK.",
-   "text": "More than all the Christmas gifts in the world, he wanted at that time his mother and father and friends.",
-   "credit": "Cyrus Townsend Brady",
+   "cipher": "UT CKUL DGZD QONC CZI QKDDNYNY DGZU GN, UT RZOOKUV IUTC CZI XTYN KUDNUD MJTU KDI JMYJTIN, UT JNODKUV YZKU ONII TJNU DT NUDYNZDA.",
+   "text": "No wind that blew was bitterer than he, no falling snow was more intent upon its purpose, no pelting rain less open to entreaty.",
+   "credit": "Charles Dickens",
    "hint": [
-    "H",
-    "T"
+    "U",
+    "N"
    ]
   },
   "verse": {
    "title": "Verse of the Day",
-   "cipher": "XSMDFQOKOI DSJ SMRT GCRTODS DQ TQ, TQ CD XCDS DSJ BCHSD; GQI DSOIO CF RQ XQIZ, RQI TOKCLO, RQI ZRQXYOTHO, RQI XCFTQB, CR DSO HIMKO, XSCDSOI DSQP HQOFD.",
-   "text": "Whatsoever thy hand findeth to do, do it with thy might; for there is no work, nor device, nor knowledge, nor wisdom, in the grave, whither thou goest.",
-   "credit": "Ecclesiastes 9:10",
+   "cipher": "NSP ZHGI BZYH AQZZ OP B GPEWRP EHG NSP HKKGPYYPI, B GPEWRP QD NQXPY HE NGHWOZP.",
+   "text": "The LORD also will be a refuge for the oppressed, a refuge in times of trouble.",
+   "credit": "Psalm 9:9",
    "hint": [
-    "Q",
-    "O"
+    "P",
+    "E"
    ]
   }
  },
@@ -26,45 +26,45 @@
   {
    "name": "word",
    "title": "Forgotten word of the day",
-   "big": "skaddon",
+   "big": "eristic",
    "sub": "noun",
    "prompt": "What does it mean?",
    "options": [
-    "The larva of a bee.",
-    "A quarter of a crown.",
-    "The curate of a chapel; a chaplain.",
-    "The number four."
+    "The science of botany.",
+    "A shaft or gallery to drain a mine.",
+    "A forerunning.",
+    "Controversial."
    ],
-   "answer": 0,
-   "note": "The larva of a bee."
+   "answer": 3,
+   "note": "Controversial."
   },
   {
    "name": "fact",
    "title": "Fact of the day",
-   "big": "Who painted Olympia?",
+   "big": "In what year did the Battles of Saratoga take place?",
    "options": [
-    "John Everett Millais",
-    "John Constable",
-    "Vincent van Gogh",
-    "Edouard Manet"
+    "1777",
+    "1765",
+    "1785",
+    "1782"
    ],
-   "answer": 3,
-   "note": "Olympia was painted by Edouard Manet in 1863."
+   "answer": 0,
+   "note": "The Battles of Saratoga took place in 1777."
   },
   {
    "name": "history",
    "title": "Today in history",
-   "big": "December 3",
-   "sub": "Born on this day: Joseph Conrad, Polish-British writer",
+   "big": "December 4",
+   "sub": "Born on this day: Thomas Carlyle, Scottish essayist, historian and philosopher",
    "prompt": "What year was it?",
    "options": [
-    "1857",
-    "1867",
-    "1872",
-    "1887"
+    "1770",
+    "1785",
+    "1795",
+    "1810"
    ],
-   "answer": 0,
-   "note": "December 3, 1857"
+   "answer": 2,
+   "note": "December 4, 1795"
   }
  ]
 }
