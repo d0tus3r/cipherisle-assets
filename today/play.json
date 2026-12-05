@@ -1,23 +1,23 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "feeds": {
   "quote": {
    "title": "Quote of the Day",
-   "cipher": "UT CKUL DGZD QONC CZI QKDDNYNY DGZU GN, UT RZOOKUV IUTC CZI XTYN KUDNUD MJTU KDI JMYJTIN, UT JNODKUV YZKU ONII TJNU DT NUDYNZDA.",
-   "text": "No wind that blew was bitterer than he, no falling snow was more intent upon its purpose, no pelting rain less open to entreaty.",
-   "credit": "Charles Dickens",
+   "cipher": "LWE, PZ'K ZWC ICUE ZPHC ZM RCZ EMBU KSGSUE USPKCF, PK OWUPKZHSK; SAF AML ZWC KCOUCZ PK MBZ, P XAML P KWSGG ACICU NC DMURPICA NE ZWC WCSFK MD DPUHK, LWM LPGG NC YMBAFK MBZ MD YMOXCZ PA DBZBUC.",
+   "text": "Why, it's the very time to get your salary raised, is Christmas; and now the secret is out, I know I shall never be forgiven by the heads of firms, who will be pounds out of pocket in future.",
+   "credit": "George Manville Fenn",
    "hint": [
-    "U",
-    "N"
+    "C",
+    "E"
    ]
   },
   "verse": {
    "title": "Verse of the Day",
-   "cipher": "NSP ZHGI BZYH AQZZ OP B GPEWRP EHG NSP HKKGPYYPI, B GPEWRP QD NQXPY HE NGHWOZP.",
-   "text": "The LORD also will be a refuge for the oppressed, a refuge in times of trouble.",
-   "credit": "Psalm 9:9",
+   "cipher": "AXCLCRWLC JCEDQ GVHAERECU JT RPEAX, MC XPFC ZCPOC MEAX QWU AXLWVQX WVL NWLU GCHVH OXLEHA.",
+   "text": "Therefore being justified by faith, we have peace with God through our Lord Jesus Christ.",
+   "credit": "Romans 5:1",
    "hint": [
-    "P",
+    "C",
     "E"
    ]
   }
@@ -26,45 +26,45 @@
   {
    "name": "word",
    "title": "Forgotten word of the day",
-   "big": "eristic",
+   "big": "tirma",
    "sub": "noun",
    "prompt": "What does it mean?",
    "options": [
-    "The science of botany.",
-    "A shaft or gallery to drain a mine.",
-    "A forerunning.",
-    "Controversial."
+    "An allaying; that which allays; mitigation.",
+    "Anything given as a help; bestowal.",
+    "The oyster catcher.",
+    "The pintail duck."
    ],
-   "answer": 3,
-   "note": "Controversial."
+   "answer": 2,
+   "note": "The oyster catcher."
   },
   {
    "name": "fact",
    "title": "Fact of the day",
-   "big": "In what year did the Battles of Saratoga take place?",
+   "big": "Which element has the chemical symbol Ar?",
    "options": [
-    "1777",
-    "1765",
-    "1785",
-    "1782"
+    "potassium",
+    "calcium",
+    "phosphorus",
+    "argon"
    ],
-   "answer": 0,
-   "note": "The Battles of Saratoga took place in 1777."
+   "answer": 3,
+   "note": "The chemical symbol for argon is Ar, and its atomic number is 18."
   },
   {
    "name": "history",
    "title": "Today in history",
-   "big": "December 4",
-   "sub": "Born on this day: Thomas Carlyle, Scottish essayist, historian and philosopher",
+   "big": "December 5",
+   "sub": "Born on this day: Walt Disney",
    "prompt": "What year was it?",
    "options": [
-    "1770",
-    "1785",
-    "1795",
-    "1810"
+    "1897",
+    "1900",
+    "1901",
+    "1903"
    ],
    "answer": 2,
-   "note": "December 4, 1795"
+   "note": "December 5, 1901"
   }
  ]
 }
