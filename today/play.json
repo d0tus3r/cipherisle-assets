@@ -1,24 +1,24 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "feeds": {
   "quote": {
    "title": "Quote of the Day",
-   "cipher": "LWE, PZ'K ZWC ICUE ZPHC ZM RCZ EMBU KSGSUE USPKCF, PK OWUPKZHSK; SAF AML ZWC KCOUCZ PK MBZ, P XAML P KWSGG ACICU NC DMURPICA NE ZWC WCSFK MD DPUHK, LWM LPGG NC YMBAFK MBZ MD YMOXCZ PA DBZBUC.",
-   "text": "Why, it's the very time to get your salary raised, is Christmas; and now the secret is out, I know I shall never be forgiven by the heads of firms, who will be pounds out of pocket in future.",
-   "credit": "George Manville Fenn",
+   "cipher": "A HG HZ WAUCD HZ H PBHDCBY, A HG HZ CHSSL HZ HK HKUBW, A HG HZ GBYYL HZ H ZOCRRWERL.",
+   "text": "I am as light as a feather, I am as happy as an angel, I am as merry as a schoolboy.",
+   "credit": "Scrooge",
    "hint": [
-    "C",
-    "E"
+    "H",
+    "A"
    ]
   },
   "verse": {
    "title": "Verse of the Day",
-   "cipher": "AXCLCRWLC JCEDQ GVHAERECU JT RPEAX, MC XPFC ZCPOC MEAX QWU AXLWVQX WVL NWLU GCHVH OXLEHA.",
-   "text": "Therefore being justified by faith, we have peace with God through our Lord Jesus Christ.",
-   "credit": "Romans 5:1",
+   "cipher": "BY ZBLNN GEV DY LPTLFQ EP YMFN VFQFGKZ: BFZ BYLTV FZ PFUYQ, VTCZVFGK FG VBY NETQ.",
+   "text": "He shall not be afraid of evil tidings: his heart is fixed, trusting in the LORD.",
+   "credit": "Psalm 112:7",
    "hint": [
-    "C",
-    "E"
+    "F",
+    "I"
    ]
   }
  },
@@ -26,45 +26,45 @@
   {
    "name": "word",
    "title": "Forgotten word of the day",
-   "big": "tirma",
-   "sub": "noun",
+   "big": "skyish",
+   "sub": "adjective",
    "prompt": "What does it mean?",
    "options": [
-    "An allaying; that which allays; mitigation.",
-    "Anything given as a help; bestowal.",
-    "The oyster catcher.",
-    "The pintail duck."
+    "Near; near at hand; closely.",
+    "Like the sky, or approaching the sky; lofty; ethereal.",
+    "Capable of being adapted.",
+    "Coming from outward causes; superadded."
    ],
-   "answer": 2,
-   "note": "The oyster catcher."
+   "answer": 1,
+   "note": "Like the sky, or approaching the sky; lofty; ethereal."
   },
   {
    "name": "fact",
    "title": "Fact of the day",
-   "big": "Which element has the chemical symbol Ar?",
+   "big": "Who was the 27th President of the United States?",
    "options": [
-    "potassium",
-    "calcium",
-    "phosphorus",
-    "argon"
+    "Franklin Delano Roosevelt",
+    "William Howard Taft",
+    "Theodore Roosevelt",
+    "Harry S. Truman"
    ],
-   "answer": 3,
-   "note": "The chemical symbol for argon is Ar, and its atomic number is 18."
+   "answer": 1,
+   "note": "William Howard Taft was the 27th President of the United States, taking office in 1909."
   },
   {
    "name": "history",
    "title": "Today in history",
-   "big": "December 5",
-   "sub": "Born on this day: Walt Disney",
+   "big": "December 6",
+   "sub": "Born on this day: Friedrich Max Müller, German-born British philologist, orientalist and indologist",
    "prompt": "What year was it?",
    "options": [
-    "1897",
-    "1900",
-    "1901",
-    "1903"
+    "1803",
+    "1813",
+    "1823",
+    "1853"
    ],
    "answer": 2,
-   "note": "December 5, 1901"
+   "note": "December 6, 1823"
   }
  ]
 }
