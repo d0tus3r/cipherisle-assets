@@ -1,24 +1,24 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "feeds": {
   "quote": {
    "title": "Quote of the Day",
-   "cipher": "A HG HZ WAUCD HZ H PBHDCBY, A HG HZ CHSSL HZ HK HKUBW, A HG HZ GBYYL HZ H ZOCRRWERL.",
-   "text": "I am as light as a feather, I am as happy as an angel, I am as merry as a schoolboy.",
-   "credit": "Scrooge",
+   "cipher": "Y HU QEYVWYVJ VKF KD EPN HVI KD EYU; DKN QEYB YB QEP TENYBQUHB BPHBKV, — QEP QYUP FEPV YQ YB UKBQ UPPQ QK QEYVW KD QEP TEYOINPV HVI KQEPN BFPPQ HVI EKOL QEYVJB.",
+   "text": "I am thinking now of her and of him; for this is the Christmas season, — the time when it is most meet to think of the children and other sweet and holy things.",
+   "credit": "Eugene Field",
    "hint": [
-    "H",
-    "A"
+    "Q",
+    "T"
    ]
   },
   "verse": {
    "title": "Verse of the Day",
-   "cipher": "BY ZBLNN GEV DY LPTLFQ EP YMFN VFQFGKZ: BFZ BYLTV FZ PFUYQ, VTCZVFGK FG VBY NETQ.",
-   "text": "He shall not be afraid of evil tidings: his heart is fixed, trusting in the LORD.",
-   "credit": "Psalm 112:7",
+   "cipher": "HCN QI MRA MXCTYIY UXE XCE NERTADEIAALXTA, QI MRA HECLAIY UXE XCE LTLJCLNLIA: NQI WQRANLAISITN XU XCE VIRWI MRA CVXT QLS; RTY MLNQ QLA ANELVIA MI REI QIRKIY.",
+   "text": "But he was wounded for our transgressions, he was bruised for our iniquities: the chastisement of our peace was upon him; and with his stripes we are healed.",
+   "credit": "Isaiah 53:5",
    "hint": [
-    "F",
-    "I"
+    "I",
+    "E"
    ]
   }
  },
@@ -26,45 +26,45 @@
   {
    "name": "word",
    "title": "Forgotten word of the day",
-   "big": "skyish",
-   "sub": "adjective",
+   "big": "doorstead",
+   "sub": "noun",
    "prompt": "What does it mean?",
    "options": [
-    "Near; near at hand; closely.",
-    "Like the sky, or approaching the sky; lofty; ethereal.",
-    "Capable of being adapted.",
-    "Coming from outward causes; superadded."
+    "Entrance or place of a door.",
+    "A prediction; also, a preface.",
+    "A sort of coarse stuff.",
+    "The tanning or dressing of leather."
    ],
-   "answer": 1,
-   "note": "Like the sky, or approaching the sky; lofty; ethereal."
+   "answer": 0,
+   "note": "Entrance or place of a door."
   },
   {
    "name": "fact",
    "title": "Fact of the day",
-   "big": "Who was the 27th President of the United States?",
+   "big": "What is the capital of Oregon?",
    "options": [
-    "Franklin Delano Roosevelt",
-    "William Howard Taft",
-    "Theodore Roosevelt",
-    "Harry S. Truman"
+    "Hartford",
+    "Salem",
+    "Providence",
+    "Salt Lake City"
    ],
    "answer": 1,
-   "note": "William Howard Taft was the 27th President of the United States, taking office in 1909."
+   "note": "The capital of Oregon is Salem."
   },
   {
    "name": "history",
    "title": "Today in history",
-   "big": "December 6",
-   "sub": "Born on this day: Friedrich Max Müller, German-born British philologist, orientalist and indologist",
+   "big": "December 7",
+   "sub": "Born on this day: Willa Cather, American writer",
    "prompt": "What year was it?",
    "options": [
-    "1803",
-    "1813",
-    "1823",
-    "1853"
+    "1873",
+    "1883",
+    "1888",
+    "1903"
    ],
-   "answer": 2,
-   "note": "December 6, 1823"
+   "answer": 0,
+   "note": "December 7, 1873"
   }
  ]
 }

@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-08",
+ "feeds": {
+  "quote": {
+   "title": "Quote of the Day",
+   "cipher": "N QHJO OF DMYNJV OWM SMFSAM OWHO OWMDM HDM VNPPMDMJO QHRK FP XNCNJX, HJV OWHO OWM UMKOFQNJX FP FJM'K KMAP NJ KMDCNBM HJV XFFV VMMVK BHJ UM OWM UMKO FP HAA XNPOK.",
+   "text": "I want to remind the people that there are different ways of giving, and that the bestowing of one's self in service and good deeds can be the best of all gifts.",
+   "credit": "Kate Douglas Smith Wiggin",
+   "hint": [
+    "M",
+    "E"
+   ]
+  },
+  "verse": {
+   "title": "Verse of the Day",
+   "cipher": "BKAX K WLZPSQ DLMFX SDCL RLY, KQQ ZX QKDYF: FMDR PLGCV CVX VLDLSG LP VMF DKBX: BKAX VMF TGKMFX RQLGMLSF.",
+   "text": "Make a joyful noise unto God, all ye lands: Sing forth the honour of his name: make his praise glorious.",
+   "credit": "Psalm 66:1–2",
+   "hint": [
+    "L",
+    "O"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "name": "word",
+   "title": "Forgotten word of the day",
+   "big": "hoared",
+   "sub": "adjective",
+   "prompt": "What does it mean?",
+   "options": [
+    "Full af daring or of defiance; adveturous.",
+    "Inhabiting the water.",
+    "Moldy; musty.",
+    "Seen; appearing."
+   ],
+   "answer": 2,
+   "note": "Moldy; musty."
+  },
+  {
+   "name": "fact",
+   "title": "Fact of the day",
+   "big": "What is the capital of Montenegro?",
+   "options": [
+    "Sarajevo",
+    "Athens",
+    "Sofia",
+    "Podgorica"
+   ],
+   "answer": 3,
+   "note": "The capital of Montenegro is Podgorica."
+  },
+  {
+   "name": "history",
+   "title": "Today in history",
+   "big": "December 8",
+   "sub": "Born on this day: Baron d'Holbach, German-born French philosopher",
+   "prompt": "What year was it?",
+   "options": [
+    "1708",
+    "1718",
+    "1723",
+    "1753"
+   ],
+   "answer": 2,
+   "note": "December 8, 1723"
+  }
+ ]
+}
