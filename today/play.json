@@ -1,24 +1,24 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "feeds": {
   "quote": {
    "title": "Quote of the Day",
-   "cipher": "Y HU QEYVWYVJ VKF KD EPN HVI KD EYU; DKN QEYB YB QEP TENYBQUHB BPHBKV, — QEP QYUP FEPV YQ YB UKBQ UPPQ QK QEYVW KD QEP TEYOINPV HVI KQEPN BFPPQ HVI EKOL QEYVJB.",
-   "text": "I am thinking now of her and of him; for this is the Christmas season, — the time when it is most meet to think of the children and other sweet and holy things.",
-   "credit": "Eugene Field",
+   "cipher": "N QHJO OF DMYNJV OWM SMFSAM OWHO OWMDM HDM VNPPMDMJO QHRK FP XNCNJX, HJV OWHO OWM UMKOFQNJX FP FJM'K KMAP NJ KMDCNBM HJV XFFV VMMVK BHJ UM OWM UMKO FP HAA XNPOK.",
+   "text": "I want to remind the people that there are different ways of giving, and that the bestowing of one's self in service and good deeds can be the best of all gifts.",
+   "credit": "Kate Douglas Smith Wiggin",
    "hint": [
-    "Q",
-    "T"
+    "M",
+    "E"
    ]
   },
   "verse": {
    "title": "Verse of the Day",
-   "cipher": "HCN QI MRA MXCTYIY UXE XCE NERTADEIAALXTA, QI MRA HECLAIY UXE XCE LTLJCLNLIA: NQI WQRANLAISITN XU XCE VIRWI MRA CVXT QLS; RTY MLNQ QLA ANELVIA MI REI QIRKIY.",
-   "text": "But he was wounded for our transgressions, he was bruised for our iniquities: the chastisement of our peace was upon him; and with his stripes we are healed.",
-   "credit": "Isaiah 53:5",
+   "cipher": "BKAX K WLZPSQ DLMFX SDCL RLY, KQQ ZX QKDYF: FMDR PLGCV CVX VLDLSG LP VMF DKBX: BKAX VMF TGKMFX RQLGMLSF.",
+   "text": "Make a joyful noise unto God, all ye lands: Sing forth the honour of his name: make his praise glorious.",
+   "credit": "Psalm 66:1–2",
    "hint": [
-    "I",
-    "E"
+    "L",
+    "O"
    ]
   }
  },
@@ -26,45 +26,45 @@
   {
    "name": "word",
    "title": "Forgotten word of the day",
-   "big": "doorstead",
-   "sub": "noun",
+   "big": "hoared",
+   "sub": "adjective",
    "prompt": "What does it mean?",
    "options": [
-    "Entrance or place of a door.",
-    "A prediction; also, a preface.",
-    "A sort of coarse stuff.",
-    "The tanning or dressing of leather."
+    "Full af daring or of defiance; adveturous.",
+    "Inhabiting the water.",
+    "Moldy; musty.",
+    "Seen; appearing."
    ],
-   "answer": 0,
-   "note": "Entrance or place of a door."
+   "answer": 2,
+   "note": "Moldy; musty."
   },
   {
    "name": "fact",
    "title": "Fact of the day",
-   "big": "What is the capital of Oregon?",
+   "big": "What is the capital of Montenegro?",
    "options": [
-    "Hartford",
-    "Salem",
-    "Providence",
-    "Salt Lake City"
+    "Sarajevo",
+    "Athens",
+    "Sofia",
+    "Podgorica"
    ],
-   "answer": 1,
-   "note": "The capital of Oregon is Salem."
+   "answer": 3,
+   "note": "The capital of Montenegro is Podgorica."
   },
   {
    "name": "history",
    "title": "Today in history",
-   "big": "December 7",
-   "sub": "Born on this day: Willa Cather, American writer",
+   "big": "December 8",
+   "sub": "Born on this day: Baron d'Holbach, German-born French philosopher",
    "prompt": "What year was it?",
    "options": [
-    "1873",
-    "1883",
-    "1888",
-    "1903"
+    "1708",
+    "1718",
+    "1723",
+    "1753"
    ],
-   "answer": 0,
-   "note": "December 7, 1873"
+   "answer": 2,
+   "note": "December 8, 1723"
   }
  ]
 }
