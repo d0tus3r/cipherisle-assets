@@ -1,24 +1,24 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "feeds": {
   "quote": {
    "title": "Quote of the Day",
-   "cipher": "N QHJO OF DMYNJV OWM SMFSAM OWHO OWMDM HDM VNPPMDMJO QHRK FP XNCNJX, HJV OWHO OWM UMKOFQNJX FP FJM'K KMAP NJ KMDCNBM HJV XFFV VMMVK BHJ UM OWM UMKO FP HAA XNPOK.",
-   "text": "I want to remind the people that there are different ways of giving, and that the bestowing of one's self in service and good deeds can be the best of all gifts.",
-   "credit": "Kate Douglas Smith Wiggin",
+   "cipher": "NSOP SUP CNSOX SC IVYUZ, IOEQ DNYAN UE CZLLV NSP LFLO CZOGAT EGZ MLULOEGC IYOL; CLAOLZ, SUP CLVI-AEUZSYULP, SUP CEVYZSOB SC SU EBCZLO.",
+   "text": "Hard and sharp as flint, from which no steel had ever struck out generous fire; secret, and self-contained, and solitary as an oyster.",
+   "credit": "Charles Dickens",
    "hint": [
-    "M",
+    "L",
     "E"
    ]
   },
   "verse": {
    "title": "Verse of the Day",
-   "cipher": "BKAX K WLZPSQ DLMFX SDCL RLY, KQQ ZX QKDYF: FMDR PLGCV CVX VLDLSG LP VMF DKBX: BKAX VMF TGKMFX RQLGMLSF.",
-   "text": "Make a joyful noise unto God, all ye lands: Sing forth the honour of his name: make his praise glorious.",
-   "credit": "Psalm 66:1–2",
+   "cipher": "HOU JN CBHQQ CNNG VN, HOU EDOU VN, RBNO JN CBHQQ CNHMYB EPM VN RDLB HQQ JPFM BNHML.",
+   "text": "And ye shall seek me, and find me, when ye shall search for me with all your heart.",
+   "credit": "Jeremiah 29:13",
    "hint": [
-    "L",
-    "O"
+    "N",
+    "E"
    ]
   }
  },
@@ -26,45 +26,45 @@
   {
    "name": "word",
    "title": "Forgotten word of the day",
-   "big": "hoared",
-   "sub": "adjective",
+   "big": "foreward",
+   "sub": "noun",
    "prompt": "What does it mean?",
    "options": [
-    "Full af daring or of defiance; adveturous.",
-    "Inhabiting the water.",
-    "Moldy; musty.",
-    "Seen; appearing."
+    "Charge; oversight.",
+    "The all-containing soul.",
+    "The van; the front.",
+    "A plotting together."
    ],
    "answer": 2,
-   "note": "Moldy; musty."
+   "note": "The van; the front."
   },
   {
    "name": "fact",
    "title": "Fact of the day",
-   "big": "What is the capital of Montenegro?",
+   "big": "Who painted The Calling of Saint Matthew?",
    "options": [
-    "Sarajevo",
-    "Athens",
-    "Sofia",
-    "Podgorica"
+    "Andrea Mantegna",
+    "Caravaggio",
+    "Johannes Vermeer",
+    "Francisco Goya"
    ],
-   "answer": 3,
-   "note": "The capital of Montenegro is Podgorica."
+   "answer": 1,
+   "note": "The Calling of Saint Matthew was painted by Caravaggio in 1600."
   },
   {
    "name": "history",
    "title": "Today in history",
-   "big": "December 8",
-   "sub": "Born on this day: Baron d'Holbach, German-born French philosopher",
+   "big": "December 9",
+   "sub": "Born on this day: John Milton, English poet and civil servant",
    "prompt": "What year was it?",
    "options": [
-    "1708",
-    "1718",
-    "1723",
-    "1753"
+    "1593",
+    "1603",
+    "1608",
+    "1633"
    ],
    "answer": 2,
-   "note": "December 8, 1723"
+   "note": "December 9, 1608"
   }
  ]
 }
