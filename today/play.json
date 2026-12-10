@@ -1,23 +1,23 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "feeds": {
   "quote": {
    "title": "Quote of the Day",
-   "cipher": "NSOP SUP CNSOX SC IVYUZ, IOEQ DNYAN UE CZLLV NSP LFLO CZOGAT EGZ MLULOEGC IYOL; CLAOLZ, SUP CLVI-AEUZSYULP, SUP CEVYZSOB SC SU EBCZLO.",
-   "text": "Hard and sharp as flint, from which no steel had ever struck out generous fire; secret, and self-contained, and solitary as an oyster.",
-   "credit": "Charles Dickens",
+   "cipher": "A CNMY QYMYF WZOY NWFZHH N HONVV LZU LYDZFY PCZ BFYP CAH ZPQ WCFAHRONH RFYY. A RCAQE AR TSARY N BZZK AKYN.",
+   "text": "I have never come across a small boy before who grew his own Christmas tree. I think it quite a good idea.",
+   "credit": "Amy Le Feuvre",
    "hint": [
-    "L",
+    "Y",
     "E"
    ]
   },
   "verse": {
    "title": "Verse of the Day",
-   "cipher": "HOU JN CBHQQ CNNG VN, HOU EDOU VN, RBNO JN CBHQQ CNHMYB EPM VN RDLB HQQ JPFM BNHML.",
-   "text": "And ye shall seek me, and find me, when ye shall search for me with all your heart.",
-   "credit": "Jeremiah 29:13",
+   "cipher": "DIJSVNI MUW ZKHTFPCTFEFINN TN DIMMIG MUSF ZTBI, XW ZTYN NUSZZ YGSTNI MUII.",
+   "text": "Because thy lovingkindness is better than life, my lips shall praise thee.",
+   "credit": "Psalm 63:3",
    "hint": [
-    "N",
+    "I",
     "E"
    ]
   }
@@ -26,45 +26,45 @@
   {
    "name": "word",
    "title": "Forgotten word of the day",
-   "big": "foreward",
+   "big": "ensample",
    "sub": "noun",
    "prompt": "What does it mean?",
    "options": [
-    "Charge; oversight.",
-    "The all-containing soul.",
-    "The van; the front.",
-    "A plotting together."
+    "A coarse kind of linen.",
+    "The yellowlegs.",
+    "The lapwing, or pewit.",
+    "An example; a pattern or model for imitation."
    ],
-   "answer": 2,
-   "note": "The van; the front."
+   "answer": 3,
+   "note": "An example; a pattern or model for imitation."
   },
   {
    "name": "fact",
    "title": "Fact of the day",
-   "big": "Who painted The Calling of Saint Matthew?",
+   "big": "In what year did the Battle of Shiloh take place?",
    "options": [
-    "Andrea Mantegna",
-    "Caravaggio",
-    "Johannes Vermeer",
-    "Francisco Goya"
+    "1870",
+    "1892",
+    "1882",
+    "1862"
    ],
-   "answer": 1,
-   "note": "The Calling of Saint Matthew was painted by Caravaggio in 1600."
+   "answer": 3,
+   "note": "The Battle of Shiloh took place in 1862."
   },
   {
    "name": "history",
    "title": "Today in history",
-   "big": "December 9",
-   "sub": "Born on this day: John Milton, English poet and civil servant",
+   "big": "December 10",
+   "sub": "Born on this day: Emily Dickinson, American poet",
    "prompt": "What year was it?",
    "options": [
-    "1593",
-    "1603",
-    "1608",
-    "1633"
+    "1805",
+    "1820",
+    "1830",
+    "1845"
    ],
    "answer": 2,
-   "note": "December 9, 1608"
+   "note": "December 10, 1830"
   }
  ]
 }
