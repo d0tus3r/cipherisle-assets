@@ -1,23 +1,23 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "feeds": {
   "quote": {
    "title": "Quote of the Day",
-   "cipher": "A CNMY QYMYF WZOY NWFZHH N HONVV LZU LYDZFY PCZ BFYP CAH ZPQ WCFAHRONH RFYY. A RCAQE AR TSARY N BZZK AKYN.",
-   "text": "I have never come across a small boy before who grew his own Christmas tree. I think it quite a good idea.",
-   "credit": "Amy Le Feuvre",
+   "cipher": "V LH LCJLFX DLQQF JDGR V DGLU KT EDG NKKO TKUEIRG KT KEDGUX. OLVXF DLX CKRN YGGR L OGLU TUVGRO KT HVRG, LRO V DGLUEVCF JVXD DGU SKF.",
+   "text": "I am always happy when I hear of the good fortune of others. Daisy has long been a dear friend of mine, and I heartily wish her joy.",
+   "credit": "Marie Corelli",
    "hint": [
-    "Y",
+    "G",
     "E"
    ]
   },
   "verse": {
    "title": "Verse of the Day",
-   "cipher": "DIJSVNI MUW ZKHTFPCTFEFINN TN DIMMIG MUSF ZTBI, XW ZTYN NUSZZ YGSTNI MUII.",
-   "text": "Because thy lovingkindness is better than life, my lips shall praise thee.",
-   "credit": "Psalm 63:3",
+   "cipher": "IJQ RY UIOQ ZJKD KRYV, KIMY RYYQ, IJQ HYFICY DB PDXYKDZUJYUU: BDC I VIJ'U AOBY PDJUOUKYKR JDK OJ KRY IHZJQIJPY DB KRY KROJSU FROPR RY EDUUYUUYKR.",
+   "text": "And he said unto them, Take heed, and beware of covetousness: for a man's life consisteth not in the abundance of the things which he possesseth.",
+   "credit": "Luke 12:15",
    "hint": [
-    "I",
+    "Y",
     "E"
    ]
   }
@@ -26,45 +26,45 @@
   {
    "name": "word",
    "title": "Forgotten word of the day",
-   "big": "ensample",
-   "sub": "noun",
+   "big": "bouge",
+   "sub": "verb",
    "prompt": "What does it mean?",
    "options": [
-    "A coarse kind of linen.",
-    "The yellowlegs.",
-    "The lapwing, or pewit.",
-    "An example; a pattern or model for imitation."
+    "To deprive of the helmet.",
+    "To call from or back again.",
+    "To swell out.",
+    "To make sure or safe; to assure."
    ],
-   "answer": 3,
-   "note": "An example; a pattern or model for imitation."
+   "answer": 2,
+   "note": "To swell out."
   },
   {
    "name": "fact",
    "title": "Fact of the day",
-   "big": "In what year did the Battle of Shiloh take place?",
+   "big": "What is the chemical symbol for radium?",
    "options": [
-    "1870",
-    "1892",
-    "1882",
-    "1862"
+    "Rg",
+    "Ra",
+    "Rh",
+    "Rf"
    ],
-   "answer": 3,
-   "note": "The Battle of Shiloh took place in 1862."
+   "answer": 1,
+   "note": "The chemical symbol for radium is Ra, and its atomic number is 88."
   },
   {
    "name": "history",
    "title": "Today in history",
-   "big": "December 10",
-   "sub": "Born on this day: Emily Dickinson, American poet",
+   "big": "December 11",
+   "sub": "Born on this day: Naguib Mahfouz, Egyptian writer",
    "prompt": "What year was it?",
    "options": [
-    "1805",
-    "1820",
-    "1830",
-    "1845"
+    "1905",
+    "1909",
+    "1911",
+    "1915"
    ],
    "answer": 2,
-   "note": "December 10, 1830"
+   "note": "December 11, 1911"
   }
  ]
 }
