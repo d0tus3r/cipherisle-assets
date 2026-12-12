@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-13",
+ "feeds": {
+  "quote": {
+   "title": "Quote of the Day",
+   "cipher": "EPSKS CJA WTEPLWI NSKQ UPSSKVOG LW EPS UGLFJES TK EPS ETCW, JWZ QSE CJA EPSKS JW JLK TV UPSSKVOGWSAA JYKTJZ EPJE EPS UGSJKSAE AOFFSK JLK JWZ YKLIPESAE AOFFSK AOW FLIPE PJNS SWZSJNTOKSZ ET ZLVVOAS LW NJLW.",
+   "text": "There was nothing very cheerful in the climate or the town, and yet was there an air of cheerfulness abroad that the clearest summer air and brightest summer sun might have endeavoured to diffuse in vain.",
+   "credit": "Charles Dickens",
+   "hint": [
+    "S",
+    "E"
+   ]
+  },
+  "verse": {
+   "title": "Verse of the Day",
+   "cipher": "KYDDMZ ZNG TYULF BRZY ZNW QYUC, JRC ZNG ZNYBXNZF FNJQQ OW WFZJOQMFNWC.",
+   "text": "Commit thy works unto the LORD, and thy thoughts shall be established.",
+   "credit": "Proverbs 16:3",
+   "hint": [
+    "Z",
+    "T"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "name": "word",
+   "title": "Forgotten word of the day",
+   "big": "triste",
+   "sub": "noun",
+   "prompt": "What does it mean?",
+   "options": [
+    "The saibling.",
+    "The quality or state of being renewable.",
+    "Entrance or place of a door.",
+    "A cattle fair."
+   ],
+   "answer": 3,
+   "note": "A cattle fair."
+  },
+  {
+   "name": "fact",
+   "title": "Fact of the day",
+   "big": "What is the capital of Rhode Island?",
+   "options": [
+    "Columbia",
+    "Concord",
+    "Baton Rouge",
+    "Providence"
+   ],
+   "answer": 3,
+   "note": "The capital of Rhode Island is Providence."
+  },
+  {
+   "name": "history",
+   "title": "Today in history",
+   "big": "December 13",
+   "sub": "Born on this day: Heinrich Heine, German poet, writer and literary critic",
+   "prompt": "What year was it?",
+   "options": [
+    "1767",
+    "1787",
+    "1797",
+    "1817"
+   ],
+   "answer": 2,
+   "note": "December 13, 1797"
+  }
+ ]
+}

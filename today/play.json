@@ -1,24 +1,24 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "feeds": {
   "quote": {
    "title": "Quote of the Day",
-   "cipher": "V LH LCJLFX DLQQF JDGR V DGLU KT EDG NKKO TKUEIRG KT KEDGUX. OLVXF DLX CKRN YGGR L OGLU TUVGRO KT HVRG, LRO V DGLUEVCF JVXD DGU SKF.",
-   "text": "I am always happy when I hear of the good fortune of others. Daisy has long been a dear friend of mine, and I heartily wish her joy.",
-   "credit": "Marie Corelli",
+   "cipher": "LZTVE YL HAA EQRTR KPVE OR XYYS VARZXQZJX, — HJS VRWYJS, H LZJR JZXQE LYT WQTZVEKHV RCR.",
+   "text": "First of all there must be good sleighing, — and second, a fine night for Christmas eve.",
+   "credit": "Edward Everett Hale",
    "hint": [
-    "G",
+    "R",
     "E"
    ]
   },
   "verse": {
    "title": "Verse of the Day",
-   "cipher": "IJQ RY UIOQ ZJKD KRYV, KIMY RYYQ, IJQ HYFICY DB PDXYKDZUJYUU: BDC I VIJ'U AOBY PDJUOUKYKR JDK OJ KRY IHZJQIJPY DB KRY KROJSU FROPR RY EDUUYUUYKR.",
-   "text": "And he said unto them, Take heed, and beware of covetousness: for a man's life consisteth not in the abundance of the things which he possesseth.",
-   "credit": "Luke 12:15",
+   "cipher": "G RGPP FPODD ZNO PWVH MZ MPP ZGBOD: NGD YVMGDO DNMPP KWEZGESMPPC FO GE BC BWSZN.",
+   "text": "I will bless the LORD at all times: his praise shall continually be in my mouth.",
+   "credit": "Psalm 34:1",
    "hint": [
-    "Y",
-    "E"
+    "P",
+    "L"
    ]
   }
  },
@@ -26,45 +26,45 @@
   {
    "name": "word",
    "title": "Forgotten word of the day",
-   "big": "bouge",
-   "sub": "verb",
+   "big": "scambler",
+   "sub": "noun",
    "prompt": "What does it mean?",
    "options": [
-    "To deprive of the helmet.",
-    "To call from or back again.",
-    "To swell out.",
-    "To make sure or safe; to assure."
+    "A bold intruder upon the hospitality of others; a mealtime visitor.",
+    "A small stick or rod used as a spike in thatching; a splinter.",
+    "A bleacher of lines; a whitener; a whitster.",
+    "The process of straining; the matter strained; a strainer."
    ],
-   "answer": 2,
-   "note": "To swell out."
+   "answer": 0,
+   "note": "A bold intruder upon the hospitality of others; a mealtime visitor."
   },
   {
    "name": "fact",
    "title": "Fact of the day",
-   "big": "What is the chemical symbol for radium?",
+   "big": "Who was the 29th President of the United States?",
    "options": [
-    "Rg",
-    "Ra",
-    "Rh",
-    "Rf"
+    "Herbert Hoover",
+    "Warren G. Harding",
+    "William McKinley",
+    "Harry S. Truman"
    ],
    "answer": 1,
-   "note": "The chemical symbol for radium is Ra, and its atomic number is 88."
+   "note": "Warren G. Harding was the 29th President of the United States, taking office in 1921."
   },
   {
    "name": "history",
    "title": "Today in history",
-   "big": "December 11",
-   "sub": "Born on this day: Naguib Mahfouz, Egyptian writer",
+   "big": "December 12",
+   "sub": "Born on this day: Gustave Flaubert, French novelist",
    "prompt": "What year was it?",
    "options": [
-    "1905",
-    "1909",
-    "1911",
-    "1915"
+    "1801",
+    "1811",
+    "1821",
+    "1851"
    ],
    "answer": 2,
-   "note": "December 11, 1911"
+   "note": "December 12, 1821"
   }
  ]
 }
