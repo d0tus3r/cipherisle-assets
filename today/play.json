@@ -1,24 +1,24 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "feeds": {
   "quote": {
    "title": "Quote of the Day",
-   "cipher": "LZTVE YL HAA EQRTR KPVE OR XYYS VARZXQZJX, — HJS VRWYJS, H LZJR JZXQE LYT WQTZVEKHV RCR.",
-   "text": "First of all there must be good sleighing, — and second, a fine night for Christmas eve.",
-   "credit": "Edward Everett Hale",
+   "cipher": "EPSKS CJA WTEPLWI NSKQ UPSSKVOG LW EPS UGLFJES TK EPS ETCW, JWZ QSE CJA EPSKS JW JLK TV UPSSKVOGWSAA JYKTJZ EPJE EPS UGSJKSAE AOFFSK JLK JWZ YKLIPESAE AOFFSK AOW FLIPE PJNS SWZSJNTOKSZ ET ZLVVOAS LW NJLW.",
+   "text": "There was nothing very cheerful in the climate or the town, and yet was there an air of cheerfulness abroad that the clearest summer air and brightest summer sun might have endeavoured to diffuse in vain.",
+   "credit": "Charles Dickens",
    "hint": [
-    "R",
+    "S",
     "E"
    ]
   },
   "verse": {
    "title": "Verse of the Day",
-   "cipher": "G RGPP FPODD ZNO PWVH MZ MPP ZGBOD: NGD YVMGDO DNMPP KWEZGESMPPC FO GE BC BWSZN.",
-   "text": "I will bless the LORD at all times: his praise shall continually be in my mouth.",
-   "credit": "Psalm 34:1",
+   "cipher": "KYDDMZ ZNG TYULF BRZY ZNW QYUC, JRC ZNG ZNYBXNZF FNJQQ OW WFZJOQMFNWC.",
+   "text": "Commit thy works unto the LORD, and thy thoughts shall be established.",
+   "credit": "Proverbs 16:3",
    "hint": [
-    "P",
-    "L"
+    "Z",
+    "T"
    ]
   }
  },
@@ -26,45 +26,45 @@
   {
    "name": "word",
    "title": "Forgotten word of the day",
-   "big": "scambler",
+   "big": "triste",
    "sub": "noun",
    "prompt": "What does it mean?",
    "options": [
-    "A bold intruder upon the hospitality of others; a mealtime visitor.",
-    "A small stick or rod used as a spike in thatching; a splinter.",
-    "A bleacher of lines; a whitener; a whitster.",
-    "The process of straining; the matter strained; a strainer."
+    "The saibling.",
+    "The quality or state of being renewable.",
+    "Entrance or place of a door.",
+    "A cattle fair."
    ],
-   "answer": 0,
-   "note": "A bold intruder upon the hospitality of others; a mealtime visitor."
+   "answer": 3,
+   "note": "A cattle fair."
   },
   {
    "name": "fact",
    "title": "Fact of the day",
-   "big": "Who was the 29th President of the United States?",
+   "big": "What is the capital of Rhode Island?",
    "options": [
-    "Herbert Hoover",
-    "Warren G. Harding",
-    "William McKinley",
-    "Harry S. Truman"
+    "Columbia",
+    "Concord",
+    "Baton Rouge",
+    "Providence"
    ],
-   "answer": 1,
-   "note": "Warren G. Harding was the 29th President of the United States, taking office in 1921."
+   "answer": 3,
+   "note": "The capital of Rhode Island is Providence."
   },
   {
    "name": "history",
    "title": "Today in history",
-   "big": "December 12",
-   "sub": "Born on this day: Gustave Flaubert, French novelist",
+   "big": "December 13",
+   "sub": "Born on this day: Heinrich Heine, German poet, writer and literary critic",
    "prompt": "What year was it?",
    "options": [
-    "1801",
-    "1811",
-    "1821",
-    "1851"
+    "1767",
+    "1787",
+    "1797",
+    "1817"
    ],
    "answer": 2,
-   "note": "December 12, 1821"
+   "note": "December 13, 1797"
   }
  ]
 }
