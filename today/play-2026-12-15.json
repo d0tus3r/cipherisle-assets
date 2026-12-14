@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-15",
+ "feeds": {
+  "quote": {
+   "title": "Quote of the Day",
+   "cipher": "MNF WZVUQH CA MNF VXWF-WCH ACWWCOFG; Z PFKFDCQV EC HKZIF MNZM UM NZE ZWW MNF GUHQUMV CA, ZQG KFZWWV UE, Z KFWUHUCXE KUMF.",
+   "text": "The laying of the yule-log followed; a ceremony so grave that it has all the dignity of, and really is, a religious rite.",
+   "credit": "Thomas A. Janvier",
+   "hint": [
+    "F",
+    "E"
+   ]
+  },
+  "verse": {
+   "title": "Verse of the Day",
+   "cipher": "FEZ JZJQDM QG FEZ CHWF LW NIZWWZA: NHF FEZ YBJZ QG FEZ KLOSZA WEBII DQF.",
+   "text": "The memory of the just is blessed: but the name of the wicked shall rot.",
+   "credit": "Proverbs 10:7",
+   "hint": [
+    "Z",
+    "E"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "name": "word",
+   "title": "Forgotten word of the day",
+   "big": "besnow",
+   "sub": "verb",
+   "prompt": "What does it mean?",
+   "options": [
+    "To scatter like snow; to cover thick, as with snow flakes.",
+    "To deprive of a crown; to discrown.",
+    "To cure, as herrings, by salting and smoking them; to bloat.",
+    "To catch; to grasp; to insnare."
+   ],
+   "answer": 0,
+   "note": "To scatter like snow; to cover thick, as with snow flakes."
+  },
+  {
+   "name": "fact",
+   "title": "Fact of the day",
+   "big": "Who painted The Oath of the Horatii?",
+   "options": [
+    "Jacques-Louis David",
+    "Vincent van Gogh",
+    "Eugene Delacroix",
+    "Diego Velazquez"
+   ],
+   "answer": 0,
+   "note": "The Oath of the Horatii was painted by Jacques-Louis David in 1784."
+  },
+  {
+   "name": "history",
+   "title": "Today in history",
+   "big": "December 15",
+   "sub": "Born on this day: Henry Charles Carey, American economist and publisher",
+   "prompt": "What year was it?",
+   "options": [
+    "1788",
+    "1793",
+    "1808",
+    "1813"
+   ],
+   "answer": 1,
+   "note": "December 15, 1793"
+  }
+ ]
+}

@@ -1,24 +1,24 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "feeds": {
   "quote": {
    "title": "Quote of the Day",
-   "cipher": "EPSKS CJA WTEPLWI NSKQ UPSSKVOG LW EPS UGLFJES TK EPS ETCW, JWZ QSE CJA EPSKS JW JLK TV UPSSKVOGWSAA JYKTJZ EPJE EPS UGSJKSAE AOFFSK JLK JWZ YKLIPESAE AOFFSK AOW FLIPE PJNS SWZSJNTOKSZ ET ZLVVOAS LW NJLW.",
-   "text": "There was nothing very cheerful in the climate or the town, and yet was there an air of cheerfulness abroad that the clearest summer air and brightest summer sun might have endeavoured to diffuse in vain.",
-   "credit": "Charles Dickens",
+   "cipher": "SBQ KSGJJK, SBQ NDJPAZK, SBQ VDPZSGUZK, NDPCSK, KSGSPQK, KOJQZFDPCK, GCQ GJJ NCDIZQF VDC NBCUKSAGK.",
+   "text": "The stalls, the columns, the fountains, courts, statues, splendours, are all crowned for Christmas.",
+   "credit": "William Makepeace Thackeray",
    "hint": [
-    "S",
-    "E"
+    "K",
+    "S"
    ]
   },
   "verse": {
    "title": "Verse of the Day",
-   "cipher": "KYDDMZ ZNG TYULF BRZY ZNW QYUC, JRC ZNG ZNYBXNZF FNJQQ OW WFZJOQMFNWC.",
-   "text": "Commit thy works unto the LORD, and thy thoughts shall be established.",
-   "credit": "Proverbs 16:3",
+   "cipher": "BKG FHTQ BEJYG RH RYEXK WKCHQK PKX, GYNG GYKF PNF RKK FHTQ JHHZ VHQSR, NXZ JBHQECF FHTQ CNGYKQ VYEMY ER EX YKNOKX.",
+   "text": "Let your light so shine before men, that they may see your good works, and glorify your Father which is in heaven.",
+   "credit": "Matthew 5:16",
    "hint": [
-    "Z",
-    "T"
+    "K",
+    "E"
    ]
   }
  },
@@ -26,45 +26,45 @@
   {
    "name": "word",
    "title": "Forgotten word of the day",
-   "big": "triste",
-   "sub": "noun",
+   "big": "starproof",
+   "sub": "adjective",
    "prompt": "What does it mean?",
    "options": [
-    "The saibling.",
-    "The quality or state of being renewable.",
-    "Entrance or place of a door.",
-    "A cattle fair."
+    "Containing counsel or warning; hortatory; advisory.",
+    "Exceptional.",
+    "Full of thought; thoughtful.",
+    "Impervious to the light of the stars."
    ],
    "answer": 3,
-   "note": "A cattle fair."
+   "note": "Impervious to the light of the stars."
   },
   {
    "name": "fact",
    "title": "Fact of the day",
-   "big": "What is the capital of Rhode Island?",
+   "big": "What is the capital of El Salvador?",
    "options": [
-    "Columbia",
-    "Concord",
-    "Baton Rouge",
-    "Providence"
+    "Santiago",
+    "Guatemala City",
+    "San Salvador",
+    "Buenos Aires"
    ],
-   "answer": 3,
-   "note": "The capital of Rhode Island is Providence."
+   "answer": 2,
+   "note": "The capital of El Salvador is San Salvador."
   },
   {
    "name": "history",
    "title": "Today in history",
-   "big": "December 13",
-   "sub": "Born on this day: Heinrich Heine, German poet, writer and literary critic",
+   "big": "December 14",
+   "sub": "Born on this day: James Bruce, Scottish explorer and botanist",
    "prompt": "What year was it?",
    "options": [
-    "1767",
-    "1787",
-    "1797",
-    "1817"
+    "1710",
+    "1730",
+    "1735",
+    "1755"
    ],
-   "answer": 2,
-   "note": "December 13, 1797"
+   "answer": 1,
+   "note": "December 14, 1730"
   }
  ]
 }
