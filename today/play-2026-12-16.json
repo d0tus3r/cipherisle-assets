@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-16",
+ "feeds": {
+  "quote": {
+   "title": "Quote of the Day",
+   "cipher": "FNGBWNGA, ONZGAUL, HVV, VGB RL THJG RM XRN TZAUL BWHB QG QZVV FG JZAUVI HOOGYBZXAGU XAG BX HAXBWGN ZA XRN WXTGL HAU XRB XO BWGT, XA BWZL HMMNXHYWZAC YWNZLBTHL UHI.",
+   "text": "Brethren, friends, all, let us make up our minds that we will be kindly affectioned one to another in our homes and out of them, on this approaching Christmas day.",
+   "credit": "Cyrus Townsend Brady",
+   "hint": [
+    "G",
+    "E"
+   ]
+  },
+  "verse": {
+   "title": "Verse of the Day",
+   "cipher": "HEG WGIZ QW HEG TQZA BM HEG CGOBKKBKO QW UBMAQS: I OQQA XKAGZMHIKABKO EIYG ITT HEGJ HEIH AQ EBM VQSSIKASGKHM: EBM NZIBMG GKAXZGHE WQZ GYGZ.",
+   "text": "The fear of the LORD is the beginning of wisdom: a good understanding have all they that do his commandments: his praise endureth for ever.",
+   "credit": "Psalm 111:10",
+   "hint": [
+    "G",
+    "E"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "name": "word",
+   "title": "Forgotten word of the day",
+   "big": "sipage",
+   "sub": "noun",
+   "prompt": "What does it mean?",
+   "options": [
+    "A small ulcerous swelling, coming suddenly; also, a whitlow.",
+    "Light land; rosland.",
+    "A small lake; a pond.",
+    "Water that seeped or oozed through a porous soil."
+   ],
+   "answer": 3,
+   "note": "Water that seeped or oozed through a porous soil."
+  },
+  {
+   "name": "fact",
+   "title": "Fact of the day",
+   "big": "In what year did the Battle of Tours take place?",
+   "options": [
+    "722",
+    "752",
+    "732",
+    "727"
+   ],
+   "answer": 2,
+   "note": "The Battle of Tours took place in 732."
+  },
+  {
+   "name": "history",
+   "title": "Today in history",
+   "big": "December 16",
+   "sub": "Born on this day: Ludwig van Beethoven, German composer",
+   "prompt": "What year was it?",
+   "options": [
+    "1750",
+    "1755",
+    "1770",
+    "1785"
+   ],
+   "answer": 2,
+   "note": "December 16, 1770"
+  }
+ ]
+}
