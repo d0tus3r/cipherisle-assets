@@ -1,23 +1,23 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "feeds": {
   "quote": {
    "title": "Quote of the Day",
-   "cipher": "MNF WZVUQH CA MNF VXWF-WCH ACWWCOFG; Z PFKFDCQV EC HKZIF MNZM UM NZE ZWW MNF GUHQUMV CA, ZQG KFZWWV UE, Z KFWUHUCXE KUMF.",
-   "text": "The laying of the yule-log followed; a ceremony so grave that it has all the dignity of, and really is, a religious rite.",
-   "credit": "Thomas A. Janvier",
+   "cipher": "FNGBWNGA, ONZGAUL, HVV, VGB RL THJG RM XRN TZAUL BWHB QG QZVV FG JZAUVI HOOGYBZXAGU XAG BX HAXBWGN ZA XRN WXTGL HAU XRB XO BWGT, XA BWZL HMMNXHYWZAC YWNZLBTHL UHI.",
+   "text": "Brethren, friends, all, let us make up our minds that we will be kindly affectioned one to another in our homes and out of them, on this approaching Christmas day.",
+   "credit": "Cyrus Townsend Brady",
    "hint": [
-    "F",
+    "G",
     "E"
    ]
   },
   "verse": {
    "title": "Verse of the Day",
-   "cipher": "FEZ JZJQDM QG FEZ CHWF LW NIZWWZA: NHF FEZ YBJZ QG FEZ KLOSZA WEBII DQF.",
-   "text": "The memory of the just is blessed: but the name of the wicked shall rot.",
-   "credit": "Proverbs 10:7",
+   "cipher": "HEG WGIZ QW HEG TQZA BM HEG CGOBKKBKO QW UBMAQS. ITT HEQMG UEQ AQ EBM UQZD EIYG I OQQA XKAGZMHIKABKO. EBM NZIBMG GKAXZGM WQZGYGZ!",
+   "text": "The fear of the LORD is the beginning of wisdom. All those who do his work have a good understanding. His praise endures forever!",
+   "credit": "Psalm 111:10",
    "hint": [
-    "Z",
+    "G",
     "E"
    ]
   }
@@ -26,45 +26,45 @@
   {
    "name": "word",
    "title": "Forgotten word of the day",
-   "big": "besnow",
-   "sub": "verb",
+   "big": "sipage",
+   "sub": "noun",
    "prompt": "What does it mean?",
    "options": [
-    "To scatter like snow; to cover thick, as with snow flakes.",
-    "To deprive of a crown; to discrown.",
-    "To cure, as herrings, by salting and smoking them; to bloat.",
-    "To catch; to grasp; to insnare."
+    "A small ulcerous swelling.",
+    "Light land.",
+    "A small lake.",
+    "Water that seeped or oozed through a porous soil."
    ],
-   "answer": 0,
-   "note": "To scatter like snow; to cover thick, as with snow flakes."
+   "answer": 3,
+   "note": "Water that seeped or oozed through a porous soil."
   },
   {
    "name": "fact",
    "title": "Fact of the day",
-   "big": "Who painted The Oath of the Horatii?",
+   "big": "In what year did the Battle of Tours take place?",
    "options": [
-    "Jacques-Louis David",
-    "Vincent van Gogh",
-    "Eugene Delacroix",
-    "Diego Velazquez"
+    "722",
+    "752",
+    "732",
+    "727"
    ],
-   "answer": 0,
-   "note": "The Oath of the Horatii was painted by Jacques-Louis David in 1784."
+   "answer": 2,
+   "note": "The Battle of Tours took place in 732."
   },
   {
    "name": "history",
    "title": "Today in history",
-   "big": "December 15",
-   "sub": "Born on this day: Henry Charles Carey, American economist and publisher",
+   "big": "December 16",
+   "sub": "Born on this day: Jane Austen, English novelist",
    "prompt": "What year was it?",
    "options": [
-    "1788",
-    "1793",
-    "1808",
-    "1813"
+    "1760",
+    "1775",
+    "1790",
+    "1805"
    ],
    "answer": 1,
-   "note": "December 15, 1793"
+   "note": "December 16, 1775"
   }
  ]
 }

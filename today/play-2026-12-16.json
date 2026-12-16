@@ -13,8 +13,8 @@
   },
   "verse": {
    "title": "Verse of the Day",
-   "cipher": "HEG WGIZ QW HEG TQZA BM HEG CGOBKKBKO QW UBMAQS: I OQQA XKAGZMHIKABKO EIYG ITT HEGJ HEIH AQ EBM VQSSIKASGKHM: EBM NZIBMG GKAXZGHE WQZ GYGZ.",
-   "text": "The fear of the LORD is the beginning of wisdom: a good understanding have all they that do his commandments: his praise endureth for ever.",
+   "cipher": "HEG WGIZ QW HEG TQZA BM HEG CGOBKKBKO QW UBMAQS. ITT HEQMG UEQ AQ EBM UQZD EIYG I OQQA XKAGZMHIKABKO. EBM NZIBMG GKAXZGM WQZGYGZ!",
+   "text": "The fear of the LORD is the beginning of wisdom. All those who do his work have a good understanding. His praise endures forever!",
    "credit": "Psalm 111:10",
    "hint": [
     "G",
@@ -30,9 +30,9 @@
    "sub": "noun",
    "prompt": "What does it mean?",
    "options": [
-    "A small ulcerous swelling, coming suddenly; also, a whitlow.",
-    "Light land; rosland.",
-    "A small lake; a pond.",
+    "A small ulcerous swelling.",
+    "Light land.",
+    "A small lake.",
     "Water that seeped or oozed through a porous soil."
    ],
    "answer": 3,
@@ -55,16 +55,16 @@
    "name": "history",
    "title": "Today in history",
    "big": "December 16",
-   "sub": "Born on this day: Ludwig van Beethoven, German composer",
+   "sub": "Born on this day: Jane Austen, English novelist",
    "prompt": "What year was it?",
    "options": [
-    "1750",
-    "1755",
-    "1770",
-    "1785"
+    "1760",
+    "1775",
+    "1790",
+    "1805"
    ],
-   "answer": 2,
-   "note": "December 16, 1770"
+   "answer": 1,
+   "note": "December 16, 1775"
   }
  ]
 }
