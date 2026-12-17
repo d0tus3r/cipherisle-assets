@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-18",
+ "feeds": {
+  "quote": {
+   "title": "Quote of the Day",
+   "cipher": "W AUQXRHCWR OXEEZQ XR EB IBBO XL XH'R IBH HB GZ ZWH WNBEZ, WEO FBK WEO CZ CXIUH ZWH BKQE HBIZHUZQ.",
+   "text": "A Christmas dinner is no good if it's got to be eat alone, and you and me might eat ourn together.",
+   "credit": "Frank Richard Stockton",
+   "hint": [
+    "H",
+    "T"
+   ]
+  },
+  "verse": {
+   "title": "Verse of the Day",
+   "cipher": "ONZQAX PKX JYNG, TH AYMJ! ZJJ PKZP QA RQPKQS TX, ONZQAX KQA KYJH SZTX!",
+   "text": "Praise the LORD, my soul! All that is within me, praise his holy name!",
+   "credit": "Psalm 103:1",
+   "hint": [
+    "Q",
+    "I"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "name": "word",
+   "title": "Forgotten word of the day",
+   "big": "skare",
+   "sub": "",
+   "prompt": "What does it mean?",
+   "options": [
+    "A stupid fellow.",
+    "Again; anew; a second time; at once; speedily.",
+    "Wild; timid; shy.",
+    "Giving no sure footing; smooth; slippery."
+   ],
+   "answer": 2,
+   "note": "Wild; timid; shy."
+  },
+  {
+   "name": "fact",
+   "title": "Fact of the day",
+   "big": "James Buchanan was which President of the United States?",
+   "options": [
+    "11th",
+    "14th",
+    "15th",
+    "12th"
+   ],
+   "answer": 2,
+   "note": "James Buchanan was the 15th President of the United States, taking office in 1857."
+  },
+  {
+   "name": "history",
+   "title": "Today in history",
+   "big": "December 18",
+   "sub": "Born on this day: Saki (H. H. Munro), British short-story writer",
+   "prompt": "What year was it?",
+   "options": [
+    "1850",
+    "1860",
+    "1870",
+    "1885"
+   ],
+   "answer": 2,
+   "note": "December 18, 1870"
+  }
+ ]
+}

@@ -1,24 +1,24 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "feeds": {
   "quote": {
    "title": "Quote of the Day",
-   "cipher": "FNGBWNGA, ONZGAUL, HVV, VGB RL THJG RM XRN TZAUL BWHB QG QZVV FG JZAUVI HOOGYBZXAGU XAG BX HAXBWGN ZA XRN WXTGL HAU XRB XO BWGT, XA BWZL HMMNXHYWZAC YWNZLBTHL UHI.",
-   "text": "Brethren, friends, all, let us make up our minds that we will be kindly affectioned one to another in our homes and out of them, on this approaching Christmas day.",
-   "credit": "Cyrus Townsend Brady",
+   "cipher": "PLX TYS JTGZI LZM NTP MTGX CTCRTQI RZISD ZIS QZN STYYM LES EI PLX RYTPLXM RLXMP, ZIS JX ZYYTJ PT NEKX RLQEMPGZM Z YEPPYX JLEQY TB TAQ TJI EI Z EIMENIEBERZIP MTQP TB MPDYX.",
+   "text": "The old woman has got some popcorn candy and rag dolls hid in the clothes chest, and we allow to give Christmas a little whirl of our own in a insignificant sort of style.",
+   "credit": "O. Henry",
    "hint": [
-    "G",
-    "E"
+    "T",
+    "O"
    ]
   },
   "verse": {
    "title": "Verse of the Day",
-   "cipher": "HEG WGIZ QW HEG TQZA BM HEG CGOBKKBKO QW UBMAQS. ITT HEQMG UEQ AQ EBM UQZD EIYG I OQQA XKAGZMHIKABKO. EBM NZIBMG GKAXZGM WQZGYGZ!",
-   "text": "The fear of the LORD is the beginning of wisdom. All those who do his work have a good understanding. His praise endures forever!",
-   "credit": "Psalm 111:10",
+   "cipher": "ZSO NFOGZ SOW TNCQS AUQS AUZMNT. DUGM UGZQWCKQUNG UZ NG SOW QNGLCO.",
+   "text": "She opens her mouth with wisdom. Kind instruction is on her tongue.",
+   "credit": "Proverbs 31:26",
    "hint": [
-    "G",
-    "E"
+    "N",
+    "O"
    ]
   }
  },
@@ -26,45 +26,45 @@
   {
    "name": "word",
    "title": "Forgotten word of the day",
-   "big": "sipage",
+   "big": "skimback",
    "sub": "noun",
    "prompt": "What does it mean?",
    "options": [
-    "A small ulcerous swelling.",
-    "Light land.",
-    "A small lake.",
-    "Water that seeped or oozed through a porous soil."
+    "Entrance or place of a door.",
+    "Opposition or resistance of matter to force.",
+    "The quillback.",
+    "Petty theft."
    ],
-   "answer": 3,
-   "note": "Water that seeped or oozed through a porous soil."
+   "answer": 2,
+   "note": "The quillback."
   },
   {
    "name": "fact",
    "title": "Fact of the day",
-   "big": "In what year did the Battle of Tours take place?",
+   "big": "Which element has the chemical symbol Ni?",
    "options": [
-    "722",
-    "752",
-    "732",
-    "727"
+    "nickel",
+    "copper",
+    "krypton",
+    "arsenic"
    ],
-   "answer": 2,
-   "note": "The Battle of Tours took place in 732."
+   "answer": 0,
+   "note": "The chemical symbol for nickel is Ni, and its atomic number is 28."
   },
   {
    "name": "history",
    "title": "Today in history",
-   "big": "December 16",
-   "sub": "Born on this day: Jane Austen, English novelist",
+   "big": "December 17",
+   "sub": "Born on this day: Humphry Davy, British chemist",
    "prompt": "What year was it?",
    "options": [
-    "1760",
-    "1775",
-    "1790",
-    "1805"
+    "1763",
+    "1773",
+    "1778",
+    "1808"
    ],
-   "answer": 1,
-   "note": "December 16, 1775"
+   "answer": 2,
+   "note": "December 17, 1778"
   }
  ]
 }
