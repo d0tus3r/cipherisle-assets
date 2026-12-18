@@ -1,24 +1,24 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "feeds": {
   "quote": {
    "title": "Quote of the Day",
-   "cipher": "PLX TYS JTGZI LZM NTP MTGX CTCRTQI RZISD ZIS QZN STYYM LES EI PLX RYTPLXM RLXMP, ZIS JX ZYYTJ PT NEKX RLQEMPGZM Z YEPPYX JLEQY TB TAQ TJI EI Z EIMENIEBERZIP MTQP TB MPDYX.",
-   "text": "The old woman has got some popcorn candy and rag dolls hid in the clothes chest, and we allow to give Christmas a little whirl of our own in a insignificant sort of style.",
-   "credit": "O. Henry",
+   "cipher": "W AUQXRHCWR OXEEZQ XR EB IBBO XL XH'R IBH HB GZ ZWH WNBEZ, WEO FBK WEO CZ CXIUH ZWH BKQE HBIZHUZQ.",
+   "text": "A Christmas dinner is no good if it's got to be eat alone, and you and me might eat ourn together.",
+   "credit": "Frank Richard Stockton",
    "hint": [
-    "T",
-    "O"
+    "H",
+    "T"
    ]
   },
   "verse": {
    "title": "Verse of the Day",
-   "cipher": "ZSO NFOGZ SOW TNCQS AUQS AUZMNT. DUGM UGZQWCKQUNG UZ NG SOW QNGLCO.",
-   "text": "She opens her mouth with wisdom. Kind instruction is on her tongue.",
-   "credit": "Proverbs 31:26",
+   "cipher": "ONZQAX PKX JYNG, TH AYMJ! ZJJ PKZP QA RQPKQS TX, ONZQAX KQA KYJH SZTX!",
+   "text": "Praise the LORD, my soul! All that is within me, praise his holy name!",
+   "credit": "Psalm 103:1",
    "hint": [
-    "N",
-    "O"
+    "Q",
+    "I"
    ]
   }
  },
@@ -26,45 +26,45 @@
   {
    "name": "word",
    "title": "Forgotten word of the day",
-   "big": "skimback",
-   "sub": "noun",
+   "big": "skare",
+   "sub": "",
    "prompt": "What does it mean?",
    "options": [
-    "Entrance or place of a door.",
-    "Opposition or resistance of matter to force.",
-    "The quillback.",
-    "Petty theft."
+    "A stupid fellow.",
+    "Again; anew; a second time; at once; speedily.",
+    "Wild; timid; shy.",
+    "Giving no sure footing; smooth; slippery."
    ],
    "answer": 2,
-   "note": "The quillback."
+   "note": "Wild; timid; shy."
   },
   {
    "name": "fact",
    "title": "Fact of the day",
-   "big": "Which element has the chemical symbol Ni?",
+   "big": "James Buchanan was which President of the United States?",
    "options": [
-    "nickel",
-    "copper",
-    "krypton",
-    "arsenic"
+    "11th",
+    "14th",
+    "15th",
+    "12th"
    ],
-   "answer": 0,
-   "note": "The chemical symbol for nickel is Ni, and its atomic number is 28."
+   "answer": 2,
+   "note": "James Buchanan was the 15th President of the United States, taking office in 1857."
   },
   {
    "name": "history",
    "title": "Today in history",
-   "big": "December 17",
-   "sub": "Born on this day: Humphry Davy, British chemist",
+   "big": "December 18",
+   "sub": "Born on this day: Saki (H. H. Munro), British short-story writer",
    "prompt": "What year was it?",
    "options": [
-    "1763",
-    "1773",
-    "1778",
-    "1808"
+    "1850",
+    "1860",
+    "1870",
+    "1885"
    ],
    "answer": 2,
-   "note": "December 17, 1778"
+   "note": "December 18, 1870"
   }
  ]
 }
