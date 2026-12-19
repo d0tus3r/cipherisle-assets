@@ -10175,12 +10175,12 @@
    "word": {
     "word": "effulge",
     "pos": "v",
-    "definition": "To cause to shine with abundance of light; to radiate; to beam.",
+    "definition": "To cause to shine; to radiate; to beam.",
     "options": [
-     "To make rattle; to scold vociferously; to cry down.",
-     "To daub, soil, or make foul with spawl or spittle.",
+     "To scold vociferously; to cry down.",
+     "To make foul with spittle.",
      "To change in physical properties but not in substance.",
-     "To cause to shine with abundance of light; to radiate; to beam."
+     "To cause to shine; to radiate; to beam."
     ],
     "answer": 3,
     "source": "webster"
@@ -10316,7 +10316,7 @@
     "source": "webster"
    },
    "fact": {
-    "question": "In what year was A Bar at the Folies-Bergere painted?",
+    "question": "What year was A Bar at the Folies-Bergere painted?",
     "options": [
      "1874",
      "1883",
@@ -10504,8 +10504,8 @@
     "options": [
      "Ghastly; preternatural.",
      "Wet and dirty; begrimed.",
-     "Not questioned or doubtful; evident; certain.",
-     "Capable of being disposed of in traffic; marketable."
+     "Not doubtful; evident; certain.",
+     "Capable of being sold; marketable."
     ],
     "answer": 1,
     "source": "webster"
