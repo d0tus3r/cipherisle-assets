@@ -1,24 +1,24 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "feeds": {
   "quote": {
    "title": "Quote of the Day",
-   "cipher": "W AUQXRHCWR OXEEZQ XR EB IBBO XL XH'R IBH HB GZ ZWH WNBEZ, WEO FBK WEO CZ CXIUH ZWH BKQE HBIZHUZQ.",
-   "text": "A Christmas dinner is no good if it's got to be eat alone, and you and me might eat ourn together.",
-   "credit": "Frank Richard Stockton",
+   "cipher": "PNA TFVPSAPXA FV VPFSS NOCJ OB FC KRIT-NXOVAV RCQ YFPGNACV RP GNIFVPTRV; RCQ PNA LXOCJ TAC NRMA PNA BIFMFSAJA XK YFVVFCJ PNA JFISV OCQAI FP, BSOGYFCJ ARGN PFTA R DAIIL KIXT PNA DOVN.",
+   "text": "The mistletoe is still hung up in farm-houses and kitchens at Christmas; and the young men have the privilege of kissing the girls under it, plucking each time a berry from the bush.",
+   "credit": "Washington Irving",
    "hint": [
-    "H",
-    "T"
+    "A",
+    "E"
    ]
   },
   "verse": {
    "title": "Verse of the Day",
-   "cipher": "ONZQAX PKX JYNG, TH AYMJ! ZJJ PKZP QA RQPKQS TX, ONZQAX KQA KYJH SZTX!",
-   "text": "Praise the LORD, my soul! All that is within me, praise his holy name!",
-   "credit": "Psalm 103:1",
+   "cipher": "DKNG ZSO XJN WSDG, ZSO DJXX GSQ IN LHVLJW. ZNY, ZSO DJXX XJN WSDG, LGW ZSOV YXNNC DJXX IN YDNNQ.",
+   "text": "When you lie down, you will not be afraid. Yes, you will lie down, and your sleep will be sweet.",
+   "credit": "Proverbs 3:24",
    "hint": [
-    "Q",
-    "I"
+    "N",
+    "E"
    ]
   }
  },
@@ -26,45 +26,45 @@
   {
    "name": "word",
    "title": "Forgotten word of the day",
-   "big": "skare",
-   "sub": "",
+   "big": "cowish",
+   "sub": "adjective",
    "prompt": "What does it mean?",
    "options": [
-    "A stupid fellow.",
-    "Again; anew; a second time; at once; speedily.",
-    "Wild; timid; shy.",
-    "Giving no sure footing; smooth; slippery."
+    "Handy; neat; handsome; notable.",
+    "Haughty; purse-proud.",
+    "Coming from outward causes; superadded.",
+    "Timorous; fearful; cowardly."
    ],
-   "answer": 2,
-   "note": "Wild; timid; shy."
+   "answer": 3,
+   "note": "Timorous; fearful; cowardly."
   },
   {
    "name": "fact",
    "title": "Fact of the day",
-   "big": "James Buchanan was which President of the United States?",
+   "big": "Bismarck is the capital of which US state?",
    "options": [
-    "11th",
-    "14th",
-    "15th",
-    "12th"
+    "North Dakota",
+    "Delaware",
+    "Idaho",
+    "South Dakota"
    ],
-   "answer": 2,
-   "note": "James Buchanan was the 15th President of the United States, taking office in 1857."
+   "answer": 0,
+   "note": "The capital of North Dakota is Bismarck."
   },
   {
    "name": "history",
    "title": "Today in history",
-   "big": "December 18",
-   "sub": "Born on this day: Saki (H. H. Munro), British short-story writer",
+   "big": "December 19",
+   "sub": "Born on this day: Eleanor H. Porter, American novelist",
    "prompt": "What year was it?",
    "options": [
-    "1850",
-    "1860",
-    "1870",
-    "1885"
+    "1838",
+    "1868",
+    "1888",
+    "1898"
    ],
-   "answer": 2,
-   "note": "December 18, 1870"
+   "answer": 1,
+   "note": "December 19, 1868"
   }
  ]
 }
