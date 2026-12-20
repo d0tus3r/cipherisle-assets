@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-21",
+ "feeds": {
+  "quote": {
+   "title": "Quote of the Day",
+   "cipher": "VYY QGR BYU XGJAMQDVM XGRRJ AM AC QGRMR JRXANJBXAQARM BI IJARCUMGAN QGVQ GVTR YBMQ RTRJF QBKXG BI XBCURMXRCMABC.",
+   "text": "All the old Christmas cheer is in these reciprocities of friendship that have lost every touch of condescension.",
+   "credit": "Samuel McChord Crothers",
+   "hint": [
+    "R",
+    "E"
+   ]
+  },
+  "verse": {
+   "title": "Verse of the Day",
+   "cipher": "WFK LRPZ YKTSEK UAKGF SQZ AVMKZ SERQN OG. LK GSL FVG NARPD, GOTF NARPD SG RU WFK RQAD YRPQ GRQ RU WFK USWFKP, UOAA RU NPSTK SQZ WPOWF.",
+   "text": "The Word became flesh and lived among us. We saw his glory, such glory as of the only born Son of the Father, full of grace and truth.",
+   "credit": "John 1:14",
+   "hint": [
+    "K",
+    "E"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "name": "word",
+   "title": "Forgotten word of the day",
+   "big": "embassade",
+   "sub": "noun",
+   "prompt": "What does it mean?",
+   "options": [
+    "An introduction.",
+    "The mission of an ambassador.",
+    "A domestic animal two winters old.",
+    "A tough old goose; hence, coarse, bad food of any kind."
+   ],
+   "answer": 1,
+   "note": "The mission of an ambassador."
+  },
+  {
+   "name": "fact",
+   "title": "Fact of the day",
+   "big": "Who painted Cafe Terrace at Night?",
+   "options": [
+    "Pablo Picasso",
+    "Salvador Dali",
+    "Rene Magritte",
+    "Vincent van Gogh"
+   ],
+   "answer": 3,
+   "note": "Cafe Terrace at Night was painted by Vincent van Gogh in 1888."
+  },
+  {
+   "name": "history",
+   "title": "Today in history",
+   "big": "December 21",
+   "sub": "Born on this day: Benjamin Disraeli, British statesman",
+   "prompt": "What year was it?",
+   "options": [
+    "1774",
+    "1779",
+    "1794",
+    "1804"
+   ],
+   "answer": 3,
+   "note": "December 21, 1804"
+  }
+ ]
+}
