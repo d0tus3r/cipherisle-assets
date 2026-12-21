@@ -1,24 +1,24 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "feeds": {
   "quote": {
    "title": "Quote of the Day",
-   "cipher": "IN KSQQCNJ ICW YXO MYX PNABNQSPHQN SMXSZW STYHP XCPI ICA; IN CKNJ ICW YLLCKN CO PIN JYV-JSZW; SOJ JCJO'P PISX CP YON JNVQNN SP KIQCWPASW.",
-   "text": "He carried his own low temperature always about with him; he iced his office in the dog-days; and didn't thaw it one degree at Christmas.",
-   "credit": "Charles Dickens",
+   "cipher": "VYY QGR BYU XGJAMQDVM XGRRJ AM AC QGRMR JRXANJBXAQARM BI IJARCUMGAN QGVQ GVTR YBMQ RTRJF QBKXG BI XBCURMXRCMABC.",
+   "text": "All the old Christmas cheer is in these reciprocities of friendship that have lost every touch of condescension.",
+   "credit": "Samuel McChord Crothers",
    "hint": [
-    "N",
+    "R",
     "E"
    ]
   },
   "verse": {
    "title": "Verse of the Day",
-   "cipher": "KHJ N FPXSG XW DHJB ZH VW. N WHB XW LXTAB ZH VW; NBG ZPA LHTAJBQABZ YXSS DA HB PXW WPHVSGAJW. PXW BNQA YXSS DA FNSSAG YHBGAJKVS FHVBWASHJ, QXLPZO LHG, ATAJSNWZXBL KNZPAJ, RJXBFA HK RANFA.",
-   "text": "For a child is born to us. A son is given to us; and the government will be on his shoulders. His name will be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace.",
-   "credit": "Isaiah 9:6",
+   "cipher": "WFK LRPZ YKTSEK UAKGF SQZ AVMKZ SERQN OG. LK GSL FVG NARPD, GOTF NARPD SG RU WFK RQAD YRPQ GRQ RU WFK USWFKP, UOAA RU NPSTK SQZ WPOWF.",
+   "text": "The Word became flesh and lived among us. We saw his glory, such glory as of the only born Son of the Father, full of grace and truth.",
+   "credit": "John 1:14",
    "hint": [
-    "A",
-    "E"
+    "R",
+    "O"
    ]
   }
  },
@@ -26,45 +26,45 @@
   {
    "name": "word",
    "title": "Forgotten word of the day",
-   "big": "awanting",
-   "sub": "adjective",
+   "big": "embassade",
+   "sub": "noun",
    "prompt": "What does it mean?",
    "options": [
-    "Overgrown with rushes.",
-    "Missing; wanting.",
-    "Affected with madness; raging; furious.",
-    "Unlucky; unfortunate."
+    "An introduction.",
+    "The mission of an ambassador.",
+    "A domestic animal two winters old.",
+    "A tough old goose; hence, coarse, bad food of any kind."
    ],
    "answer": 1,
-   "note": "Missing; wanting."
+   "note": "The mission of an ambassador."
   },
   {
    "name": "fact",
    "title": "Fact of the day",
-   "big": "What is the capital of Croatia?",
+   "big": "Who painted Cafe Terrace at Night?",
    "options": [
-    "Bucharest",
-    "Podgorica",
-    "Zagreb",
-    "Vienna"
+    "Pablo Picasso",
+    "Salvador Dali",
+    "Rene Magritte",
+    "Vincent van Gogh"
    ],
-   "answer": 2,
-   "note": "The capital of Croatia is Zagreb."
+   "answer": 3,
+   "note": "Cafe Terrace at Night was painted by Vincent van Gogh in 1888."
   },
   {
    "name": "history",
    "title": "Today in history",
-   "big": "December 20",
-   "sub": "Born on this day: Edwin Abbott Abbott, British theologian and author",
+   "big": "December 21",
+   "sub": "Born on this day: Benjamin Disraeli, British statesman",
    "prompt": "What year was it?",
    "options": [
-    "1808",
-    "1838",
-    "1858",
-    "1863"
+    "1774",
+    "1779",
+    "1794",
+    "1804"
    ],
-   "answer": 1,
-   "note": "December 20, 1838"
+   "answer": 3,
+   "note": "December 21, 1804"
   }
  ]
 }
