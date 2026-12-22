@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-23",
+ "feeds": {
+  "quote": {
+   "title": "Quote of the Day",
+   "cipher": "MCBFGJGQ FCG ACSHYQGZ BQG YESZX, FCGI BQG CBVVI BUELF SF; ST FCGI BQG YESZX ZEFCSZX, FCGI BQG CBVVI BUELF YESZX ZEFCSZX.",
+   "text": "Whatever the children are doing, they are happy about it; if they are doing nothing, they are happy about doing nothing.",
+   "credit": "James Lane Allen",
+   "hint": [
+    "G",
+    "E"
+   ]
+  },
+  "verse": {
+   "title": "Verse of the Day",
+   "cipher": "WBP YLMPF GYHK WV WBPC, KVL'W AP YZUYHK, ZVU APBVFK, H AUHLM RVD MVVK LPNG VZ MUPYW SVR NBHOB NHFF AP WV YFF WBP XPVXFP.",
+   "text": "The angel said to them, Don't be afraid, for behold, I bring you good news of great joy which will be to all the people.",
+   "credit": "Luke 2:10",
+   "hint": [
+    "V",
+    "O"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "name": "word",
+   "title": "Forgotten word of the day",
+   "big": "bestead",
+   "sub": "verb",
+   "prompt": "What does it mean?",
+   "options": [
+    "To wade about with splashing; to dabble.",
+    "To put in a certain situation or condition; to place.",
+    "To set in order; to array; to dress.",
+    "To stamp with the broad seal; to guarantee."
+   ],
+   "answer": 1,
+   "note": "To put in a certain situation or condition; to place."
+  },
+  {
+   "name": "fact",
+   "title": "Fact of the day",
+   "big": "What is the chemical symbol for bromine?",
+   "options": [
+    "Bh",
+    "Mc",
+    "Br",
+    "B"
+   ],
+   "answer": 2,
+   "note": "The chemical symbol for bromine is Br, and its atomic number is 35."
+  },
+  {
+   "name": "history",
+   "title": "Today in history",
+   "big": "December 23",
+   "sub": "Born on this day: William Blanchard Jerrold, British journalist",
+   "prompt": "What year was it?",
+   "options": [
+    "1801",
+    "1826",
+    "1841",
+    "1846"
+   ],
+   "answer": 1,
+   "note": "December 23, 1826"
+  }
+ ]
+}

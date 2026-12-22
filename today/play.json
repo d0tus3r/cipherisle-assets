@@ -1,24 +1,24 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "feeds": {
   "quote": {
    "title": "Quote of the Day",
-   "cipher": "VYY QGR BYU XGJAMQDVM XGRRJ AM AC QGRMR JRXANJBXAQARM BI IJARCUMGAN QGVQ GVTR YBMQ RTRJF QBKXG BI XBCURMXRCMABC.",
-   "text": "All the old Christmas cheer is in these reciprocities of friendship that have lost every touch of condescension.",
-   "credit": "Samuel McChord Crothers",
+   "cipher": "UM PAVDGMSUG LELVX WKRX DHEDMLG MALDV ZVDLHRG UWKQM MALS, UHR OLKOFL MADHY FDMMFL KZ LELH MAL TKVGM TLUMALV.",
+   "text": "At Christmas every body invites their friends about them, and people think little of even the worst weather.",
+   "credit": "Jane Austen",
    "hint": [
-    "R",
+    "L",
     "E"
    ]
   },
   "verse": {
    "title": "Verse of the Day",
-   "cipher": "WFK LRPZ YKTSEK UAKGF SQZ AVMKZ SERQN OG. LK GSL FVG NARPD, GOTF NARPD SG RU WFK RQAD YRPQ GRQ RU WFK USWFKP, UOAA RU NPSTK SQZ WPOWF.",
-   "text": "The Word became flesh and lived among us. We saw his glory, such glory as of the only born Son of the Father, full of grace and truth.",
-   "credit": "John 1:14",
+   "cipher": "GAC MAP FA NATRP WXR YACNP, WXBW XR MBTR XZF AJNL VACJ FAJ, WXBW YXARTRC VRNZRTRF ZJ XZK FXAINP JAW DRCZFX, VIW XBTR RWRCJBN NZGR.",
+   "text": "For God so loved the world, that he gave his only born Son, that whoever believes in him should not perish, but have eternal life.",
+   "credit": "John 3:16",
    "hint": [
     "R",
-    "O"
+    "E"
    ]
   }
  },
@@ -26,45 +26,45 @@
   {
    "name": "word",
    "title": "Forgotten word of the day",
-   "big": "embassade",
+   "big": "deathsman",
    "sub": "noun",
    "prompt": "What does it mean?",
    "options": [
-    "An introduction.",
-    "The mission of an ambassador.",
-    "A domestic animal two winters old.",
-    "A tough old goose; hence, coarse, bad food of any kind."
+    "Profit; advantage.",
+    "A whirlpool.",
+    "Like the sky, or approaching the sky; lofty; ethereal.",
+    "An executioner; a headsman or hangman."
    ],
-   "answer": 1,
-   "note": "The mission of an ambassador."
+   "answer": 3,
+   "note": "An executioner; a headsman or hangman."
   },
   {
    "name": "fact",
    "title": "Fact of the day",
-   "big": "Who painted Cafe Terrace at Night?",
+   "big": "In what year did the First Battle of the Marne take place?",
    "options": [
-    "Pablo Picasso",
-    "Salvador Dali",
-    "Rene Magritte",
-    "Vincent van Gogh"
+    "1914",
+    "1902",
+    "1916",
+    "1884"
    ],
-   "answer": 3,
-   "note": "Cafe Terrace at Night was painted by Vincent van Gogh in 1888."
+   "answer": 0,
+   "note": "The First Battle of the Marne took place in 1914."
   },
   {
    "name": "history",
    "title": "Today in history",
-   "big": "December 21",
-   "sub": "Born on this day: Benjamin Disraeli, British statesman",
+   "big": "December 22",
+   "sub": "Born on this day: Thomas Wentworth Higginson, American soldier and author",
    "prompt": "What year was it?",
    "options": [
-    "1774",
-    "1779",
-    "1794",
-    "1804"
+    "1818",
+    "1823",
+    "1828",
+    "1838"
    ],
-   "answer": 3,
-   "note": "December 21, 1804"
+   "answer": 1,
+   "note": "December 22, 1823"
   }
  ]
 }
