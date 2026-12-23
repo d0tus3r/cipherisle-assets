@@ -2903,9 +2903,9 @@
     "id": "Q77621"
    },
    "verse": {
-    "text": "And whatever you do, work heartily, as for the Lord and not for men.",
-    "credit": "Colossians 3:23",
-    "id": "Q255452"
+    "text": "I have been crucified with Christ, and it is no longer I who live, but Christ lives in me. That life which I now live in the flesh, I live by faith in the Son of God, who loved me and gave himself up for me.",
+    "credit": "Galatians 2:20",
+    "id": "Q255432"
    },
    "word": {
     "word": "pellile",
@@ -3124,9 +3124,9 @@
     "id": "Q449503"
    },
    "verse": {
-    "text": "Therefore let's also, seeing we are surrounded by so great a cloud of witnesses, lay aside every weight and the sin which so easily entangles us, and let's run with perseverance the race that is set before us.",
-    "credit": "Hebrews 12:1",
-    "id": "Q255464"
+    "text": "Blessed is the man who trusts in the LORD, and whose confidence is in the LORD.",
+    "credit": "Jeremiah 17:7",
+    "id": "Q255315"
    },
    "word": {
     "word": "saulie",
@@ -4489,22 +4489,9 @@
     "id": "Q954364"
    },
    "verse": {
-    "text": "It is a good thing to give thanks to the LORD, to sing praises to your name, Most High.",
-    "credit": "Psalm 92:1",
-    "id": "Q255793"
-   },
-   "missing": {
-    "before": "It is a good thing to give thanks to the LORD, to sing ",
-    "after": " to your name, Most High.",
-    "credit": "Psalm 92:1",
-    "options": [
-     "removes",
-     "praises",
-     "contests",
-     "guesses"
-    ],
-    "answer": 1,
-    "id": "Q255793"
+    "text": "Beloved, let's love one another, for love is of God; and everyone who loves has been born of God and knows God.",
+    "credit": "1 John 4:7",
+    "id": "Q255489"
    },
    "word": {
     "word": "ingredience",
@@ -9780,9 +9767,9 @@
     "id": "Q829158"
    },
    "verse": {
-    "text": "Keep me as the apple of your eye. Hide me under the shadow of your wings.",
-    "credit": "Psalm 17:8",
-    "id": "Q255711"
+    "text": "The LORD himself is who goes before you. He will be with you. He will not fail you nor forsake you. Don't be afraid. Don't be discouraged.",
+    "credit": "Deuteronomy 31:8",
+    "id": "Q255276"
    },
    "word": {
     "word": "medrick",
@@ -11249,9 +11236,9 @@
     "id": "Q244367"
    },
    "verse": {
-    "text": "But I tell you, love your enemies, bless those who curse you, do good to those who hate you, and pray for those who mistreat you and persecute you.",
-    "credit": "Matthew 5:44",
-    "id": "Q255340"
+    "text": "Count it all joy, my brothers, when you fall into various temptations, knowing that the testing of your faith produces endurance.",
+    "credit": "James 1:2–3",
+    "id": "Q255469"
    },
    "missing": {
     "before": "The true ",
@@ -13238,22 +13225,22 @@
     "id": "Q324058"
    },
    "verse": {
-    "text": "Being therefore justified by faith, we have peace with God through our Lord Jesus Christ.",
-    "credit": "Romans 5:1",
-    "id": "Q255406"
+    "text": "For what does it profit a man to gain the whole world and forfeit his life?",
+    "credit": "Mark 8:36",
+    "id": "Q255365"
    },
    "missing": {
-    "before": "Being therefore ",
-    "after": " by faith, we have peace with God through our Lord Jesus Christ.",
-    "credit": "Romans 5:1",
+    "before": "For what does it profit a man to gain the whole world and ",
+    "after": " his life?",
+    "credit": "Mark 8:36",
     "options": [
-     "appealed",
-     "justified",
-     "laughed",
-     "listened"
+     "arisen",
+     "forfeit",
+     "windward",
+     "befallen"
     ],
     "answer": 1,
-    "id": "Q255406"
+    "id": "Q255365"
    },
    "word": {
     "word": "curat",
@@ -13862,9 +13849,9 @@
     "id": "Q230340"
    },
    "verse": {
-    "text": "Go to the ant, you sluggard. Consider her ways, and be wise.",
-    "credit": "Proverbs 6:6",
-    "id": "Q255883"
+    "text": "There is therefore now no condemnation to those who are in Christ Jesus, who don't walk according to the flesh, but according to the Spirit.",
+    "credit": "Romans 8:1",
+    "id": "Q255409"
    },
    "word": {
     "word": "rondure",
@@ -14551,9 +14538,9 @@
     "id": "Q370834"
    },
    "verse": {
-    "text": "Mary said, My soul magnifies the Lord. My spirit has rejoiced in God my Savior.",
-    "credit": "Luke 1:46–47",
-    "id": "Q255370"
+    "text": "But now faith, hope, and love remain -- these three. The greatest of these is love.",
+    "credit": "1 Corinthians 13:13",
+    "id": "Q255425"
    },
    "missing": {
     "before": "Real love of children and childhood is, however, a quality that no one can successfully ",
@@ -15474,9 +15461,9 @@
     "id": "Q212916"
    },
    "verse": {
-    "text": "Go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit.",
-    "credit": "Matthew 28:19",
-    "id": "Q255363"
+    "text": "For the vision is yet for the appointed time, and it hurries toward the end, and won't prove false. Though it takes time, wait for it, because it will surely come. It won't delay.",
+    "credit": "Habakkuk 2:3",
+    "id": "Q255327"
    },
    "missing": {
     "before": "Some persons ",
@@ -16176,22 +16163,9 @@
     "id": "Q311990"
    },
    "verse": {
-    "text": "Happy is he who has the God of Jacob for his help, whose hope is in the LORD, his God.",
-    "credit": "Psalm 146:5",
-    "id": "Q255864"
-   },
-   "missing": {
-    "before": "Happy is he who has the God of Jacob for his ",
-    "after": ", whose hope is in the LORD, his God.",
-    "credit": "Psalm 146:5",
-    "options": [
-     "help",
-     "serve",
-     "write",
-     "hear"
-    ],
-    "answer": 0,
-    "id": "Q255864"
+    "text": "Therefore I tell you, all things whatever you pray and ask for, believe that you have received them, and you shall have them.",
+    "credit": "Mark 11:24",
+    "id": "Q255367"
    },
    "word": {
     "word": "plenishing",
@@ -16254,9 +16228,9 @@
     "id": "Q240534"
    },
    "verse": {
-    "text": "rejoicing in hope, enduring in troubles, continuing steadfastly in prayer.",
-    "credit": "Romans 12:12",
-    "id": "Q255416"
+    "text": "What then shall we say about these things? If God is for us, who can be against us?",
+    "credit": "Romans 8:31",
+    "id": "Q255412"
    },
    "missing": {
     "before": "Men have always been unhappy, and women have always tried to comfort them according to their ",
@@ -17034,22 +17008,22 @@
     "id": "Q21215"
    },
    "verse": {
-    "text": "If your enemy is hungry, give him food to eat. If he is thirsty, give him water to drink.",
-    "credit": "Proverbs 25:21",
-    "id": "Q255934"
+    "text": "Let no man despise your youth; but be an example to those who believe, in word, in your way of life, in love, in spirit, in faith, and in purity.",
+    "credit": "1 Timothy 4:12",
+    "id": "Q255455"
    },
    "missing": {
-    "before": "If your enemy is hungry, give him food to eat. If he is ",
-    "after": ", give him water to drink.",
-    "credit": "Proverbs 25:21",
+    "before": "Let no man ",
+    "after": " your youth; but be an example to those who believe, in word, in your way of life, in love, in spirit, in faith, and in purity.",
+    "credit": "1 Timothy 4:12",
     "options": [
-     "staid",
-     "undue",
-     "thirsty",
-     "monastic"
+     "disappear",
+     "despise",
+     "suffice",
+     "prevail"
     ],
-    "answer": 2,
-    "id": "Q255934"
+    "answer": 1,
+    "id": "Q255455"
    },
    "word": {
     "word": "appealant",
@@ -18711,9 +18685,9 @@
     "id": "Q264377"
    },
    "verse": {
-    "text": "for all have sinned, and fall short of the glory of God.",
-    "credit": "Romans 3:23",
-    "id": "Q255405"
+    "text": "But as for me, I know that my Redeemer lives. In the end, he will stand upon the earth.",
+    "credit": "Job 19:25",
+    "id": "Q255287"
    },
    "missing": {
     "before": "It is the vision of all the great child-",
@@ -19010,9 +18984,9 @@
     "id": "Q483800"
    },
    "verse": {
-    "text": "Commit your way to the LORD. Trust also in him, and he will do this.",
-    "credit": "Psalm 37:5",
-    "id": "Q255744"
+    "text": "For I am not ashamed of the Good News of Christ, because it is the power of God for salvation for everyone who believes, for the Jew first, and also for the Greek.",
+    "credit": "Romans 1:16",
+    "id": "Q255404"
    },
    "missing": {
     "before": "Young life is sweet, and hope is not to be thrown away like a ",
@@ -21181,9 +21155,9 @@
     "id": "Q141553"
    },
    "verse": {
-    "text": "Now to him who is able to do exceedingly abundantly above all that we ask or think, according to the power that works in us.",
-    "credit": "Ephesians 3:20",
-    "id": "Q255439"
+    "text": "But if any of you lacks wisdom, let him ask of God, who gives to all liberally and without reproach, and it will be given to him.",
+    "credit": "James 1:5",
+    "id": "Q255470"
    },
    "missing": {
     "before": "We forget many things in this world, ladies, but the words of a ",
@@ -21545,22 +21519,22 @@
     "id": "Q856081"
    },
    "verse": {
-    "text": "But sanctify the Lord God in your hearts. Always be ready to give an answer to everyone who asks you a reason concerning the hope that is in you, with humility and fear.",
-    "credit": "1 Peter 3:15",
-    "id": "Q255481"
+    "text": "Behold, I am with you, and will keep you, wherever you go, and will bring you again into this land. For I will not leave you until I have done that which I have spoken of to you.",
+    "credit": "Genesis 28:15",
+    "id": "Q255267"
    },
    "missing": {
-    "before": "But ",
-    "after": " the Lord God in your hearts. Always be ready to give an answer to everyone who asks you a reason concerning the hope that is in you, with humility and fear.",
-    "credit": "1 Peter 3:15",
+    "before": "",
+    "after": ", I am with you, and will keep you, wherever you go, and will bring you again into this land. For I will not leave you until I have done that which I have spoken of to you.",
+    "credit": "Genesis 28:15",
     "options": [
-     "diverge",
-     "sanctify",
-     "recede",
-     "disagree"
+     "Exhibit",
+     "Behold",
+     "Threw",
+     "Excite"
     ],
     "answer": 1,
-    "id": "Q255481"
+    "id": "Q255267"
    },
    "word": {
     "word": "quaich",
@@ -24626,22 +24600,22 @@
     "id": "Q809296"
    },
    "verse": {
-    "text": "Honor the LORD with your substance, with the first fruits of all your increase.",
-    "credit": "Proverbs 3:9",
-    "id": "Q255875"
+    "text": "Honor your father and your mother, that your days may be long in the land which the LORD your God gives you.",
+    "credit": "Exodus 20:12",
+    "id": "Q255271"
    },
    "missing": {
-    "before": "Honor the LORD with your substance, with the first ",
-    "after": " of all your increase.",
-    "credit": "Proverbs 3:9",
+    "before": "",
+    "after": " your father and your mother, that your days may be long in the land which the LORD your God gives you.",
+    "credit": "Exodus 20:12",
     "options": [
-     "fruits",
-     "prevails",
-     "serves",
-     "adds"
+     "Roof",
+     "Honor",
+     "Grief",
+     "Bird"
     ],
-    "answer": 0,
-    "id": "Q255875"
+    "answer": 1,
+    "id": "Q255271"
    },
    "word": {
     "word": "appui",
@@ -25094,9 +25068,9 @@
     "id": "Q960069"
    },
    "verse": {
-    "text": "Praise the LORD, my soul, and don't forget all his benefits.",
-    "credit": "Psalm 103:2",
-    "id": "Q255807"
+    "text": "You are my God, and I will give thanks to you. You are my God, I will exalt you.",
+    "credit": "Psalm 118:28",
+    "id": "Q255823"
    },
    "missing": {
     "before": "It is that very lack of ",
@@ -25757,9 +25731,9 @@
     "id": "Q801061"
    },
    "verse": {
-    "text": "Love is patient and is kind. Love doesn't envy. Love doesn't brag, is not proud.",
-    "credit": "1 Corinthians 13:4",
-    "id": "Q255421"
+    "text": "But as it is written, \"Things which an eye didn't see, and an ear didn't hear, which didn't enter into the heart of man, these God has prepared for those who love him.\"",
+    "credit": "1 Corinthians 2:9",
+    "id": "Q255419"
    },
    "missing": {
     "before": "At Christmas it is perfectly safe to let our ",
