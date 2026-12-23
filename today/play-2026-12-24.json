@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-24",
+ "feeds": {
+  "quote": {
+   "title": "Quote of the Day",
+   "cipher": "YTSMTM SYV GACLTM IC CNM DTSMIL JT IDT GDMZLIXSL LBZMZI, UDZGD ZL IDT LBZMZI CE SGIZOT NLTENAYTLL, BTMLTOTMSYGT, GDTTMENA VZLGDSMPT CE VNIF, QZYVYTLL SYV ECMJTSMSYGT!",
+   "text": "Nearer and closer to our hearts be the Christmas spirit, which is the spirit of active usefulness, perseverance, cheerful discharge of duty, kindness and forbearance!",
+   "credit": "Charles Dickens",
+   "hint": [
+    "T",
+    "E"
+   ]
+  },
+  "verse": {
+   "title": "Verse of the Day",
+   "cipher": "XBG CYAGA RO SBGE CB UBI CBZPU, RE ZPMRZ'O DRCU, P OPMRBG, FYB RO DYGROC CYA KBGZ.",
+   "text": "For there is born to you today, in David's city, a Savior, who is Christ the Lord.",
+   "credit": "Luke 2:11",
+   "hint": [
+    "B",
+    "O"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "name": "word",
+   "title": "Forgotten word of the day",
+   "big": "despisement",
+   "sub": "noun",
+   "prompt": "What does it mean?",
+   "options": [
+    "A despising.",
+    "A little horn.",
+    "A crowd; a throng; a concourse.",
+    "Damage; injury; harm."
+   ],
+   "answer": 0,
+   "note": "A despising."
+  },
+  {
+   "name": "fact",
+   "title": "Fact of the day",
+   "big": "Who was the 4th President of the United States?",
+   "options": [
+    "James Madison",
+    "James Monroe",
+    "Thomas Jefferson",
+    "John Adams"
+   ],
+   "answer": 0,
+   "note": "James Madison was the 4th President of the United States, taking office in 1809."
+  },
+  {
+   "name": "history",
+   "title": "Today in history",
+   "big": "December 24",
+   "sub": "Born on this day: Matthew Arnold, British poet and cultural critic",
+   "prompt": "What year was it?",
+   "options": [
+    "1802",
+    "1822",
+    "1837",
+    "1852"
+   ],
+   "answer": 1,
+   "note": "December 24, 1822"
+  }
+ ]
+}

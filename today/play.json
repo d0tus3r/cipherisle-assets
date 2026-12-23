@@ -1,24 +1,24 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "feeds": {
   "quote": {
    "title": "Quote of the Day",
-   "cipher": "UM PAVDGMSUG LELVX WKRX DHEDMLG MALDV ZVDLHRG UWKQM MALS, UHR OLKOFL MADHY FDMMFL KZ LELH MAL TKVGM TLUMALV.",
-   "text": "At Christmas every body invites their friends about them, and people think little of even the worst weather.",
-   "credit": "Jane Austen",
+   "cipher": "MCBFGJGQ FCG ACSHYQGZ BQG YESZX, FCGI BQG CBVVI BUELF SF; ST FCGI BQG YESZX ZEFCSZX, FCGI BQG CBVVI BUELF YESZX ZEFCSZX.",
+   "text": "Whatever the children are doing, they are happy about it; if they are doing nothing, they are happy about doing nothing.",
+   "credit": "James Lane Allen",
    "hint": [
-    "L",
+    "G",
     "E"
    ]
   },
   "verse": {
    "title": "Verse of the Day",
-   "cipher": "GAC MAP FA NATRP WXR YACNP, WXBW XR MBTR XZF AJNL VACJ FAJ, WXBW YXARTRC VRNZRTRF ZJ XZK FXAINP JAW DRCZFX, VIW XBTR RWRCJBN NZGR.",
-   "text": "For God so loved the world, that he gave his only born Son, that whoever believes in him should not perish, but have eternal life.",
-   "credit": "John 3:16",
+   "cipher": "WBP YLMPF GYHK WV WBPC, KVL'W AP YZUYHK, ZVU APBVFK, H AUHLM RVD MVVK LPNG VZ MUPYW SVR NBHOB NHFF AP WV YFF WBP XPVXFP.",
+   "text": "The angel said to them, Don't be afraid, for behold, I bring you good news of great joy which will be to all the people.",
+   "credit": "Luke 2:10",
    "hint": [
-    "R",
-    "E"
+    "V",
+    "O"
    ]
   }
  },
@@ -26,45 +26,45 @@
   {
    "name": "word",
    "title": "Forgotten word of the day",
-   "big": "deathsman",
-   "sub": "noun",
+   "big": "bestead",
+   "sub": "verb",
    "prompt": "What does it mean?",
    "options": [
-    "Profit; advantage.",
-    "A whirlpool.",
-    "Like the sky, or approaching the sky; lofty; ethereal.",
-    "An executioner; a headsman or hangman."
+    "To wade about with splashing; to dabble.",
+    "To put in a certain situation or condition; to place.",
+    "To set in order; to array; to dress.",
+    "To stamp with the broad seal; to guarantee."
    ],
-   "answer": 3,
-   "note": "An executioner; a headsman or hangman."
+   "answer": 1,
+   "note": "To put in a certain situation or condition; to place."
   },
   {
    "name": "fact",
    "title": "Fact of the day",
-   "big": "In what year did the First Battle of the Marne take place?",
+   "big": "What is the chemical symbol for bromine?",
    "options": [
-    "1914",
-    "1902",
-    "1916",
-    "1884"
+    "Bh",
+    "Mc",
+    "Br",
+    "B"
    ],
-   "answer": 0,
-   "note": "The First Battle of the Marne took place in 1914."
+   "answer": 2,
+   "note": "The chemical symbol for bromine is Br, and its atomic number is 35."
   },
   {
    "name": "history",
    "title": "Today in history",
-   "big": "December 22",
-   "sub": "Born on this day: Thomas Wentworth Higginson, American soldier and author",
+   "big": "December 23",
+   "sub": "Born on this day: William Blanchard Jerrold, British journalist",
    "prompt": "What year was it?",
    "options": [
-    "1818",
-    "1823",
-    "1828",
-    "1838"
+    "1801",
+    "1826",
+    "1841",
+    "1846"
    ],
    "answer": 1,
-   "note": "December 22, 1823"
+   "note": "December 23, 1826"
   }
  ]
 }
