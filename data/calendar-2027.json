@@ -27,7 +27,7 @@
     "credit": "Frank Richard Stockton",
     "options": [
      "downstairs",
-     "adversaries",
+     "cucumbers",
      "vicissitudes",
      "historians"
     ],
@@ -147,7 +147,7 @@
      "Titian"
     ],
     "answer": 3,
-    "why": "Venus of Urbino was painted by Titian in 1538.",
+    "why": "Venus of Urbino was painted by Titian.",
     "topic": "Famous paintings",
     "id": "F007508"
    },
@@ -246,9 +246,9 @@
   },
   "2027-01-04": {
    "quote": {
-    "text": "The best time for this kind of a harvest is about nine o'clock in the morning.",
-    "credit": "Harvey Washington Wiley",
-    "id": "Q1017519"
+    "text": "Trust thyself: every heart vibrates to that iron string.",
+    "credit": "Ralph Waldo Emerson",
+    "id": "Q0054"
    },
    "verse": {
     "text": "For we are his workmanship, created in Christ Jesus for good works, which God prepared before that we would walk in them.",
@@ -256,17 +256,17 @@
     "id": "Q255438"
    },
    "missing": {
-    "before": "The best time for this kind of a ",
-    "after": " is about nine o'clock in the morning.",
-    "credit": "Harvey Washington Wiley",
+    "before": "Trust thyself: every heart vibrates to that iron ",
+    "after": ".",
+    "credit": "Ralph Waldo Emerson",
     "options": [
-     "slightest",
-     "fairest",
-     "harvest",
-     "richest"
+     "turning",
+     "shining",
+     "hunting",
+     "string"
     ],
-    "answer": 2,
-    "id": "Q1017519"
+    "answer": 3,
+    "id": "Q0054"
    },
    "word": {
     "word": "boose",
@@ -308,18 +308,18 @@
     "id": "F007134"
    },
    "history": {
-    "headline": "Born on this day: Isaac Newton, English mathematician and physicist",
+    "headline": "Born on this day: Louis Braille, French teacher and inventor of braille",
     "options": [
-     "1623",
-     "1643",
-     "1648",
-     "1668"
+     "1784",
+     "1809",
+     "1824",
+     "1829"
     ],
     "answer": 1,
-    "year": "1643",
-    "about": "January 4, 1643",
+    "year": "1809",
+    "about": "January 4, 1809",
     "kind": "birthdays",
-    "id": "Q935"
+    "id": "Q93182"
    }
   },
   "2027-01-05": {
@@ -2019,7 +2019,7 @@
      "Caravaggio"
     ],
     "answer": 1,
-    "why": "The Milkmaid was painted by Johannes Vermeer in 1660.",
+    "why": "The Milkmaid was painted by Johannes Vermeer in about 1660.",
     "topic": "Famous paintings",
     "id": "F007471"
    },
@@ -2487,7 +2487,7 @@
      "Francisco Goya"
     ],
     "answer": 2,
-    "why": "Return of the Prodigal Son was painted by Rembrandt in 1665.",
+    "why": "Return of the Prodigal Son was painted by Rembrandt in the 1660s.",
     "topic": "Famous paintings",
     "id": "F007491"
    },
@@ -2942,7 +2942,7 @@
      "Caravaggio"
     ],
     "answer": 2,
-    "why": "The Triumph of Death was painted by Pieter Bruegel the Elder in 1562.",
+    "why": "The Triumph of Death was painted by Pieter Bruegel the Elder in about 1562.",
     "topic": "Famous paintings",
     "id": "F007500"
    },
@@ -4705,14 +4705,27 @@
   },
   "2027-03-03": {
    "quote": {
-    "text": "The children almost forget he is a man, and roar with laughter at the funny animal.",
-    "credit": "Matilda Chaplin Ayrton",
-    "id": "Q574177"
+    "text": "We are the heirs of all time, and with all nations we divide our inheritance.",
+    "credit": "Herman Melville",
+    "id": "Q100663"
    },
    "verse": {
     "text": "As far as the east is from the west, so far has he removed our transgressions from us.",
     "credit": "Psalm 103:12",
     "id": "Q255810"
+   },
+   "missing": {
+    "before": "We are the heirs of all time, and with all nations we divide our ",
+    "after": ".",
+    "credit": "Herman Melville",
+    "options": [
+     "annoyance",
+     "temperance",
+     "inheritance",
+     "countenance"
+    ],
+    "answer": 2,
+    "id": "Q100663"
    },
    "word": {
     "word": "endlong",
@@ -5503,7 +5516,7 @@
      "Caspar David Friedrich"
     ],
     "answer": 0,
-    "why": "The Blue Boy was painted by Thomas Gainsborough in 1770.",
+    "why": "The Blue Boy was painted by Thomas Gainsborough in about 1770.",
     "topic": "Famous paintings",
     "id": "F007497"
    },
@@ -7653,15 +7666,15 @@
     "source": "wordnet"
    },
    "fact": {
-    "question": "In what year was Rokeby Venus painted?",
+    "question": "Who painted the Rokeby Venus?",
     "options": [
-     "1636",
-     "1624",
-     "1647",
-     "1644"
+     "Titian",
+     "Francisco Goya",
+     "Diego Velazquez",
+     "Rembrandt"
     ],
-    "answer": 3,
-    "why": "Rokeby Venus was painted by Diego Velazquez in 1644.",
+    "answer": 2,
+    "why": "The Rokeby Venus was painted by Diego Velazquez between 1647 and 1651.",
     "topic": "Famous paintings",
     "id": "F007479"
    },
@@ -7916,9 +7929,9 @@
   },
   "2027-04-14": {
    "quote": {
-    "text": "I shall never forget their kindness, but I gave up all hopes of trying to recollect hundreds of names, all new to me in one evening.",
-    "credit": "Harry Furniss",
-    "id": "Q510064"
+    "text": "On the whole, it is not good that human nature should have the road of life made too easy.",
+    "credit": "Samuel Smiles",
+    "id": "Q28770"
    },
    "verse": {
     "text": "Praise the LORD, all you nations! Extol him, all you peoples! For his loving kindness is great toward us. The LORD's faithfulness endures forever. Praise the LORD!",
@@ -7926,17 +7939,17 @@
     "id": "Q255822"
    },
    "missing": {
-    "before": "I shall never forget their kindness, but I gave up all hopes of trying to ",
-    "after": " hundreds of names, all new to me in one evening.",
-    "credit": "Harry Furniss",
+    "before": "On the whole, it is not good that human nature should have the ",
+    "after": " of life made too easy.",
+    "credit": "Samuel Smiles",
     "options": [
-     "undergone",
-     "undertook",
-     "forgiven",
-     "recollect"
+     "road",
+     "spoon",
+     "cloud",
+     "apple"
     ],
-    "answer": 3,
-    "id": "Q510064"
+    "answer": 0,
+    "id": "Q28770"
    },
    "word": {
     "word": "pickeer",
@@ -7973,7 +7986,7 @@
      "Pieter Bruegel the Elder"
     ],
     "answer": 3,
-    "why": "Netherlandish Proverbs was painted by Pieter Bruegel the Elder in 1551.",
+    "why": "Netherlandish Proverbs was painted by Pieter Bruegel the Elder in 1559.",
     "topic": "Famous paintings",
     "id": "F007492"
    },
@@ -9507,7 +9520,7 @@
      "Paul Gauguin"
     ],
     "answer": 0,
-    "why": "Barge Haulers on the Volga was painted by Ilya Repin in 1870.",
+    "why": "Barge Haulers on the Volga was painted by Ilya Repin between 1870 and 1873.",
     "topic": "Famous paintings",
     "id": "F007473"
    },
@@ -9806,7 +9819,7 @@
      "Leonardo da Vinci"
     ],
     "answer": 3,
-    "why": "Annunciation was painted by Leonardo da Vinci in 1472.",
+    "why": "Annunciation was painted by Leonardo da Vinci in about 1472.",
     "topic": "Famous paintings",
     "id": "F007527"
    },
@@ -10690,7 +10703,7 @@
      "Diego Velazquez"
     ],
     "answer": 1,
-    "why": "Adoration of the Magi was painted by Leonardo da Vinci in 1482.",
+    "why": "Adoration of the Magi was painted by Leonardo da Vinci in about 1482.",
     "topic": "Famous paintings",
     "id": "F007437"
    },
@@ -10711,14 +10724,27 @@
   },
   "2027-05-21": {
    "quote": {
-    "text": "Every one knows him, his pleasant ways, and his constant flow of good humour and cheerfulness; that is he, sitting to the right.",
-    "credit": "Richard Doyle",
-    "id": "Q577989"
+    "text": "To be vain is rather a mark of humility than pride.",
+    "credit": "Jonathan Swift",
+    "id": "Q20970"
    },
    "verse": {
     "text": "From the end of the earth, I will call to you when my heart is overwhelmed. Lead me to the rock that is higher than I.",
     "credit": "Psalm 61:2",
     "id": "Q255766"
+   },
+   "missing": {
+    "before": "To be vain is rather a mark of ",
+    "after": " than pride.",
+    "credit": "Jonathan Swift",
+    "options": [
+     "rapidity",
+     "humility",
+     "propensity",
+     "university"
+    ],
+    "answer": 1,
+    "id": "Q20970"
    },
    "word": {
     "word": "shide",
@@ -11280,15 +11306,15 @@
     "source": "webster"
    },
    "fact": {
-    "question": "In what year was L'Absinthe painted?",
+    "question": "Who painted L'Absinthe?",
     "options": [
-     "1876",
-     "1880",
-     "1905",
-     "1875"
+     "Claude Monet",
+     "Edgar Degas",
+     "Paul Gauguin",
+     "Gustave Courbet"
     ],
-    "answer": 3,
-    "why": "L'Absinthe was painted by Edgar Degas in 1875.",
+    "answer": 1,
+    "why": "L'Absinthe was painted by Edgar Degas.",
     "topic": "Famous paintings",
     "id": "F007529"
    },
@@ -12453,14 +12479,27 @@
   },
   "2027-06-13": {
    "quote": {
-    "text": "We are born not alone for ourselves: we owe something also to our friends, something to our country.",
-    "credit": "Auguste Bernard",
-    "id": "Q980880"
+    "text": "If you can interest yourself about sixpence, all life is invested with a new excitement.",
+    "credit": "William Makepeace Thackeray",
+    "id": "Q108653"
    },
    "verse": {
     "text": "From the rising of the sun to its going down, the LORD's name is to be praised.",
     "credit": "Psalm 113:3",
     "id": "Q255819"
+   },
+   "missing": {
+    "before": "If you can interest yourself about sixpence, all life is invested with a new ",
+    "after": ".",
+    "credit": "William Makepeace Thackeray",
+    "options": [
+     "basement",
+     "pavement",
+     "excitement",
+     "parliament"
+    ],
+    "answer": 2,
+    "id": "Q108653"
    },
    "word": {
     "word": "sortance",
@@ -13121,7 +13160,7 @@
      "Sandro Botticelli"
     ],
     "answer": 1,
-    "why": "La Belle Ferronniere was painted by Leonardo da Vinci in 1495.",
+    "why": "La Belle Ferronniere was painted by Leonardo da Vinci in the 1490s.",
     "topic": "Famous paintings",
     "id": "F007501"
    },
@@ -13532,9 +13571,9 @@
   },
   "2027-06-27": {
    "quote": {
-    "text": "For we can do nothing against the truth, but for the truth.",
-    "credit": "James Denney",
-    "id": "Q811505"
+    "text": "There is no cutting of the Gordian knots of life; each must be smilingly unravelled.",
+    "credit": "Robert Louis Stevenson",
+    "id": "Q20621"
    },
    "verse": {
     "text": "while we don't look at the things which are seen, but at the things which are not seen. For the things which are seen are temporal, but the things which are not seen are eternal.",
@@ -13745,7 +13784,7 @@
      "Sandro Botticelli"
     ],
     "answer": 2,
-    "why": "A Burial at Ornans was painted by Gustave Courbet in 201.",
+    "why": "A Burial at Ornans was painted by Gustave Courbet in 1849 and 1850.",
     "topic": "Famous paintings",
     "id": "F007493"
    },
@@ -14356,7 +14395,7 @@
      "Caravaggio"
     ],
     "answer": 2,
-    "why": "The Surrender of Breda was painted by Diego Velazquez in 1634.",
+    "why": "The Surrender of Breda was painted by Diego Velazquez in 1634 and 1635.",
     "topic": "Famous paintings",
     "id": "F007519"
    },
@@ -14980,7 +15019,7 @@
      "Andrea Mantegna"
     ],
     "answer": 3,
-    "why": "Lamentation of Christ was painted by Andrea Mantegna in 1483.",
+    "why": "Lamentation of Christ was painted by Andrea Mantegna.",
     "topic": "Famous paintings",
     "id": "F007495"
    },
@@ -16826,7 +16865,7 @@
      "Pieter Bruegel the Elder"
     ],
     "answer": 2,
-    "why": "The Little Street was painted by Johannes Vermeer in 1658.",
+    "why": "The Little Street was painted by Johannes Vermeer in about 1658.",
     "topic": "Famous paintings",
     "id": "F007496"
    },
@@ -18029,13 +18068,13 @@
    "fact": {
     "question": "In what year was The Astronomer painted?",
     "options": [
-     "1664",
+     "1668",
      "1644",
      "1672",
      "1652"
     ],
     "answer": 0,
-    "why": "The Astronomer was painted by Johannes Vermeer in 1664.",
+    "why": "The Astronomer was painted by Johannes Vermeer in 1668.",
     "topic": "Famous paintings",
     "id": "F007494"
    },
@@ -19270,7 +19309,7 @@
      "Sandro Botticelli"
     ],
     "answer": 0,
-    "why": "Madonna of the Carnation was painted by Leonardo da Vinci in 1475.",
+    "why": "Madonna of the Carnation was painted by Leonardo da Vinci in about 1475.",
     "topic": "Famous paintings",
     "id": "F007506"
    },
@@ -23396,15 +23435,15 @@
     "source": "wordnet"
    },
    "fact": {
-    "question": "In what year did the Siege of Budapest take place?",
+    "question": "In what year did the Siege of Budapest begin?",
     "options": [
      "1914",
      "1949",
      "1944",
-     "1945"
+     "1938"
     ],
     "answer": 2,
-    "why": "The Siege of Budapest took place in 1944.",
+    "why": "The Siege of Budapest began in 1944 and ended in 1945.",
     "topic": "Battles",
     "id": "F006742"
    },
@@ -27480,7 +27519,7 @@
    "fact": {
     "question": "In what year did the Battle of Guam take place?",
     "options": [
-     "1941",
+     "1949",
      "1974",
      "1944",
      "1939"

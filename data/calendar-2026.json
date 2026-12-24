@@ -10178,7 +10178,7 @@
     "definition": "To cause to shine; to radiate; to beam.",
     "options": [
      "To scold vociferously; to cry down.",
-     "To make foul with spittle.",
+     "To restore after hunger or fatigue; to refresh.",
      "To change in physical properties but not in substance.",
      "To cause to shine; to radiate; to beam."
     ],
@@ -10242,7 +10242,7 @@
     "pos": "n",
     "definition": "The act or process of grafting or mending.",
     "options": [
-     "A bumblebee; also, a cockchafer.",
+     "A small lake; a pond.",
      "A sea bird, the puffin.",
      "The act or process of grafting or mending.",
      "The common perch."
@@ -10310,7 +10310,7 @@
      "A foreboding; an omen.",
      "Food; entertainment.",
      "A secret enemy.",
-     "A bumblebee; also, a cockchafer."
+     "A shoemaker's awl."
     ],
     "answer": 1,
     "source": "webster"
@@ -10564,13 +10564,13 @@
    },
    "word": {
     "word": "plasmatic",
-    "pos": "",
+    "pos": "a",
     "definition": "Forming; shaping; molding.",
     "options": [
      "Forming; shaping; molding.",
-     "To pull by the ears; to drag about.",
+     "Firmly placed or fixed.",
      "Coming before others, or before the usual time; early.",
-     "Clothes; raiment."
+     "Crabbed; peevish."
     ],
     "answer": 0,
     "source": "webster"
