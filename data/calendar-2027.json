@@ -637,7 +637,7 @@
   "2027-01-09": {
    "quote": {
     "text": "The greatest lessons that are learned in life come through the failures that are made.",
-    "credit": "Levi",
+    "credit": "Levi H. Dowling",
     "id": "Q843730"
    },
    "verse": {
@@ -648,7 +648,7 @@
    "missing": {
     "before": "The greatest lessons that are learned in life come through the ",
     "after": " that are made.",
-    "credit": "Levi",
+    "credit": "Levi H. Dowling",
     "options": [
      "sustains",
      "failures",
@@ -1261,7 +1261,7 @@
   "2027-01-17": {
    "quote": {
     "text": "The perfect financial machine and the perfect man are alike impossibilities.",
-    "credit": "Henry White Warren",
+    "credit": "Henry Warren",
     "id": "Q980092"
    },
    "verse": {
@@ -1272,7 +1272,7 @@
    "missing": {
     "before": "The perfect ",
     "after": " machine and the perfect man are alike impossibilities.",
-    "credit": "Henry White Warren",
+    "credit": "Henry Warren",
     "options": [
      "punctual",
      "especial",
@@ -1806,9 +1806,9 @@
   },
   "2027-01-24": {
    "quote": {
-    "text": "Life is brief, and close beyond it lie heaven and hell.",
-    "credit": "J. T. Crane",
-    "id": "Q864419"
+    "text": "Remember that every then is made of nows, and keep your mind easy.",
+    "credit": "Edmund Yates",
+    "id": "Q974980"
    },
    "verse": {
     "text": "For as the heavens are high above the earth, so great is his loving kindness toward those who fear him.",
@@ -2353,7 +2353,7 @@
   "2027-01-31": {
    "quote": {
     "text": "Art is a lofty tree, and may shoot up far beyond our grasp, but its roots are in daily life and experience.",
-    "credit": "John Brown",
+    "credit": "Arthur Henry Hallam",
     "id": "Q554593"
    },
    "verse": {
@@ -2364,7 +2364,7 @@
    "missing": {
     "before": "Art is a lofty tree, and may ",
     "after": " up far beyond our grasp, but its roots are in daily life and experience.",
-    "credit": "John Brown",
+    "credit": "Arthur Henry Hallam",
     "options": [
      "shoot",
      "meant",
@@ -2664,9 +2664,9 @@
   },
   "2027-02-04": {
    "quote": {
-    "text": "Reproach others for nothing, and repent of nothing, this is the first step to wisdom.",
-    "credit": "Albert Taylor Bledsoe",
-    "id": "Q561732"
+    "text": "There is really nothing that lights up a lack of conversation like being in love.",
+    "credit": "Anne Warner",
+    "id": "Q687564"
    },
    "verse": {
     "text": "The eternal God is your dwelling place. Underneath are the everlasting arms. He thrust out the enemy from before you, and said, 'Destroy!'",
@@ -3120,7 +3120,7 @@
   "2027-02-10": {
    "quote": {
     "text": "Everybody knows that the one thing on earth which makes life pleasant is the friendly atmosphere in which men live — the one thing that makes it hateful is to be surrounded by thoroughly bitter hearts.",
-    "credit": "John Huntley Skrine",
+    "credit": "Edward Thring",
     "id": "Q449503"
    },
    "verse": {
@@ -4849,7 +4849,7 @@
   "2027-03-05": {
    "quote": {
     "text": "Nothing but nature can give the aptitude; diligence must improve it, and experience may direct it.",
-    "credit": "R. F. Murray",
+    "credit": "Andrew Lang",
     "id": "Q36971"
    },
    "verse": {
@@ -4860,7 +4860,7 @@
    "missing": {
     "before": "Nothing but nature can give the ",
     "after": "; diligence must improve it, and experience may direct it.",
-    "credit": "R. F. Murray",
+    "credit": "Andrew Lang",
     "options": [
      "standstill",
      "aptitude",
@@ -5304,7 +5304,7 @@
   "2027-03-11": {
    "quote": {
     "text": "When we make presents to those we love, we always get the best we can.",
-    "credit": "Philip P. Wells",
+    "credit": "Theodore T. Munger",
     "id": "Q346458"
    },
    "verse": {
@@ -5460,7 +5460,7 @@
   "2027-03-13": {
    "quote": {
     "text": "The good of others, like our own happiness, is not to be attained by direct effort, but incidentally.",
-    "credit": "George Edward Woodberry",
+    "credit": "Nathaniel Hawthorne",
     "id": "Q210082"
    },
    "verse": {
@@ -5471,7 +5471,7 @@
    "missing": {
     "before": "The good of others, like our own happiness, is not to be attained by direct effort, but ",
     "after": ".",
-    "credit": "George Edward Woodberry",
+    "credit": "Nathaniel Hawthorne",
     "options": [
      "incidentally",
      "rigorously",
@@ -6227,7 +6227,7 @@
   "2027-03-23": {
    "quote": {
     "text": "How in the turmoil of life can love stand, Where there is not one heart, and one mouth, and one hand?",
-    "credit": "Henry Wadsworth Longfellow",
+    "credit": "Simon Dach, translated by Henry Wadsworth Longfellow",
     "id": "Q38034"
    },
    "verse": {
@@ -6238,7 +6238,7 @@
    "missing": {
     "before": "How in the ",
     "after": " of life can love stand, Where there is not one heart, and one mouth, and one hand?",
-    "credit": "Henry Wadsworth Longfellow",
+    "credit": "Simon Dach, translated by Henry Wadsworth Longfellow",
     "options": [
      "turmoil",
      "doeth",
@@ -6929,7 +6929,7 @@
   "2027-04-01": {
    "quote": {
     "text": "The world knows nothing of its greatest men, because by the time it knows something about them they have ceased to be the greatest.",
-    "credit": "Edwin E. Slosson",
+    "credit": "F. C. S. Schiller",
     "id": "Q876135"
    },
    "verse": {
@@ -7461,9 +7461,9 @@
   },
   "2027-04-08": {
    "quote": {
-    "text": "The temptation is constant to tell not quite the whole truth, and nothing but the truth.",
-    "credit": "J. H. Gardiner",
-    "id": "Q383246"
+    "text": "Men are affected in various ways by the actions of others. If a man far away builds a dam, I have water in my cellar.",
+    "credit": "Henry David Thoreau",
+    "id": "Q775181"
    },
    "verse": {
     "text": "When you pass through the waters, I will be with you, and through the rivers, they will not overflow you. When you walk through the fire, you will not be burned, and flame will not scorch you.",
@@ -7851,9 +7851,9 @@
   },
   "2027-04-13": {
    "quote": {
-    "text": "Man should accept life with gratitude and enjoy to the full all its possibilities.",
-    "credit": "Robert Huntington Fletcher",
-    "id": "Q208077"
+    "text": "Every man's hand is against the weeds, and every man's hand gives a lift to the corn and the wheat, but the weeds do not fail.",
+    "credit": "John Burroughs",
+    "id": "Q460501"
    },
    "verse": {
     "text": "For I consider that the sufferings of this present time are not worthy to be compared with the glory which will be revealed toward us.",
@@ -8852,9 +8852,9 @@
   },
   "2027-04-26": {
    "quote": {
-    "text": "The experiences of this world teach us that the sum of our sorrows is not greater than that of our joys.",
-    "credit": "Bennet Burleigh",
-    "id": "Q537919"
+    "text": "We reap what we sow, but Nature has love over and above that justice, and gives us shadow and blossom and fruit that spring from no planting of ours.",
+    "credit": "George Eliot",
+    "id": "Q447094"
    },
    "verse": {
     "text": "Even so faith, if it has no works, is dead in itself.",
@@ -8862,17 +8862,17 @@
     "id": "Q255475"
    },
    "missing": {
-    "before": "The experiences of this world teach us that the sum of our sorrows is not greater than that of our ",
-    "after": ".",
-    "credit": "Bennet Burleigh",
+    "before": "We reap what we sow, but Nature has love over and above that ",
+    "after": ", and gives us shadow and blossom and fruit that spring from no planting of ours.",
+    "credit": "George Eliot",
     "options": [
-     "draws",
-     "arises",
-     "keeps",
-     "joys"
+     "lettuce",
+     "solstice",
+     "justice",
+     "jaundice"
     ],
-    "answer": 3,
-    "id": "Q537919"
+    "answer": 2,
+    "id": "Q447094"
    },
    "word": {
     "word": "dwine",
@@ -9164,9 +9164,9 @@
   },
   "2027-04-30": {
    "quote": {
-    "text": "Fools, to think that any man can succeed by systematically and persistently cheating the public.",
-    "credit": "P. T. Barnum",
-    "id": "Q296095"
+    "text": "Just as nothing in this world is as good as we hope, so nothing is as bad as we fear.",
+    "credit": "William John Locke",
+    "id": "Q545253"
    },
    "verse": {
     "text": "The LORD is my shepherd; I shall lack nothing.",
@@ -9174,17 +9174,17 @@
     "id": "Q255717"
    },
    "missing": {
-    "before": "Fools, to think that any man can succeed by systematically and persistently ",
-    "after": " the public.",
-    "credit": "P. T. Barnum",
+    "before": "Just as nothing in this world is as good as we ",
+    "after": ", so nothing is as bad as we fear.",
+    "credit": "William John Locke",
     "options": [
-     "tottering",
-     "rambling",
-     "cheating",
-     "brimming"
+     "sneeze",
+     "hope",
+     "yawn",
+     "limp"
     ],
-    "answer": 2,
-    "id": "Q296095"
+    "answer": 1,
+    "id": "Q545253"
    },
    "word": {
     "word": "misassay",
@@ -9243,7 +9243,7 @@
   "2027-05-01": {
    "quote": {
     "text": "Do not try to solve all the great questions of life at once.",
-    "credit": "Mary P. Wells Smith",
+    "credit": "Sallie Ellis",
     "id": "Q706796"
    },
    "verse": {
@@ -9254,7 +9254,7 @@
    "missing": {
     "before": "Do not try to ",
     "after": " all the great questions of life at once.",
-    "credit": "Mary P. Wells Smith",
+    "credit": "Sallie Ellis",
     "options": [
      "solve",
      "shrank",
@@ -9555,7 +9555,7 @@
   "2027-05-05": {
    "quote": {
     "text": "The inner history of war is written from the recorded impressions of men who have endured it.",
-    "credit": "John McCrae",
+    "credit": "Andrew Macphail",
     "id": "Q12908"
    },
    "verse": {
@@ -9566,7 +9566,7 @@
    "missing": {
     "before": "The inner history of war is written from the recorded ",
     "after": " of men who have endured it.",
-    "credit": "John McCrae",
+    "credit": "Andrew Macphail",
     "options": [
      "expresses",
      "boundless",
@@ -9932,7 +9932,7 @@
   "2027-05-10": {
    "quote": {
     "text": "The best of men are men at the best, and the best wax will melt.",
-    "credit": "Osgood E. Fuller",
+    "credit": "Charles Haddon Spurgeon",
     "id": "Q394084"
    },
    "verse": {
@@ -9943,7 +9943,7 @@
    "missing": {
     "before": "The best of men are men at the best, and the best wax will ",
     "after": ".",
-    "credit": "Osgood E. Fuller",
+    "credit": "Charles Haddon Spurgeon",
     "options": [
      "melt",
      "arisen",
@@ -11050,7 +11050,7 @@
   "2027-05-25": {
    "quote": {
     "text": "People do not fully enter into distresses which they never have felt, and which they think they run but a small risk of feeling.",
-    "credit": "John W. Moore",
+    "credit": "John Moore",
     "id": "Q761384"
    },
    "verse": {
@@ -11061,7 +11061,7 @@
    "missing": {
     "before": "People do not fully enter into ",
     "after": " which they never have felt, and which they think they run but a small risk of feeling.",
-    "credit": "John W. Moore",
+    "credit": "John Moore",
     "options": [
      "pilasters",
      "watchers",
@@ -12180,9 +12180,9 @@
   },
   "2027-06-09": {
    "quote": {
-    "text": "Love is an idle passion, which enfeebles the soul and blinds the judgment. Love renders the mighty weak, and makes slaves of princes.",
-    "credit": "Frances Minto Dickinson Elliot",
-    "id": "Q894058"
+    "text": "Nine men out of ten, on finding themselves lost in the woods, fly into a panic and quarrel with the compass. Never do that.",
+    "credit": "George Washington Sears",
+    "id": "Q528535"
    },
    "verse": {
     "text": "In him was life, and the life was the light of men. The light shines in the darkness, and the darkness hasn't overcome it.",
@@ -12190,17 +12190,17 @@
     "id": "Q255380"
    },
    "missing": {
-    "before": "Love is an idle passion, which enfeebles the soul and ",
-    "after": " the judgment. Love renders the mighty weak, and makes slaves of princes.",
-    "credit": "Frances Minto Dickinson Elliot",
+    "before": "Nine men out of ten, on finding themselves lost in the woods, fly into a panic and quarrel with the ",
+    "after": ". Never do that.",
+    "credit": "George Washington Sears",
     "options": [
-     "tenets",
-     "freaks",
-     "incomes",
-     "blinds"
+     "mattress",
+     "compass",
+     "bypass",
+     "harness"
     ],
-    "answer": 3,
-    "id": "Q894058"
+    "answer": 1,
+    "id": "Q528535"
    },
    "word": {
     "word": "palterly",
@@ -14741,9 +14741,9 @@
   },
   "2027-07-12": {
    "quote": {
-    "text": "The slum never thinks; it is all the time trying to forget. There is nothing good to think of, nothing worth remembering.",
-    "credit": "Jacob A. Riis",
-    "id": "Q800326"
+    "text": "To sing, hum, burble, whistle or generally adumbrate music is at once the distinction and the pride, the duty and the pleasure, of walkers.",
+    "credit": "Arthur Hugh Sidgwick",
+    "id": "Q237571"
    },
    "verse": {
     "text": "But godliness with contentment is great gain.",
@@ -14751,17 +14751,17 @@
     "id": ""
    },
    "missing": {
-    "before": "The ",
-    "after": " never thinks; it is all the time trying to forget. There is nothing good to think of, nothing worth remembering.",
-    "credit": "Jacob A. Riis",
+    "before": "To sing, hum, burble, ",
+    "after": " or generally adumbrate music is at once the distinction and the pride, the duty and the pleasure, of walkers.",
+    "credit": "Arthur Hugh Sidgwick",
     "options": [
-     "doeth",
-     "dotage",
-     "slum",
-     "befell"
+     "thistle",
+     "bristle",
+     "whistle",
+     "gristle"
     ],
     "answer": 2,
-    "id": "Q800326"
+    "id": "Q237571"
    },
    "word": {
     "word": "powdike",
@@ -17211,9 +17211,9 @@
   },
   "2027-08-13": {
    "quote": {
-    "text": "Life with its memories and forecasts looks like a blind venture. The sum of my knowledge seems to be that I must die; but what I am most ignorant of is the meaning of death.",
-    "credit": "Alexander Campbell Fraser",
-    "id": "Q979883"
+    "text": "Nothing puzzles me more than time and space, and yet nothing puzzles me less, for I never think about them.",
+    "credit": "Charles Lamb",
+    "id": "Q242591"
    },
    "verse": {
     "text": "The LORD is gracious, merciful, slow to anger, and of great loving kindness.",
@@ -17221,17 +17221,17 @@
     "id": "Q255861"
    },
    "missing": {
-    "before": "Life with its ",
-    "after": " and forecasts looks like a blind venture. The sum of my knowledge seems to be that I must die; but what I am most ignorant of is the meaning of death.",
-    "credit": "Alexander Campbell Fraser",
+    "before": "Nothing puzzles me more than time and ",
+    "after": ", and yet nothing puzzles me less, for I never think about them.",
+    "credit": "Charles Lamb",
     "options": [
-     "carries",
-     "memories",
-     "includes",
-     "differs"
+     "lace",
+     "space",
+     "spice",
+     "fleece"
     ],
     "answer": 1,
-    "id": "Q979883"
+    "id": "Q242591"
    },
    "word": {
     "word": "insense",
@@ -18498,9 +18498,9 @@
   },
   "2027-08-30": {
    "quote": {
-    "text": "Poetry is one man's Jack-o'lantern, and a spinning-jenny is another's.",
-    "credit": "George Cruikshank",
-    "id": "Q881058"
+    "text": "There is nothing so unreasonable as infancy, excepting the maturer stages of life.",
+    "credit": "Jean Ingelow",
+    "id": "Q370869"
    },
    "verse": {
     "text": "The merciful man does good to his own soul, but he who is cruel troubles his own flesh.",
@@ -18508,17 +18508,17 @@
     "id": "Q255893"
    },
    "missing": {
-    "before": "Poetry is one man's Jack-o'lantern, and a ",
-    "after": "-jenny is another's.",
-    "credit": "George Cruikshank",
+    "before": "There is nothing so unreasonable as ",
+    "after": ", excepting the maturer stages of life.",
+    "credit": "Jean Ingelow",
     "options": [
-     "mending",
-     "engraving",
-     "elevating",
-     "spinning"
+     "infancy",
+     "vacancy",
+     "tenancy",
+     "currency"
     ],
-    "answer": 3,
-    "id": "Q881058"
+    "answer": 0,
+    "id": "Q370869"
    },
    "word": {
     "word": "embarge",
@@ -19187,9 +19187,9 @@
   },
   "2027-09-08": {
    "quote": {
-    "text": "All things are not good to all men, and all things are not always good to the same man.",
-    "credit": "Louis Philippe McCarty",
-    "id": "Q714052"
+    "text": "There are two things in this world which a man does not often find away from home: the first is good soup; the second is disinterested love.",
+    "credit": "Edmond About, translated by Henry Holt",
+    "id": "Q480333"
    },
    "verse": {
     "text": "For to me to live is Christ, and to die is gain.",
@@ -20513,9 +20513,9 @@
   },
   "2027-09-25": {
    "quote": {
-    "text": "Golden grain ripens though dear ones may weep; Love longs for gladness, but toil must have sleep.",
-    "credit": "Flora Annie Webster Steel",
-    "id": "Q723430"
+    "text": "Reason is an old coat hanging on a peg; passion is the fool who puts it on and runs away with it.",
+    "credit": "R. D. Blackmore",
+    "id": "Q212870"
    },
    "verse": {
     "text": "When I am afraid, I will put my trust in you.",
@@ -21359,7 +21359,7 @@
   "2027-10-06": {
    "quote": {
     "text": "The business is to forget and forgive, to kiss and be friends, and to say nothing of what has passed; which is to the credit of neither party.",
-    "credit": "George William Erskine Russell",
+    "credit": "Sydney Smith",
     "id": "Q381877"
    },
    "verse": {
@@ -25037,9 +25037,9 @@
   },
   "2027-11-23": {
    "quote": {
-    "text": "Do not disturb yourself about the faults of other people, but let everybody's crimes be at their own door.",
-    "credit": "Daniel Defoe",
-    "id": "Q58374"
+    "text": "A squirrel's Thanksgiving dinner is an affair of moment, mind you.",
+    "credit": "Harriet Beecher Stowe",
+    "id": "Q800860"
    },
    "verse": {
     "text": "In nothing be anxious, but in everything, by prayer and petition with thanksgiving, let your requests be made known to God.",
@@ -25047,17 +25047,17 @@
     "id": "Q255444"
    },
    "missing": {
-    "before": "Do not ",
-    "after": " yourself about the faults of other people, but let everybody's crimes be at their own door.",
-    "credit": "Daniel Defoe",
+    "before": "A squirrel's Thanksgiving ",
+    "after": " is an affair of moment, mind you.",
+    "credit": "Harriet Beecher Stowe",
     "options": [
-     "disturb",
-     "threw",
-     "resume",
-     "swore"
+     "banner",
+     "dinner",
+     "winner",
+     "spinner"
     ],
-    "answer": 0,
-    "id": "Q58374"
+    "answer": 1,
+    "id": "Q800860"
    },
    "word": {
     "word": "quaternion",
@@ -26090,9 +26090,9 @@
   },
   "2027-12-07": {
    "quote": {
-    "text": "Young people, through inexperience, and sometimes those who are older from sanguineness of temperament, expect more from life than it has to bestow.",
-    "credit": "William Pitt Scargill",
-    "id": "Q917058"
+    "text": "Half the fun of Christmas seems missing when there is nobody from whom to keep a secret, no mystery, no hiding of things in corners and bringing them out at just the right moment.",
+    "credit": "Susan Coolidge",
+    "id": "Q555264"
    },
    "verse": {
     "text": "Bear one another's burdens, and so fulfill the law of Christ.",
@@ -26793,7 +26793,7 @@
   "2027-12-16": {
    "quote": {
     "text": "Whoever is devoted to an art must be content to deliver himself wholly up to it, and find his recompense in it.",
-    "credit": "Sir Francis Darwin",
+    "credit": "Charles Dickens",
     "id": "Q230807"
    },
    "verse": {
