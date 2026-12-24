@@ -367,7 +367,7 @@
      "To doom to destruction; to put out of the protection of law; to outlaw; to exile.",
      "To take out of the grave or tomb; to unbury; to exhume; to dig up.",
      "To render motionless, as with a fixed stare or by arousing terror or awe.",
-     "To curse; to curse; to execrate; to condemn; also, to vex."
+     "To curse; to execrate; to condemn; also, to vex."
     ],
     "answer": 0,
     "source": "webster"
@@ -508,7 +508,7 @@
     "definition": "Strewed; scattered (an old past tense of strew).",
     "options": [
      "A glance of the eye; an amorous look.",
-     "A shareholder in joint-stock company.",
+     "A shareholder in a joint-stock company.",
      "Excess; intemperance.",
      "Strewed; scattered (an old past tense of strew)."
     ],
@@ -870,9 +870,9 @@
   },
   "2027-01-12": {
    "quote": {
-    "text": "Man can do nothing to create beauty, but everything to produce ugliness.",
-    "credit": "Victor Hugo",
-    "id": "Q376623"
+    "text": "Whenever one learns to do anything he has never to wait long for an opportunity of putting his knowledge to use.",
+    "credit": "Andrew Carnegie",
+    "id": "Q449064"
    },
    "verse": {
     "text": "As for you, you meant evil against me, but God meant it for good, to save many people alive, as is happening today.",
@@ -880,17 +880,17 @@
     "id": "Q255268"
    },
    "missing": {
-    "before": "Man can do nothing to create beauty, but everything to produce ",
-    "after": ".",
-    "credit": "Victor Hugo",
+    "before": "Whenever one learns to do anything he has never to wait long for an ",
+    "after": " of putting his knowledge to use.",
+    "credit": "Andrew Carnegie",
     "options": [
-     "dulness",
-     "holiness",
-     "ugliness",
-     "usefulness"
+     "opportunity",
+     "university",
+     "personality",
+     "electricity"
     ],
-    "answer": 2,
-    "id": "Q376623"
+    "answer": 0,
+    "id": "Q449064"
    },
    "word": {
     "word": "ealdorman",
@@ -1212,7 +1212,7 @@
      "Large; chief.",
      "Burdensome; troublesome.",
      "Rusty and rancid.",
-     "Belonging a prison."
+     "Belonging to a prison."
     ],
     "answer": 2,
     "source": "webster"
@@ -1303,7 +1303,7 @@
      "To place in a tomb; to bury; to entomb.",
      "To grave or carve between; to engrave in the alternate sections.",
      "To awaken from a trance or an enchantment.",
-     "To curse; to curse; to execrate; to condemn; also, to vex."
+     "To curse; to execrate; to condemn; also, to vex."
     ],
     "answer": 2,
     "source": "webster"
@@ -2221,9 +2221,9 @@
    "word": {
     "word": "pencel",
     "pos": "n",
-    "definition": "A small, narrow flag or streamer borne at the top of a lance; - - called also pennoncel.",
+    "definition": "A small, narrow flag or streamer borne at the top of a lance; called also pennoncel.",
     "options": [
-     "A small, narrow flag or streamer borne at the top of a lance; - - called also pennoncel.",
+     "A small, narrow flag or streamer borne at the top of a lance; called also pennoncel.",
      "A measure of land of uncertain quantity, varying from fifteen to forty acres; a virgate.",
      "A flat batter cake cooked on a griddle; a flapjack; a griddlecake.",
      "Inconvenience; trouble; annoyance; disadvantage; encumbrance."
@@ -3734,7 +3734,7 @@
      "The state, character, or privileges of an heir; right of inheriting.",
      "The act or result of balancing or adjusting; equipoise; even adjustment of forces.",
      "That in which anything is contained; a vessel; a receiver or receptacle.",
-     "A priest employed in saying annuals, or anniversary."
+     "A priest employed in saying annuals, or anniversary Masses."
     ],
     "answer": 2,
     "source": "webster"
@@ -3968,7 +3968,7 @@
      "The common wren.",
      "Possessing full power.",
      "A large draught of any liquid.",
-     "A shareholder in joint-stock company."
+     "A shareholder in a joint-stock company."
     ],
     "answer": 2,
     "source": "webster"
@@ -4876,7 +4876,7 @@
     "definition": "Dowry brought by a bride to her husband.",
     "options": [
      "A shapeless piece; a fragment.",
-     "One of no merit; one who is nor deserving or worthy.",
+     "One of no merit; one who is not deserving or worthy.",
      "Dowry brought by a bride to her husband.",
      "Partial blindness, or a tendency to blindness."
     ],
@@ -5268,7 +5268,7 @@
      "Sounding dreadfully; uttering a terrible sound.",
      "Freed from enchantment.",
      "Overtaken by night or darkness.",
-     "dark; gloomy; dismal."
+     "Dark; gloomy; dismal."
     ],
     "answer": 1,
     "source": "wordnet"
@@ -5723,7 +5723,7 @@
      "Possessing or using or characteristic of or appropriate to supernatural powers.",
      "Not terrestrial; supernatural; preternatural; hence, weird; appalling; terrific.",
      "Snatched away; seized or possessed, as a demoniac; raving; mad; crack-brained.",
-     "Rendering dark or gloomy; tenebrous; gloomy."
+     "Provoking horror."
     ],
     "answer": 2,
     "source": "webster"
@@ -5836,9 +5836,9 @@
   },
   "2027-03-18": {
    "quote": {
-    "text": "To reach the ideal, to bring harmony out of discord, is the recognized task of all art.",
-    "credit": "Gustav Karpeles",
-    "id": "Q229565"
+    "text": "True courage, as well as true wisdom, is not distrustful of itself.",
+    "credit": "William Hazlitt",
+    "id": "Q775566"
    },
    "verse": {
     "text": "We know and have believed the love which God has for us. God is love, and he who remains in love remains in God, and God remains in him.",
@@ -5846,17 +5846,17 @@
     "id": "Q255492"
    },
    "missing": {
-    "before": "To reach the ideal, to bring harmony out of ",
-    "after": ", is the recognized task of all art.",
-    "credit": "Gustav Karpeles",
+    "before": "True ",
+    "after": ", as well as true wisdom, is not distrustful of itself.",
+    "credit": "William Hazlitt",
     "options": [
-     "plight",
-     "champion",
-     "discord",
-     "knack"
+     "courage",
+     "cabbage",
+     "luggage",
+     "sausage"
     ],
-    "answer": 2,
-    "id": "Q229565"
+    "answer": 0,
+    "id": "Q775566"
    },
    "word": {
     "word": "gorcrow",
@@ -6030,12 +6030,12 @@
    "afterdark_word": {
     "word": "unwitch",
     "pos": "v",
-    "definition": "To free from a witch or witches; to fee from witchcraft.",
+    "definition": "To free from a witch or witches; to free from witchcraft.",
     "options": [
      "To make monstrous or like a monster.",
      "Turn into a devil or make devilish.",
      "To dig out of the ground; to take out of a place of burial; to disinter.",
-     "To free from a witch or witches; to fee from witchcraft."
+     "To free from a witch or witches; to free from witchcraft."
     ],
     "answer": 3,
     "source": "webster"
@@ -6563,11 +6563,11 @@
    "word": {
     "word": "outact",
     "pos": "v",
-    "definition": "To do or beyond; to exceed in acting.",
+    "definition": "To do or go beyond; to exceed in acting.",
     "options": [
      "To promise; to name.",
      "To take away by judicial decision.",
-     "To do or beyond; to exceed in acting.",
+     "To do or go beyond; to exceed in acting.",
      "To mew or coop up."
     ],
     "answer": 2,
@@ -6772,9 +6772,9 @@
   },
   "2027-03-30": {
    "quote": {
-    "text": "You can search the dark corner of a house, but not the heart of a man.",
-    "credit": "Karl, Ritter von Scherzer",
-    "id": "Q701962"
+    "text": "True wisdom is that which makes a man a better man.",
+    "credit": "Charles Kingsley",
+    "id": "Q344760"
    },
    "verse": {
     "text": "bears all things, believes all things, hopes all things, and endures all things.",
@@ -6892,7 +6892,7 @@
     "options": [
      "Gloomy; somber.",
      "Being or having the character of witchcraft.",
-     "Darkness; clouded.",
+     "Darkened; clouded.",
      "Dull; dusky; somewhat dark; gloomy."
     ],
     "answer": 3,
@@ -8085,9 +8085,9 @@
   },
   "2027-04-16": {
    "quote": {
-    "text": "Youth is not a stopping-place, it is a passage, a time of preparation; it is to the whole life what the florid period is to the gardener, or seed-time to the farmer.",
-    "credit": "Charles Sainte-Foi",
-    "id": "Q192761"
+    "text": "Never can we have things the way we wish in this world — a beautiful day, a beautiful place, and the presence of the beloved all at the same time.",
+    "credit": "Lafcadio Hearn",
+    "id": "Q399328"
    },
    "verse": {
     "text": "I sought the LORD, and he answered me, and delivered me from all my fears.",
@@ -8095,17 +8095,17 @@
     "id": "Q255736"
    },
    "missing": {
-    "before": "Youth is not a stopping-place, it is a passage, a time of preparation; it is to the whole life what the ",
-    "after": " period is to the gardener, or seed-time to the farmer.",
-    "credit": "Charles Sainte-Foi",
+    "before": "Never can we have things the way we wish in this world — a beautiful day, a beautiful place, and the ",
+    "after": " of the beloved all at the same time.",
+    "credit": "Lafcadio Hearn",
     "options": [
-     "purplish",
-     "florid",
-     "tenfold",
-     "arrant"
+     "sentence",
+     "presence",
+     "licence",
+     "audience"
     ],
     "answer": 1,
-    "id": "Q192761"
+    "id": "Q399328"
    },
    "word": {
     "word": "cousinage",
@@ -8659,7 +8659,7 @@
     "definition": "To cover, as a corpse, with a mound or tomb; to bury.",
     "options": [
      "To cover, as a corpse, with a mound or tomb; to bury.",
-     "To curse; to curse; to execrate; to condemn; also, to vex.",
+     "To curse; to execrate; to condemn; also, to vex.",
      "To free from a curse or an execration.",
      "To make monstrous or like a monster."
     ],
@@ -9398,14 +9398,27 @@
   },
   "2027-05-03": {
    "quote": {
-    "text": "People always exaggerate, and these exaggerations work the greatest possible harm to the truth.",
-    "credit": "Camille Flammarion",
-    "id": "Q715065"
+    "text": "Weakness may exclude the world by forgetting it; only strength can conquer the world.",
+    "credit": "Sir Walter Alexander Raleigh",
+    "id": "Q465587"
    },
    "verse": {
     "text": "Great is the LORD, and greatly to be praised! His greatness is unsearchable.",
     "credit": "Psalm 145:3",
     "id": "Q255860"
+   },
+   "missing": {
+    "before": "Weakness may exclude the world by forgetting it; only ",
+    "after": " can conquer the world.",
+    "credit": "Sir Walter Alexander Raleigh",
+    "options": [
+     "strength",
+     "breakfast",
+     "porridge",
+     "mustard"
+    ],
+    "answer": 0,
+    "id": "Q465587"
    },
    "word": {
     "word": "imbar",
@@ -9583,7 +9596,7 @@
     "options": [
      "Placed in a grave.",
      "Provoking horror.",
-     "dark; gloomy; dismal.",
+     "Dark; gloomy; dismal.",
      "Frightful; horrible; dreadful; harsh."
     ],
     "answer": 0,
@@ -10181,7 +10194,7 @@
     "options": [
      "To frustrate; to bring to naught; to annihilate.",
      "The young of the sea trout.",
-     "TO make foul; to soil; to defile.",
+     "To make foul; to soil; to defile.",
      "To make bloody; to stain with blood."
     ],
     "answer": 1,
@@ -10907,7 +10920,7 @@
     "pos": "n",
     "definition": "Charge; oversight.",
     "options": [
-     "An obsequious; a flatterer.",
+     "An obsequious person; a flatterer.",
      "Shapelessness.",
      "Charge; oversight.",
      "The black guillemot."
@@ -10986,7 +10999,7 @@
     "definition": "A place of shelter for cattle.",
     "options": [
      "The ring plover, or dotterel.",
-     "Wine with a mixture of honey and species.",
+     "Wine with a mixture of honey and spices.",
      "A place of shelter for cattle.",
      "The quality or state of being sensuous; sensuousness."
     ],
@@ -11156,7 +11169,7 @@
     "options": [
      "To awaken from a trance or an enchantment.",
      "Turn into a devil or make devilish.",
-     "To curse; to curse; to execrate; to condemn; also, to vex.",
+     "To curse; to execrate; to condemn; also, to vex.",
      "Utter aloud; often with surprise, horror, or joy."
     ],
     "answer": 1,
@@ -11362,7 +11375,7 @@
     "pos": "n",
     "definition": "A person employed to scare off crows; hence, a scarecrow.",
     "options": [
-     "A extravagant fondness for flowers.",
+     "An extravagant fondness for flowers.",
      "A person employed to scare off crows; hence, a scarecrow.",
      "A keeper or a frequenter of a brothel.",
      "An inflammation in the foot of a horse, between the sole and the bone."
@@ -11712,9 +11725,9 @@
   },
   "2027-06-03": {
    "quote": {
-    "text": "Habit is certainly every thing; after a few nights of gloomy solitude one thinks no more about the matter.",
-    "credit": "Ida Pfeiffer",
-    "id": "Q53856"
+    "text": "Life is life, and art is art — and truth is hard to find in either.",
+    "credit": "Joseph Conrad",
+    "id": "Q32554"
    },
    "verse": {
     "text": "For my thoughts are not your thoughts, and your ways are not my ways, says the LORD. For as the heavens are higher than the earth, so are my ways higher than your ways, and my thoughts than your thoughts.",
@@ -11722,17 +11735,17 @@
     "id": "Q255311"
    },
    "missing": {
-    "before": "Habit is certainly every thing; after a few nights of ",
-    "after": " solitude one thinks no more about the matter.",
-    "credit": "Ida Pfeiffer",
+    "before": "Life is life, and art is art — and ",
+    "after": " is hard to find in either.",
+    "credit": "Joseph Conrad",
     "options": [
-     "gloomy",
-     "lame",
-     "invalid",
-     "foremost"
+     "broth",
+     "truth",
+     "cloth",
+     "moth"
     ],
-    "answer": 0,
-    "id": "Q53856"
+    "answer": 1,
+    "id": "Q32554"
    },
    "word": {
     "word": "fixure",
@@ -12054,7 +12067,7 @@
      "Frightful; horrible; dreadful; harsh.",
      "Provoking fear or terror.",
      "Prophetic of devastation or ultimate doom.",
-     "Darkness; clouded."
+     "Darkened; clouded."
     ],
     "answer": 0,
     "source": "webster"
@@ -12205,10 +12218,10 @@
    "afterdark_word": {
     "word": "fairylike",
     "pos": "a",
-    "definition": "Resembling a fairy, or what is made or done be fairies.",
+    "definition": "Resembling a fairy, or what is made or done by fairies.",
     "options": [
      "Rendering dark or gloomy; tenebrous; gloomy.",
-     "Resembling a fairy, or what is made or done be fairies.",
+     "Resembling a fairy, or what is made or done by fairies.",
      "Snatched away; seized or possessed, as a demoniac; raving; mad; crack-brained.",
      "Overtaken by night or darkness."
     ],
@@ -12662,7 +12675,7 @@
     "pos": "a",
     "definition": "Ready for the razor; fit to be shaved.",
     "options": [
-     "Cover with, or as with, a hood.",
+     "Covered with, or as with, a hood.",
      "Gay; cheerful; sprightly.",
      "Purblind; blinding.",
      "Ready for the razor; fit to be shaved."
@@ -12751,12 +12764,12 @@
    "afterdark_word": {
     "word": "warye",
     "pos": "v",
-    "definition": "To curse; to curse; to execrate; to condemn; also, to vex.",
+    "definition": "To curse; to execrate; to condemn; also, to vex.",
     "options": [
      "To inter with funeral rites; to bury.",
      "To deprive of lead, as of a leaden coffin.",
      "Fill with anxiety, dread, dismay, or confusion.",
-     "To curse; to curse; to execrate; to condemn; also, to vex."
+     "To curse; to execrate; to condemn; also, to vex."
     ],
     "answer": 3,
     "source": "webster"
@@ -12990,7 +13003,7 @@
      "Hideous; ghastly.",
      "Prophetic of devastation or ultimate doom.",
      "Lamentable; doleful.",
-     "Darkness; clouded."
+     "Darkened; clouded."
     ],
     "answer": 2,
     "source": "webster"
@@ -13443,7 +13456,7 @@
     "definition": "Excess; intemperance.",
     "options": [
      "Strange; foreign.",
-     "TO make foul; to soil; to defile.",
+     "To make foul; to soil; to defile.",
      "Excess; intemperance.",
      "To drink; to tipple."
     ],
@@ -13976,7 +13989,7 @@
     "definition": "Made very happy.",
     "options": [
      "That may be complained of.",
-     "Cover with, or as with, a hood.",
+     "Covered with, or as with, a hood.",
      "Made very happy.",
      "Marked with the sign of the cross."
     ],
@@ -14053,7 +14066,7 @@
     "pos": "n",
     "definition": "A brush of twigs for sweeping; a broom; anything which sweeps away or destroys.",
     "options": [
-     "heathy land; land full of heather; moorish or watery land.",
+     "Heathy land; land full of heather; moorish or watery land.",
      "Affright; the state of being frightened; sudden fear or alarm.",
      "A brush of twigs for sweeping; a broom; anything which sweeps away or destroys.",
      "Act, or state, of being twice married; deuterogamy."
@@ -14884,9 +14897,9 @@
   },
   "2027-07-14": {
    "quote": {
-    "text": "'Tis folly to pursue a host of loves; A single heart can but one love contain!",
-    "credit": "Jami",
-    "id": "Q858121"
+    "text": "To succeed at no one's expense is only possible to people of very high character and genius.",
+    "credit": "Arthur Christopher Benson",
+    "id": "Q157071"
    },
    "verse": {
     "text": "A friend loves at all times; and a brother is born for adversity.",
@@ -14894,17 +14907,17 @@
     "id": "Q255919"
    },
    "missing": {
-    "before": "'Tis folly to pursue a ",
-    "after": " of loves; A single heart can but one love contain!",
-    "credit": "Jami",
+    "before": "To succeed at no one's ",
+    "after": " is only possible to people of very high character and genius.",
+    "credit": "Arthur Christopher Benson",
     "options": [
-     "mamma",
-     "amidst",
-     "orange",
-     "host"
+     "distance",
+     "sentence",
+     "expense",
+     "audience"
     ],
-    "answer": 3,
-    "id": "Q858121"
+    "answer": 2,
+    "id": "Q157071"
    },
    "word": {
     "word": "tarre",
@@ -15078,11 +15091,11 @@
    "afterdark_word": {
     "word": "disentomb",
     "pos": "v",
-    "definition": "To take out from a tomb; a disinter.",
+    "definition": "To take out from a tomb; to disinter.",
     "options": [
      "To deprive of lead, as of a leaden coffin.",
-     "To take out from a tomb; a disinter.",
-     "To free from a witch or witches; to fee from witchcraft.",
+     "To take out from a tomb; to disinter.",
+     "To free from a witch or witches; to free from witchcraft.",
      "To free from a curse or an execration."
     ],
     "answer": 1,
@@ -16083,7 +16096,7 @@
     "options": [
      "To make monstrous or like a monster.",
      "Free from enchantment.",
-     "To take out from a tomb; a disinter.",
+     "To take out from a tomb; to disinter.",
      "Turn into a devil or make devilish."
     ],
     "answer": 0,
@@ -17591,7 +17604,7 @@
     "options": [
      "Ready for the razor; fit to be shaved.",
      "Creative; imaginative.",
-     "Tined; tinged.",
+     "Tinted; tinged.",
      "Obtuse-angled."
     ],
     "answer": 1,
@@ -18762,7 +18775,7 @@
      "Fill with anxiety, dread, dismay, or confusion.",
      "To raise or remove from the grave; to disinter; to untomb; to exhume.",
      "To place in a tomb; to bury; to entomb.",
-     "To curse; to curse; to execrate; to condemn; also, to vex."
+     "To curse; to execrate; to condemn; also, to vex."
     ],
     "answer": 1,
     "source": "webster"
@@ -19212,12 +19225,12 @@
    "afterdark_word": {
     "word": "nighted",
     "pos": "a",
-    "definition": "Darkness; clouded.",
+    "definition": "Darkened; clouded.",
     "options": [
      "Sorrowful; mournful.",
      "Not favorable; unlucky; unpropitious; sinister.",
      "Sad; sorrowful; gloomy.",
-     "Darkness; clouded."
+     "Darkened; clouded."
     ],
     "answer": 3,
     "source": "webster"
@@ -20308,7 +20321,7 @@
     "options": [
      "To free from a curse or an execration.",
      "To remove from a charnel house; to raise from the grave; to exhume.",
-     "To free from a witch or witches; to fee from witchcraft.",
+     "To free from a witch or witches; to free from witchcraft.",
      "To spread gloom over; to make gloomy; to overshadow."
     ],
     "answer": 0,
@@ -21659,7 +21672,7 @@
     "definition": "To break off with an abrupt, sharp noise; to bite; to nibble.",
     "options": [
      "To break off with an abrupt, sharp noise; to bite; to nibble.",
-     "To stand apart from; top leave off; to desist.",
+     "To stand apart from; to leave off; to desist.",
      "To perceive, discern, or decide.",
      "To comb; also, to beat; to worry."
     ],
@@ -22116,7 +22129,7 @@
      "Tenebrous; dark; gloomy.",
      "Dark and gloomy.",
      "Admitting of burial.",
-     "dark; gloomy; dismal."
+     "Dark; gloomy; dismal."
     ],
     "answer": 1,
     "source": "wordnet"
@@ -22307,9 +22320,9 @@
   },
   "2027-10-19": {
    "quote": {
-    "text": "It is not what the world is to us, but what we are to the world, that is the measure of our happiness.",
-    "credit": "Wilhelmine von Hillern",
-    "id": "Q676859"
+    "text": "Men are apt to acquire peculiarities that are continually ascribed to them.",
+    "credit": "Washington Irving",
+    "id": "Q58165"
    },
    "verse": {
     "text": "I will praise you, Lord my God, with my whole heart. I will glorify your name forever more.",
@@ -22426,7 +22439,7 @@
     "definition": "Caused or acting by witchcraft.",
     "options": [
      "Resembling or characteristic of a phantom.",
-     "Darkness; clouded.",
+     "Dark; obscure; gloomy.",
      "Caused or acting by witchcraft.",
      "Under a curse."
     ],
@@ -22503,7 +22516,7 @@
     "pos": "v",
     "definition": "To leave; to quit; to cease to haunt.",
     "options": [
-     "To free from a witch or witches; to fee from witchcraft.",
+     "To free from a witch or witches; to free from witchcraft.",
      "To pronounce an anathema against; to curse.",
      "To inter with funeral rites; to bury.",
      "To leave; to quit; to cease to haunt."
@@ -22870,7 +22883,7 @@
      "Capable of being ordered; tractable.",
      "Uncivil; rude.",
      "Brave; fine; canny.",
-     "Cover with, or as with, a hood."
+     "Covered with, or as with, a hood."
     ],
     "answer": 1,
     "source": "webster"
@@ -23386,9 +23399,9 @@
   },
   "2027-11-02": {
    "quote": {
-    "text": "According to me, there is no true happiness into which a little suffering does not enter.",
-    "credit": "Victor Cherbuliez",
-    "id": "Q68726"
+    "text": "It is a fruitless attempt to wage war with the laws of Nature.",
+    "credit": "Walter Scott",
+    "id": "Q90464"
    },
    "verse": {
     "text": "Rest in the LORD, and wait patiently for him. Don't fret because of him who prospers in his way, because of the man who makes wicked plots happen.",
@@ -23505,7 +23518,7 @@
     "definition": "Provoking horror.",
     "options": [
      "Sorrowful; mournful.",
-     "Darkness; clouded.",
+     "Darkened; clouded.",
      "Provoking horror.",
      "Dark and gloomy."
     ],
@@ -24118,7 +24131,7 @@
      "A spear or dart.",
      "Indifference.",
      "Outlay; expenditure.",
-     "A illiterate person."
+     "An illiterate person."
     ],
     "answer": 0,
     "source": "webster"
@@ -24753,7 +24766,7 @@
     "definition": "Dark and gloomy.",
     "options": [
      "Dark and gloomy.",
-     "Of sober or serious mien; composed and decorous in bearing; of modest look; staid; grave.",
+     "Not terrestrial; supernatural; preternatural; hence, weird; appalling; terrific.",
      "Placed in a grave.",
      "Weary; mournful."
     ],
@@ -25963,7 +25976,7 @@
     "options": [
      "Dismal; gloomy with solitude.",
      "Secret; lonely; solitary; dreadful.",
-     "Resembling a fairy, or what is made or done be fairies.",
+     "Resembling a fairy, or what is made or done by fairies.",
      "Provoking fear or terror."
     ],
     "answer": 3,
@@ -26583,10 +26596,10 @@
    "afterdark_word": {
     "word": "glummy",
     "pos": "a",
-    "definition": "dark; gloomy; dismal.",
+    "definition": "Dark; gloomy; dismal.",
     "options": [
      "Dark and gloomy.",
-     "dark; gloomy; dismal.",
+     "Dark; gloomy; dismal.",
      "Dark; gloomy; murky.",
      "Gloomy; somber."
     ],
@@ -27822,7 +27835,7 @@
     "options": [
      "Possessing or using or characteristic of or appropriate to supernatural powers.",
      "Appointed for life and not subject to dismissal except for a grave crime.",
-     "Sorrowful; mournful.",
+     "Snatched away; seized or possessed, as a demoniac; raving; mad; crack-brained.",
      "Serving to inspire fear, esp. a dread of seeing ghosts; wild; weird."
     ],
     "answer": 0,
