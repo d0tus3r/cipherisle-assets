@@ -1,27 +1,89 @@
-<!-- cipherisle.com/books: "Look inside" code block. No scripts: each preview is a looping image
-     made by flipbook.py and published by publish_previews.py to d0tus3r/cipherisle-assets/previews/.
-     The images update themselves when a book's flip-through is remade (same address).
-     Add a book: copy one <div class="ci-b"> line and change the slug and title. When a book is live on
-     Amazon, swap its "Coming soon" line for the ci-buy link with its ASIN. -->
+<!-- cipherisle.com/books: the books, one card each, in a code block. No scripts.
+     Order: by kind of puzzle (cryptograms, word searches and word games, crosswords); in each kind the gentlest first.
+     Each card: cover (cipherisle-assets site/covers/<slug>.jpg, one pinned commit for all ten), title, one picture
+     of a puzzle from the book's Amazon listing (books/<slug>.listing.json), what is inside, Buy on Amazon (the
+     paperback's ASIN, docs/book_backlog.csv), and "Look inside": the flip-through made by flipbook.py and published
+     by publish_previews.py to previews/book-<slug>.webp (same address when remade). It sits in a details element, so a
+     phone loads a flip-through only when it is opened.
+     Add a book: copy one ci-b line into its kind, change the slug, title, words and ASIN, and add
+     its cover to site/covers/ (python tools/site_covers.py on the PC). id="b-<slug>" matches the book's /b/ address.
+     Anchors other things may use: #ci-letter (the sign-up), #ci-cryptograms, #ci-wordsearch, #ci-crosswords. -->
 <style>
-.ci-look{max-width:1040px;margin:0 auto;text-align:center;font-family:'IM Fell English',Georgia,serif;color:#E4E0D6}
-.ci-look h2{color:#B8863B;font-family:'IM Fell English SC',Georgia,serif;letter-spacing:.08em;font-size:1.7rem;margin:.2em 0}
-.ci-look .ci-sub{color:#B9C4CF;font-style:italic;margin:0 0 1.4em;font-size:1.1rem}
-.ci-look .ci-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,280px));gap:24px;justify-content:center}
-.ci-look .ci-b{display:block;color:#E4E0D6;border:1px solid rgba(184,134,59,.45);background:rgba(22,33,58,.55);padding:12px}
+.ci-look{max-width:1040px;margin:0 auto;text-align:center;font-family:Almarai,Arial,sans-serif;color:#E4E0D6}
+.ci-look h2,.ci-look h3,.ci-look .ci-jump a,.ci-look .ci-buy,.ci-look summary{font-family:'Cardo',Georgia,serif;font-variant:small-caps;color:#D4AF5F}
+.ci-look h2{letter-spacing:.08em;font-size:1.7rem;margin:1.6em 0 .2em;scroll-margin-top:110px}
+.ci-look h2:after{content:"";display:block;width:120px;height:1px;background:#D4AF5F;margin:.35em auto .9em}
+.ci-look .ci-sub{color:#B9C4CF;font-family:'Cardo',Georgia,serif;font-style:italic;margin:0 0 1em;font-size:1.15rem;line-height:1.5}
+.ci-look .ci-jump{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:0}
+.ci-look .ci-jump a,.ci-look .ci-buy,.ci-look summary{display:inline-block;padding:.55em .9em;border:1px solid #D4AF5F;border-radius:2px;letter-spacing:.06em;font-size:1.1rem;line-height:1.3;text-decoration:none!important;background:rgba(22,33,58,.6);cursor:pointer;box-sizing:border-box;text-align:center}
+.ci-look .ci-row{display:flex;flex-wrap:wrap;gap:24px;justify-content:center}
+.ci-look .ci-b{flex:1 1 400px;min-width:0;max-width:500px;box-sizing:border-box;display:grid;grid-template-columns:104px 1fr;column-gap:16px;align-content:start;text-align:left;border:1px solid rgba(212,175,95,.45);background:rgba(22,33,58,.55);padding:16px;scroll-margin-top:110px}
+.ci-look .ci-b>*{grid-column:1/-1}
+.ci-look .ci-b>.ci-c{grid-column:1}
+.ci-look .ci-b>h3{grid-column:2;align-self:center;font-size:1.4rem;line-height:1.2;letter-spacing:.04em;margin:0}
 .ci-look img{width:100%;height:auto;display:block}
-.ci-look span{display:block;font-family:'IM Fell English SC',Georgia,serif;letter-spacing:.05em;margin-top:.6em;color:#B8863B}
-.ci-look .ci-buy{display:inline-block;margin-top:.7em;padding:.45em 1.1em;border:1px solid #B8863B;color:#E4E0D6!important;text-decoration:none!important;font-family:'IM Fell English SC',Georgia,serif;letter-spacing:.07em;background:rgba(22,33,58,.6)}
-.ci-look .ci-soon{display:block;margin-top:.7em;color:#B9C4CF;font-style:italic;font-family:'IM Fell English',Georgia,serif;letter-spacing:0}
+.ci-look .ci-c img{outline:1px solid rgba(212,175,95,.6)}
+.ci-look .ci-b p{font-size:18px;line-height:1.55;margin:.8em 0 0}
+.ci-look .ci-b p.ci-in{color:#B9C4CF}
+.ci-look .ci-act{display:flex;flex-wrap:wrap;gap:10px;margin-top:1em}
+.ci-look .ci-buy,.ci-look summary{min-width:10.5em}
+.ci-look .ci-buy{background:#D4AF5F;color:#0B1220!important}
+.ci-look summary{list-style:none;color:#E4E0D6}
+.ci-look summary::-webkit-details-marker{display:none}
+.ci-look details[open]{flex-basis:100%}
+.ci-look details img{max-width:360px;margin:12px auto 0}
+.ci-look details:not([open]) img{display:none}
+@media(min-width:700px){.ci-look .ci-b{grid-template-columns:150px 1fr;column-gap:20px}
+.ci-look .ci-b>*{grid-column:2}
+.ci-look .ci-b>.ci-c{grid-row:1/span 9}
+.ci-look .ci-b>h3{align-self:start}}
 </style>
 <div class="ci-look">
-<h2>Look inside</h2>
-<p class="ci-sub">Flip through the books: easy to expert, large print, every answer in the back.</p>
+<p class="ci-sub">Every book is in large print, with the answers in the back. Tap Look inside to flip through a few pages.</p>
+<p class="ci-jump"><a href="#ci-cryptograms">Cryptograms</a><a href="#ci-wordsearch">Word searches and word games</a><a href="#ci-crosswords">Crosswords</a></p>
+<h2 id="ci-cryptograms">Cryptograms</h2>
 <div class="ci-row">
-<div class="ci-b"><a href="https://www.amazon.com/dp/B0HSQL29S5"><img src="https://raw.githubusercontent.com/d0tus3r/cipherisle-assets/main/previews/book-stoic-wisdom.webp" alt="Flip through Stoic Wisdom Cryptograms" loading="lazy"></a><span>Stoic Wisdom Cryptograms</span><a class="ci-buy" href="https://www.amazon.com/dp/B0HSQL29S5">Buy on Amazon</a></div>
-<div class="ci-b"><a href="https://www.amazon.com/dp/B0HSQJH66K"><img src="https://raw.githubusercontent.com/d0tus3r/cipherisle-assets/main/previews/book-christmas-collection.webp" alt="Flip through Christmas Cryptograms" loading="lazy"></a><span>Christmas Cryptograms</span><a class="ci-buy" href="https://www.amazon.com/dp/B0HSQJH66K">Buy on Amazon</a></div>
-<div class="ci-b"><a href="https://www.amazon.com/dp/B0HST29F3L"><img src="https://raw.githubusercontent.com/d0tus3r/cipherisle-assets/main/previews/book-word-lovers.webp" alt="Flip through Word Lover's Puzzle Book" loading="lazy"></a><span>Word Lover's Puzzle Book</span><a class="ci-buy" href="https://www.amazon.com/dp/B0HST29F3L">Buy on Amazon</a></div>
-<div class="ci-b"><a href="https://www.amazon.com/dp/B0HSWHMJLC"><img src="https://raw.githubusercontent.com/d0tus3r/cipherisle-assets/main/previews/book-bible-verses.webp" alt="Flip through Bible Verse Cryptograms" loading="lazy"></a><span>Bible Verse Cryptograms</span><a class="ci-buy" href="https://www.amazon.com/dp/B0HSWHMJLC">Buy on Amazon</a></div>
-<div class="ci-b"><img src="https://raw.githubusercontent.com/d0tus3r/cipherisle-assets/main/previews/book-psalms-proverbs.webp" alt="Flip through Psalms and Proverbs Cryptograms" loading="lazy"><span>Psalms and Proverbs Cryptograms</span><em class="ci-soon">Coming soon</em></div>
+<div class="ci-b" id="b-getting-started-cryptograms"><a class="ci-c" href="https://www.amazon.com/dp/B0HVQ9L5RQ"><img src="https://cdn.jsdelivr.net/gh/d0tus3r/cipherisle-assets@ae901c09bda2dd641cfd694d87e6feba07c2bc6f/site/covers/getting-started-cryptograms.jpg" alt="Getting Started with Cryptograms cover" width="200" height="259" loading="lazy"></a><h3>Getting Started with Cryptograms</h3><p>New to cryptograms? Puzzle 1 has a C standing alone. A word of one letter is almost always A or I, so try I, and you have begun.</p><p class="ci-in">A guide to the solving tricks, one puzzle solved step by step, then 150 puzzles: 75 Easy, 60 Medium and 15 Hard.</p><div class="ci-act"><a class="ci-buy" href="https://www.amazon.com/dp/B0HVQ9L5RQ">Buy on Amazon</a><details><summary>Look inside</summary><img src="https://raw.githubusercontent.com/d0tus3r/cipherisle-assets/main/previews/book-getting-started-cryptograms.webp" alt="Pages from Getting Started with Cryptograms" width="360" height="640" loading="lazy"></details></div></div>
+<div class="ci-b" id="b-bible-verses"><a class="ci-c" href="https://www.amazon.com/dp/B0HSWHMJLC"><img src="https://cdn.jsdelivr.net/gh/d0tus3r/cipherisle-assets@ae901c09bda2dd641cfd694d87e6feba07c2bc6f/site/covers/bible-verses.jpg" alt="Bible Verse Cryptograms cover" width="200" height="259" loading="lazy"></a><h3>Bible Verse Cryptograms</h3><p>LU JOA EANLUULUN. Three words in a letter code, and you already know them: they are the first three words of the Bible.</p><p class="ci-in">250 verses of the King James Bible, from Genesis to Revelation: 50 Easy, 60 Medium, 100 Hard and 40 Expert. Every reference is printed under its puzzle.</p><div class="ci-act"><a class="ci-buy" href="https://www.amazon.com/dp/B0HSWHMJLC">Buy on Amazon</a><details><summary>Look inside</summary><img src="https://raw.githubusercontent.com/d0tus3r/cipherisle-assets/main/previews/book-bible-verses.webp" alt="Pages from Bible Verse Cryptograms" width="360" height="640" loading="lazy"></details></div></div>
+<div class="ci-b" id="b-psalms-proverbs"><a class="ci-c" href="https://www.amazon.com/dp/B0HW4KVZFW"><img src="https://cdn.jsdelivr.net/gh/d0tus3r/cipherisle-assets@ae901c09bda2dd641cfd694d87e6feba07c2bc6f/site/covers/psalms-proverbs.jpg" alt="Psalms and Proverbs Cryptograms cover" width="200" height="259" loading="lazy"></a><h3>Psalms and Proverbs Cryptograms</h3><p>Puzzle 5 is the first verse of the twenty-third Psalm in a letter code, and it gives way one word at a time.</p><p class="ci-in">174 verses from the Psalms and 76 from Proverbs, in the King James Bible: 70 Easy, 70 Medium, 95 Hard and 15 Expert.</p><div class="ci-act"><a class="ci-buy" href="https://www.amazon.com/dp/B0HW4KVZFW">Buy on Amazon</a><details><summary>Look inside</summary><img src="https://raw.githubusercontent.com/d0tus3r/cipherisle-assets/main/previews/book-psalms-proverbs.webp" alt="Pages from Psalms and Proverbs Cryptograms" width="360" height="640" loading="lazy"></details></div></div>
+<div class="ci-b" id="b-stoic-wisdom"><a class="ci-c" href="https://www.amazon.com/dp/B0HSQL29S5"><img src="https://cdn.jsdelivr.net/gh/d0tus3r/cipherisle-assets@ae901c09bda2dd641cfd694d87e6feba07c2bc6f/site/covers/stoic-wisdom.jpg" alt="Stoic Wisdom Cryptograms cover" width="200" height="259" loading="lazy"></a><h3>Stoic Wisdom Cryptograms</h3><p>In puzzle 20 the same six-letter word sits just before the comma and again at the very end. That is your way in to a line from Epictetus.</p><p class="ci-in">250 puzzles from Seneca, Marcus Aurelius and Epictetus: 180 Hard and 70 Expert, for solvers who like a real challenge.</p><div class="ci-act"><a class="ci-buy" href="https://www.amazon.com/dp/B0HSQL29S5">Buy on Amazon</a><details><summary>Look inside</summary><img src="https://raw.githubusercontent.com/d0tus3r/cipherisle-assets/main/previews/book-stoic-wisdom.webp" alt="Pages from Stoic Wisdom Cryptograms" width="360" height="640" loading="lazy"></details></div></div>
+<div class="ci-b" id="b-christmas-collection"><a class="ci-c" href="https://www.amazon.com/dp/B0HSQJH66K"><img src="https://cdn.jsdelivr.net/gh/d0tus3r/cipherisle-assets@ae901c09bda2dd641cfd694d87e6feba07c2bc6f/site/covers/christmas-collection.jpg" alt="Christmas Cryptograms cover" width="200" height="259" loading="lazy"></a><h3>Christmas Cryptograms</h3><p>A battered hat, a Christmas goose, and a stolen jewel inside the goose: a Sherlock Holmes case you read by solving it.</p><p class="ci-in">The Adventure of the Blue Carbuncle told in 174 puzzles, then 76 Christmas quotations from Dickens, Irving, Austen, Twain and more.</p><div class="ci-act"><a class="ci-buy" href="https://www.amazon.com/dp/B0HSQJH66K">Buy on Amazon</a><details><summary>Look inside</summary><img src="https://raw.githubusercontent.com/d0tus3r/cipherisle-assets/main/previews/book-christmas-collection.webp" alt="Pages from Christmas Cryptograms" width="360" height="640" loading="lazy"></details></div></div>
 </div>
+<h2 id="ci-wordsearch">Word searches and word games</h2>
+<div class="ci-row">
+<div class="ci-b" id="b-hidden-quote-word-search"><a class="ci-c" href="https://www.amazon.com/dp/B0HV5PHQXJ"><img src="https://cdn.jsdelivr.net/gh/d0tus3r/cipherisle-assets@ae901c09bda2dd641cfd694d87e6feba07c2bc6f/site/covers/hidden-quote-word-search.jpg" alt="Large Print Hidden Quote Word Search cover" width="200" height="259" loading="lazy"></a><h3>Large Print Hidden Quote Word Search</h3><p>Circle BUMBLEBEE in the top row of puzzle 1 and one letter is left over: a W. The leftover letters go on to spell a line from The Jungle Book.</p><p class="ci-in">100 word searches with roomy grids, each one hiding a line from a different writer. The answer key marks every word.</p><div class="ci-act"><a class="ci-buy" href="https://www.amazon.com/dp/B0HV5PHQXJ">Buy on Amazon</a><details><summary>Look inside</summary><img src="https://raw.githubusercontent.com/d0tus3r/cipherisle-assets/main/previews/book-hidden-quote-word-search.webp" alt="Pages from Large Print Hidden Quote Word Search" width="360" height="640" loading="lazy"></details></div></div>
+<div class="ci-b" id="b-scripture-word-puzzles"><a class="ci-c" href="https://www.amazon.com/dp/B0HTD788KP"><img src="https://cdn.jsdelivr.net/gh/d0tus3r/cipherisle-assets@ae901c09bda2dd641cfd694d87e6feba07c2bc6f/site/covers/scripture-word-puzzles.jpg" alt="Scripture Word Puzzles cover" width="200" height="259" loading="lazy"></a><h3>Scripture Word Puzzles</h3><p>Take EPISTLE, NEHEMIAH and DISCIPLE out of three rows of letters, and what is left begins Psalm 100: &ldquo;Make a joyful noise.&rdquo;</p><p class="ci-in">52 hidden-message word searches and 52 Fallen Phrases, each with a verse of the King James Bible waiting at the end. Every reference is in the answer key.</p><div class="ci-act"><a class="ci-buy" href="https://www.amazon.com/dp/B0HTD788KP">Buy on Amazon</a><details><summary>Look inside</summary><img src="https://raw.githubusercontent.com/d0tus3r/cipherisle-assets/main/previews/book-scripture-word-puzzles.webp" alt="Pages from Scripture Word Puzzles" width="360" height="640" loading="lazy"></details></div></div>
+<div class="ci-b" id="b-word-lovers"><a class="ci-c" href="https://www.amazon.com/dp/B0HST29F3L"><img src="https://cdn.jsdelivr.net/gh/d0tus3r/cipherisle-assets@ae901c09bda2dd641cfd694d87e6feba07c2bc6f/site/covers/word-lovers.jpg" alt="Word Lover&rsquo;s Puzzle Book cover" width="200" height="259" loading="lazy"></a><h3>Word Lover&rsquo;s Puzzle Book</h3><p>COLD to WARM in four steps, one letter at a time: COLD, CORD, WORD, WORM, WARM.</p><p class="ci-in">45 Word Ladders, 35 Letter Sets, 20 Word Scrambles and 50 Forgotten Words from Webster&rsquo;s dictionary of 1913.</p><div class="ci-act"><a class="ci-buy" href="https://www.amazon.com/dp/B0HST29F3L">Buy on Amazon</a><details><summary>Look inside</summary><img src="https://raw.githubusercontent.com/d0tus3r/cipherisle-assets/main/previews/book-word-lovers.webp" alt="Pages from Word Lover&rsquo;s Puzzle Book" width="360" height="640" loading="lazy"></details></div></div>
+</div>
+<h2 id="ci-crosswords">Crosswords</h2>
+<div class="ci-row">
+<div class="ci-b" id="b-classic-crosswords"><a class="ci-c" href="https://www.amazon.com/dp/B0HTCPHY5M"><img src="https://cdn.jsdelivr.net/gh/d0tus3r/cipherisle-assets@ae901c09bda2dd641cfd694d87e6feba07c2bc6f/site/covers/classic-crosswords.jpg" alt="Large Print Themed Crosswords cover" width="200" height="259" loading="lazy"></a><h3>Large Print Themed Crosswords</h3><p>Barnyard bird that crows at dawn, seven letters. If ROOSTER arrived before the end of the clue, this is your kind of crossword.</p><p class="ci-in">60 crosswords with big squares, each on its own theme, in three parts: from farm animals and the kitchen to classic novels and Shakespeare.</p><div class="ci-act"><a class="ci-buy" href="https://www.amazon.com/dp/B0HTCPHY5M">Buy on Amazon</a><details><summary>Look inside</summary><img src="https://raw.githubusercontent.com/d0tus3r/cipherisle-assets/main/previews/book-classic-crosswords.webp" alt="Pages from Large Print Themed Crosswords" width="360" height="640" loading="lazy"></details></div></div>
+<div class="ci-b" id="b-bible-crosswords"><a class="ci-c" href="https://www.amazon.com/dp/B0HW532KR6"><img src="https://cdn.jsdelivr.net/gh/d0tus3r/cipherisle-assets@ae901c09bda2dd641cfd694d87e6feba07c2bc6f/site/covers/bible-crosswords.jpg" alt="Large Print Bible Crosswords cover" width="200" height="259" loading="lazy"></a><h3>Large Print Bible Crosswords</h3><p>&ldquo;And the evening and the ___ were the first day.&rdquo; Seven letters, from puzzle 1, Creation.</p><p class="ci-in">60 crosswords with big squares, each on a Bible theme, in three parts: from Creation and Noah&rsquo;s ark to Paul&rsquo;s journeys. Verse clues give their King James reference.</p><div class="ci-act"><a class="ci-buy" href="https://www.amazon.com/dp/B0HW532KR6">Buy on Amazon</a><details><summary>Look inside</summary><img src="https://raw.githubusercontent.com/d0tus3r/cipherisle-assets/main/previews/book-bible-crosswords.webp" alt="Pages from Large Print Bible Crosswords" width="360" height="640" loading="lazy"></details></div></div>
+</div>
+</div>
+
+<!-- Dec 1: the letter's sign-up under the books (Andrew's change 5): every QR code in the books lands on this page. -->
+<style>
+.ci-nl{max-width:680px;margin:0 auto;text-align:center;font-family:'Cardo',Georgia,serif;color:#E4E0D6}
+.ci-nl h2{color:#D4AF5F;font-family:'Cardo',Georgia,serif;font-variant:small-caps;letter-spacing:.08em;font-size:1.6rem;margin:0 0 .3em}
+.ci-nl .rule{width:120px;height:1px;background:#D4AF5F;margin:0 auto 1em}
+.ci-nl p{font-family:Almarai,Arial,sans-serif;font-size:19px;line-height:1.55;margin:0 0 1.2em}
+.ci-nl ul{list-style:none;padding:0;margin:0 0 1.4em;font-family:Almarai,Arial,sans-serif;font-size:18px;line-height:1.7}
+.ci-nl a.go{display:inline-block;padding:.75em 1.8em;border:2px solid #D4AF5F;background:#D4AF5F;color:#0B1220;border-radius:2px;
+  font-family:'Cardo',Georgia,serif;font-variant:small-caps;font-size:1.25rem;letter-spacing:.06em;text-decoration:none}
+.ci-nl a.go:hover{background:transparent;color:#D4AF5F}
+.ci-nl .small{font-size:16px;color:#B9C4CF;margin-top:1em}
+.ci-nl .small a{color:#B9C4CF}
+</style>
+<div class="ci-nl" id="ci-letter" style="margin-top:56px">
+  <h2>The Cipher Isle letter</h2>
+  <div class="rule"></div>
+  <p>Puzzles hidden in the great classics, in your inbox every Friday, plus seven printable puzzles when you join.</p>
+  <ul>
+    <li>A new puzzle to solve, with the answer in the next letter</li>
+    <li>The story behind the line: who wrote it, and why it lasted</li>
+    <li>What's new from Cipher Isle, in a sentence or two</li>
+  </ul>
+  <a class="go" href="https://cipherisle.substack.com/subscribe" target="_blank" rel="noopener">Sign up, free</a>
+  <p class="small">Sent with Substack. Unsubscribe from any letter. <a href="https://cipherisle.substack.com" target="_blank" rel="noopener">Read past letters</a></p>
 </div>
