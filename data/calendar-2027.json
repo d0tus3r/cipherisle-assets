@@ -403,7 +403,7 @@
   "2027-01-06": {
    "quote": {
     "text": "In fact it is the quest after perfected truth, not its possession, that falls to our lot, that gladdens us, fills up the measure of our life, nay! hallows it.",
-    "credit": "August Weismann",
+    "credit": "August Weismann, translated by A. E. Shipley",
     "id": "Q235125"
    },
    "verse": {
@@ -414,7 +414,7 @@
    "missing": {
     "before": "In fact it is the quest after perfected truth, not its possession, that falls to our lot, that ",
     "after": " us, fills up the measure of our life, nay! hallows it.",
-    "credit": "August Weismann",
+    "credit": "August Weismann, translated by A. E. Shipley",
     "options": [
      "thrushes",
      "gladdens",
@@ -1026,9 +1026,9 @@
   },
   "2027-01-14": {
    "quote": {
-    "text": "A silver moon, hovering midway in the eastern sky, began to scintillate with trembling lustre on the dreaming world below.",
-    "credit": "Nathan Gallizier",
-    "id": "Q726724"
+    "text": "The great thing in this world is not so much where we stand, as in what direction we are moving.",
+    "credit": "Oliver Wendell Holmes",
+    "id": "Q306725"
    },
    "verse": {
     "text": "Keep your heart with all diligence, for out of it is the wellspring of life.",
@@ -1036,17 +1036,17 @@
     "id": "Q255881"
    },
    "missing": {
-    "before": "A silver moon, ",
-    "after": " midway in the eastern sky, began to scintillate with trembling lustre on the dreaming world below.",
-    "credit": "Nathan Gallizier",
+    "before": "The great thing in this world is not so much where we stand, as in what ",
+    "after": " we are moving.",
+    "credit": "Oliver Wendell Holmes",
     "options": [
-     "consulting",
-     "neglecting",
-     "hovering",
-     "bursting"
+     "direction",
+     "collection",
+     "objection",
+     "infection"
     ],
-    "answer": 2,
-    "id": "Q726724"
+    "answer": 0,
+    "id": "Q306725"
    },
    "word": {
     "word": "loggat",
@@ -1573,7 +1573,7 @@
   "2027-01-21": {
    "quote": {
     "text": "There are secrets which are better left at the bottom of men's hearts.",
-    "credit": "Mor Jokai",
+    "credit": "Mór Jókai, translated by R. Nisbet Bain",
     "id": "Q483480"
    },
    "verse": {
@@ -1584,7 +1584,7 @@
    "missing": {
     "before": "There are ",
     "after": " which are better left at the bottom of men's hearts.",
-    "credit": "Mor Jokai",
+    "credit": "Mór Jókai, translated by R. Nisbet Bain",
     "options": [
      "brings",
      "secrets",
@@ -3861,7 +3861,7 @@
   "2027-02-20": {
    "quote": {
     "text": "We may love again; but the happiness of confiding the whole soul to another — that we can never regain.",
-    "credit": "Madame de Stael",
+    "credit": "Madame de Staël, translated by Isabel Hill and Letitia Elizabeth Landon",
     "id": "Q913390"
    },
    "verse": {
@@ -3872,7 +3872,7 @@
    "missing": {
     "before": "We may love again; but the happiness of ",
     "after": " the whole soul to another — that we can never regain.",
-    "credit": "Madame de Stael",
+    "credit": "Madame de Staël, translated by Isabel Hill and Letitia Elizabeth Landon",
     "options": [
      "presiding",
      "consisting",
@@ -4095,7 +4095,7 @@
   "2027-02-23": {
    "quote": {
     "text": "The time which we have at our disposal every day is elastic; the passions that we feel expand it, those that we inspire contract it; and habit fills up what remains.",
-    "credit": "Marcel Proust",
+    "credit": "Marcel Proust, translated by C. K. Scott Moncrieff",
     "id": "Q1001964"
    },
    "verse": {
@@ -4106,7 +4106,7 @@
    "missing": {
     "before": "The time which we have at our disposal every day is elastic; the passions that we feel ",
     "after": " it, those that we inspire contract it; and habit fills up what remains.",
-    "credit": "Marcel Proust",
+    "credit": "Marcel Proust, translated by C. K. Scott Moncrieff",
     "options": [
      "acquit",
      "evince",
@@ -4172,9 +4172,9 @@
   },
   "2027-02-24": {
    "quote": {
-    "text": "Love is a delicious flower, but one must have the courage to go and pick it on the edge of a frightful precipice.",
-    "credit": "Stendhal",
-    "id": "Q930891"
+    "text": "Life is like playing a violin solo in public and learning the instrument as one goes on.",
+    "credit": "Samuel Butler",
+    "id": "Q128766"
    },
    "verse": {
     "text": "You prepare a table before me in the presence of my enemies. You anoint my head with oil. My cup runs over.",
@@ -4182,17 +4182,17 @@
     "id": "Q255721"
    },
    "missing": {
-    "before": "Love is a delicious flower, but one must have the courage to go and pick it on the edge of a frightful ",
-    "after": ".",
-    "credit": "Stendhal",
+    "before": "Life is like playing a ",
+    "after": " solo in public and learning the instrument as one goes on.",
+    "credit": "Samuel Butler",
     "options": [
-     "microscope",
-     "precipice",
-     "accessory",
-     "custody"
+     "violin",
+     "napkin",
+     "pumpkin",
+     "bobbin"
     ],
-    "answer": 1,
-    "id": "Q930891"
+    "answer": 0,
+    "id": "Q128766"
    },
    "word": {
     "word": "sheerly",
@@ -4628,7 +4628,7 @@
   "2027-03-02": {
    "quote": {
     "text": "In our power are will and all acts which depend on the will; things not in our power are the body, the parts of the body, possessions, parents, brothers, children, country, and, generally, all with whom we live in society.",
-    "credit": "Epictetus",
+    "credit": "Epictetus, translated by George Long",
     "id": "Q106013"
    },
    "verse": {
@@ -4639,7 +4639,7 @@
    "missing": {
     "before": "In our power are will and all acts which depend on the will; things not in our power are the body, the parts of the body, ",
     "after": ", parents, brothers, children, country, and, generally, all with whom we live in society.",
-    "credit": "Epictetus",
+    "credit": "Epictetus, translated by George Long",
     "options": [
      "affections",
      "treasures",
@@ -5148,7 +5148,7 @@
   "2027-03-09": {
    "quote": {
     "text": "To love is not sufficient; one must know how to love; one must know how to teach love.",
-    "credit": "Henryk Sienkiewicz",
+    "credit": "Henryk Sienkiewicz, translated by Jeremiah Curtin",
     "id": "Q115019"
    },
    "verse": {
@@ -5159,7 +5159,7 @@
    "missing": {
     "before": "To love is not sufficient; one must know how to love; one must know how to ",
     "after": " love.",
-    "credit": "Henryk Sienkiewicz",
+    "credit": "Henryk Sienkiewicz, translated by Jeremiah Curtin",
     "options": [
      "caught",
      "wrote",
@@ -5382,7 +5382,7 @@
   "2027-03-12": {
    "quote": {
     "text": "Thou greedy man, I pray thee be content With that which seldom unto man is lent; Instead of adding more, to spend prepare!",
-    "credit": "Heinrich Heine",
+    "credit": "Heinrich Heine, translated by Edgar Alfred Bowring",
     "id": "Q779819"
    },
    "verse": {
@@ -6461,7 +6461,7 @@
   "2027-03-26": {
    "quote": {
     "text": "It is better to rest than to work without pleasure and vigour.",
-    "credit": "Robert Schumann",
+    "credit": "Robert Schumann, translated by Henry Hugo Pierson",
     "id": "Q565443"
    },
    "verse": {
@@ -6472,7 +6472,7 @@
    "missing": {
     "before": "It is better to rest than to work without pleasure and ",
     "after": ".",
-    "credit": "Robert Schumann",
+    "credit": "Robert Schumann, translated by Henry Hugo Pierson",
     "options": [
      "organism",
      "midst",
@@ -6538,9 +6538,9 @@
   },
   "2027-03-27": {
    "quote": {
-    "text": "There is no condemnation which the voice of freedom will not pronounce upon us should we prove faithless to this great trust.",
-    "credit": "Franklin Pierce",
-    "id": "Q77762"
+    "text": "Success is to be measured not so much by the position that one has reached in life as by the obstacles which he has overcome.",
+    "credit": "Booker T. Washington",
+    "id": "Q255216"
    },
    "verse": {
     "text": "Jesus said to her, I am the resurrection and the life. He who believes in me will still live, even if he dies.",
@@ -6548,17 +6548,17 @@
     "id": "Q255389"
    },
    "missing": {
-    "before": "There is no condemnation which the voice of freedom will not pronounce upon us should we prove ",
-    "after": " to this great trust.",
-    "credit": "Franklin Pierce",
+    "before": "Success is to be measured not so much by the position that one has reached in life as by the ",
+    "after": " which he has overcome.",
+    "credit": "Booker T. Washington",
     "options": [
-     "faithless",
-     "serpents",
-     "meditations",
-     "informs"
+     "spectacles",
+     "obstacles",
+     "icicles",
+     "particles"
     ],
-    "answer": 0,
-    "id": "Q77762"
+    "answer": 1,
+    "id": "Q255216"
    },
    "word": {
     "word": "outact",
@@ -7163,7 +7163,7 @@
   "2027-04-04": {
    "quote": {
     "text": "When the people are submitted to irrational masters, they are never guided by reason.",
-    "credit": "Baron d'Holbach",
+    "credit": "Baron d'Holbach, translated by Samuel Wilkinson",
     "id": "Q327072"
    },
    "verse": {
@@ -7174,7 +7174,7 @@
    "missing": {
     "before": "When the people are submitted to ",
     "after": " masters, they are never guided by reason.",
-    "credit": "Baron d'Holbach",
+    "credit": "Baron d'Holbach, translated by Samuel Wilkinson",
     "options": [
      "equivocal",
      "cerebral",
@@ -8384,9 +8384,9 @@
   },
   "2027-04-20": {
    "quote": {
-    "text": "Drink deep, O friend, drink deep, for time is not thy friend or ever willingly repeats a day like this.",
-    "credit": "Omar Khayyam",
-    "id": "Q702616"
+    "text": "We grow by expression, and never really know a thing until we tell it to somebody else.",
+    "credit": "Elbert Hubbard",
+    "id": "Q190282"
    },
    "verse": {
     "text": "The fear of the LORD is the beginning of knowledge, but the foolish despise wisdom and instruction.",
@@ -8394,17 +8394,17 @@
     "id": "Q255869"
    },
    "missing": {
-    "before": "Drink deep, O friend, drink deep, for time is not thy friend or ever willingly ",
-    "after": " a day like this.",
-    "credit": "Omar Khayyam",
+    "before": "We grow by ",
+    "after": ", and never really know a thing until we tell it to somebody else.",
+    "credit": "Elbert Hubbard",
     "options": [
-     "humans",
-     "palls",
-     "alters",
-     "repeats"
+     "procession",
+     "expression",
+     "digestion",
+     "possession"
     ],
-    "answer": 3,
-    "id": "Q702616"
+    "answer": 1,
+    "id": "Q190282"
    },
    "word": {
     "word": "dismount",
@@ -8619,7 +8619,7 @@
   "2027-04-23": {
    "quote": {
     "text": "Most people have to drudge all day long to earn as much as they want.",
-    "credit": "Carl Ewald",
+    "credit": "Carl Ewald, translated by Alexander Teixeira de Mattos",
     "id": "Q656111"
    },
    "verse": {
@@ -8630,7 +8630,7 @@
    "missing": {
     "before": "Most people have to ",
     "after": " all day long to earn as much as they want.",
-    "credit": "Carl Ewald",
+    "credit": "Carl Ewald, translated by Alexander Teixeira de Mattos",
     "options": [
      "pretense",
      "drudge",
@@ -9776,7 +9776,7 @@
   "2027-05-08": {
    "quote": {
     "text": "After all, happiness is something different for everybody.",
-    "credit": "Louis Couperus",
+    "credit": "Louis Couperus, translated by Alexander Teixeira de Mattos",
     "id": "Q829158"
    },
    "verse": {
@@ -10074,9 +10074,9 @@
   },
   "2027-05-12": {
    "quote": {
-    "text": "Life is but a game of baseball, with its players everywhere; Some are sulking in their wigwams, some are out to do and dare.",
-    "credit": "William Frederick Kirk",
-    "id": "Q650260"
+    "text": "The hours of a wise man are lengthened by his ideas, as those of a fool are by his passions.",
+    "credit": "Joseph Addison",
+    "id": "Q113338"
    },
    "verse": {
     "text": "He has made everything beautiful in its time. He has also set eternity in their hearts, yet so that man can't find out the work that God has done from the beginning even to the end.",
@@ -10084,17 +10084,17 @@
     "id": "Q255290"
    },
    "missing": {
-    "before": "Life is but a game of ",
-    "after": ", with its players everywhere; Some are sulking in their wigwams, some are out to do and dare.",
-    "credit": "William Frederick Kirk",
+    "before": "The hours of a wise man are ",
+    "after": " by his ideas, as those of a fool are by his passions.",
+    "credit": "Joseph Addison",
     "options": [
-     "memoir",
-     "fireman",
-     "baseball",
-     "billet"
+     "lengthened",
+     "flattened",
+     "sweetened",
+     "sharpened"
     ],
-    "answer": 2,
-    "id": "Q650260"
+    "answer": 0,
+    "id": "Q113338"
    },
    "word": {
     "word": "sowle",
@@ -10296,7 +10296,7 @@
   "2027-05-15": {
    "quote": {
     "text": "True affection does not stop short at desire for good; it strains every effort to attain it.",
-    "credit": "Auguste Comte",
+    "credit": "Auguste Comte, translated by John Henry Bridges",
     "id": "Q931741"
    },
    "verse": {
@@ -10307,7 +10307,7 @@
    "missing": {
     "before": "True affection does not stop short at desire for good; it ",
     "after": " every effort to attain it.",
-    "credit": "Auguste Comte",
+    "credit": "Auguste Comte, translated by John Henry Bridges",
     "options": [
      "breeches",
      "strains",
@@ -10646,9 +10646,9 @@
   },
   "2027-05-20": {
    "quote": {
-    "text": "A spark of fear is soon blown into uncontrollable panic. Bushes grew spectres and trees outstretched goblin arms.",
-    "credit": "Samuel Adams Drake",
-    "id": "Q709737"
+    "text": "There are as many kinds of truth as there are human experiences and temperaments.",
+    "credit": "John Burroughs",
+    "id": "Q460559"
    },
    "verse": {
     "text": "let's hold fast the confession of our hope without wavering; for he who promised is faithful.",
@@ -10656,17 +10656,17 @@
     "id": "Q255461"
    },
    "missing": {
-    "before": "A spark of fear is soon blown into uncontrollable panic. Bushes grew ",
-    "after": " and trees outstretched goblin arms.",
-    "credit": "Samuel Adams Drake",
+    "before": "There are as many kinds of truth as there are human experiences and ",
+    "after": ".",
+    "credit": "John Burroughs",
     "options": [
-     "savors",
-     "hovers",
-     "scratches",
-     "spectres"
+     "apartments",
+     "garments",
+     "temperaments",
+     "basements"
     ],
-    "answer": 3,
-    "id": "Q709737"
+    "answer": 2,
+    "id": "Q460559"
    },
    "word": {
     "word": "bisson",
@@ -10802,9 +10802,9 @@
   },
   "2027-05-22": {
    "quote": {
-    "text": "It is best, however, to be in good air all of the time.",
-    "credit": "Elisha Gray",
-    "id": "Q625157"
+    "text": "There are few things more wonderful to me than that old people never tell young ones how precious their youth is.",
+    "credit": "John Ruskin",
+    "id": "Q36316"
    },
    "verse": {
     "text": "But the LORD said to Samuel, \"Don't look on his face, or on the height of his stature, because I have rejected him; for I don't see as man sees. For man looks at the outward appearance, but the LORD looks at the heart.\"",
@@ -11258,7 +11258,7 @@
   "2027-05-28": {
    "quote": {
     "text": "The true basis of friendship is to be found in sympathy of heart and soul.",
-    "credit": "Ludwig van Beethoven",
+    "credit": "Ludwig van Beethoven, translated by Lady Grace Wallace",
     "id": "Q244367"
    },
    "verse": {
@@ -11269,7 +11269,7 @@
    "missing": {
     "before": "The true ",
     "after": " of friendship is to be found in sympathy of heart and soul.",
-    "credit": "Ludwig van Beethoven",
+    "credit": "Ludwig van Beethoven, translated by Lady Grace Wallace",
     "options": [
      "adds",
      "hangs",
@@ -12246,7 +12246,7 @@
   "2027-06-10": {
    "quote": {
     "text": "Doubtless we all are free men more willingly than we live the life of slaves.",
-    "credit": "Titus Maccius Plautus",
+    "credit": "Titus Maccius Plautus, translated by Henry T. Riley",
     "id": "Q209393"
    },
    "verse": {
@@ -12257,7 +12257,7 @@
    "missing": {
     "before": "Doubtless we all are free men more ",
     "after": " than we live the life of slaves.",
-    "credit": "Titus Maccius Plautus",
+    "credit": "Titus Maccius Plautus, translated by Henry T. Riley",
     "options": [
      "similarly",
      "eventually",
@@ -12275,7 +12275,7 @@
      "A family, including servants, etc.; household; retinue; train.",
      "To prove or to refute by proof; to clear (one's self).",
      "To frustrate; to bring to naught; to annihilate.",
-     "An historian who distinguishes time by centuries, esp. one of those who wrote the."
+     "An historian who distinguishes time by centuries."
     ],
     "answer": 0,
     "source": "webster"
@@ -12636,7 +12636,7 @@
   "2027-06-15": {
    "quote": {
     "text": "It is a well-known fact that authority and love are surer means of securing order than harsh measures are.",
-    "credit": "Johann Friedrich Herbart",
+    "credit": "Johann Friedrich Herbart, translated by Alexis F. Lange",
     "id": "Q854652"
    },
    "verse": {
@@ -12647,7 +12647,7 @@
    "missing": {
     "before": "It is a well-known fact that authority and love are ",
     "after": " means of securing order than harsh measures are.",
-    "credit": "Johann Friedrich Herbart",
+    "credit": "Johann Friedrich Herbart, translated by Alexis F. Lange",
     "options": [
      "steamer",
      "surer",
@@ -12948,7 +12948,7 @@
   "2027-06-19": {
    "quote": {
     "text": "The disposition to mirth is a forgetfulness of all gloomy considerations in the pleasant feeling of present happiness.",
-    "credit": "August Wilhelm von Schlegel",
+    "credit": "August Wilhelm von Schlegel, translated by John Black",
     "id": "Q207006"
    },
    "verse": {
@@ -12959,7 +12959,7 @@
    "missing": {
     "before": "The disposition to ",
     "after": " is a forgetfulness of all gloomy considerations in the pleasant feeling of present happiness.",
-    "credit": "August Wilhelm von Schlegel",
+    "credit": "August Wilhelm von Schlegel, translated by John Black",
     "options": [
      "quart",
      "nook",
@@ -13338,7 +13338,7 @@
   "2027-06-24": {
    "quote": {
     "text": "It is apparently a part of our nature to hope against hope, and not to submit to the rigor of fate.",
-    "credit": "George Sand",
+    "credit": "George Sand, translated by Fayette Robinson",
     "id": "Q994254"
    },
    "verse": {
@@ -13349,7 +13349,7 @@
    "missing": {
     "before": "It is apparently a part of our nature to hope against hope, and not to submit to the ",
     "after": " of fate.",
-    "credit": "George Sand",
+    "credit": "George Sand, translated by Fayette Robinson",
     "options": [
      "rigor",
      "takin",
@@ -13674,11 +13674,11 @@
    "word": {
     "word": "satanist",
     "pos": "n",
-    "definition": "A very wicked-person.",
+    "definition": "A very wicked person.",
     "options": [
      "A grebe or diver.",
      "Compassion; pity; mercy.",
-     "A very wicked-person.",
+     "A very wicked person.",
      "The roebuck in its third year."
     ],
     "answer": 2,
@@ -13948,9 +13948,9 @@
   },
   "2027-07-02": {
    "quote": {
-    "text": "We must not, however, forget the good done by insects.",
-    "credit": "A. S. Packard",
-    "id": "Q526610"
+    "text": "Happiness is a cheaper thing than we are apt to think.",
+    "credit": "Fanny Fern",
+    "id": "Q479187"
    },
    "verse": {
     "text": "This is my comfort in my affliction, for your word has revived me.",
@@ -13958,17 +13958,17 @@
     "id": "Q255830"
    },
    "missing": {
-    "before": "We must not, however, forget the good done by ",
-    "after": ".",
-    "credit": "A. S. Packard",
+    "before": "Happiness is a ",
+    "after": " thing than we are apt to think.",
+    "credit": "Fanny Fern",
     "options": [
-     "insects",
-     "judges",
-     "passes",
-     "serves"
+     "taller",
+     "cheaper",
+     "louder",
+     "rounder"
     ],
-    "answer": 0,
-    "id": "Q526610"
+    "answer": 1,
+    "id": "Q479187"
    },
    "word": {
     "word": "felicitate",
@@ -14129,9 +14129,9 @@
    "word": {
     "word": "biblicism",
     "pos": "n",
-    "definition": "Learning or literature relating to the.",
+    "definition": "Learning or literature relating to the Bible.",
     "options": [
-     "Learning or literature relating to the.",
+     "Learning or literature relating to the Bible.",
      "A small plug.",
      "Pain; grief; distress; anguish.",
      "The water thrush or accentor."
@@ -14183,7 +14183,7 @@
   "2027-07-05": {
    "quote": {
     "text": "There is much reason in the old adage, which so strongly recommends to man the knowledge of himself.",
-    "credit": "Jean Calvin",
+    "credit": "Jean Calvin, translated by John Allen",
     "id": "Q856033"
    },
    "verse": {
@@ -14194,7 +14194,7 @@
    "missing": {
     "before": "There is much reason in the old ",
     "after": ", which so strongly recommends to man the knowledge of himself.",
-    "credit": "Jean Calvin",
+    "credit": "Jean Calvin, translated by John Allen",
     "options": [
      "adage",
      "legion",
@@ -14753,12 +14753,12 @@
    "word": {
     "word": "powdike",
     "pos": "n",
-    "definition": "A dike a marsh or fen.",
+    "definition": "A dike in a marsh or fen.",
     "options": [
      "Inventive; productive; capable.",
      "Rejection by judicial sentence.",
      "One without method; a quack.",
-     "A dike a marsh or fen."
+     "A dike in a marsh or fen."
     ],
     "answer": 3,
     "source": "webster"
@@ -15119,7 +15119,7 @@
   "2027-07-17": {
    "quote": {
     "text": "While genuine pride protects the heart, arrogance lays it open to every blow and every sarcasm, and corrodes even an originally noble-minded spirit.",
-    "credit": "Theodor Mommsen",
+    "credit": "Theodor Mommsen, translated by William P. Dickson",
     "id": "Q351572"
    },
    "verse": {
@@ -15130,7 +15130,7 @@
    "missing": {
     "before": "While genuine pride protects the heart, arrogance lays it open to every blow and every ",
     "after": ", and corrodes even an originally noble-minded spirit.",
-    "credit": "Theodor Mommsen",
+    "credit": "Theodor Mommsen, translated by William P. Dickson",
     "options": [
      "sarcasm",
      "fillet",
@@ -15331,7 +15331,7 @@
      "Francisco Goya"
     ],
     "answer": 3,
-    "why": "Charles IV of Spain and His Family was painted by Francisco Goya in 1800.",
+    "why": "Charles IV of Spain and His Family was painted by Francisco Goya in 1800 and 1801.",
     "topic": "Famous paintings",
     "id": "F007511"
    },
@@ -16198,7 +16198,7 @@
   "2027-07-31": {
    "quote": {
     "text": "When the mind is freely exerted, its reasoning is sound; but passion, if it gain possession of it, becomes its tyrant, and reason is powerless.",
-    "credit": "Sallust",
+    "credit": "Sallust, translated by J. S. Watson",
     "id": "Q311990"
    },
    "verse": {
@@ -17043,7 +17043,7 @@
   "2027-08-11": {
    "quote": {
     "text": "Although it is true that all men naturally desire knowledge, yet they do not all take the same pleasure in learning.",
-    "credit": "Richard de Bury",
+    "credit": "Richard de Bury, translated by Ernest Chester Thomas",
     "id": "Q21215"
    },
    "verse": {
@@ -17277,7 +17277,7 @@
   "2027-08-14": {
    "quote": {
     "text": "The truth is, gold and ivory and noble mansions are of little avail to their owner, if there is no one to admire them.",
-    "credit": "of Samosata Lucian",
+    "credit": "Lucian of Samosata, translated by H. W. Fowler and F. G. Fowler",
     "id": "Q187377"
    },
    "verse": {
@@ -17288,7 +17288,7 @@
    "missing": {
     "before": "The truth is, gold and ivory and noble ",
     "after": " are of little avail to their owner, if there is no one to admire them.",
-    "credit": "of Samosata Lucian",
+    "credit": "Lucian of Samosata, translated by H. W. Fowler and F. G. Fowler",
     "options": [
      "mansions",
      "adepts",
@@ -17420,7 +17420,7 @@
   "2027-08-16": {
    "quote": {
     "text": "Freedom of the will consists in nothing but the ability to come to a decision when one is in possession of a knowledge of the facts.",
-    "credit": "Friedrich Engels",
+    "credit": "Friedrich Engels, translated by Austin Lewis",
     "id": "Q607045"
    },
    "verse": {
@@ -17485,7 +17485,7 @@
   "2027-08-17": {
    "quote": {
     "text": "To withdraw the mind from sensual objects, and abstract our thoughts from what we are accustomed to, is an attribute of great genius.",
-    "credit": "Marcus Tullius Cicero",
+    "credit": "Marcus Tullius Cicero, translated by C. D. Yonge",
     "id": "Q74957"
    },
    "verse": {
@@ -17652,10 +17652,10 @@
    "word": {
     "word": "imrigh",
     "pos": "n",
-    "definition": "A peculiar strong soup or broth, made in.",
+    "definition": "A peculiar strong soup or broth, made in Scotland.",
     "options": [
      "Profit; advantage.",
-     "A peculiar strong soup or broth, made in.",
+     "A peculiar strong soup or broth, made in Scotland.",
      "A guillemot.",
      "The carrion crow."
     ],
@@ -17706,7 +17706,7 @@
   "2027-08-20": {
    "quote": {
     "text": "True conjugal and parental love is not easily quenched, even though the object of its affection be weak, diseased or dangerously ill.",
-    "credit": "Martin Luther",
+    "credit": "Martin Luther, translated by John Nicholas Lenker",
     "id": "Q568921"
    },
    "verse": {
@@ -17717,7 +17717,7 @@
    "missing": {
     "before": "True conjugal and parental love is not easily quenched, even though the object of its affection be weak, diseased or ",
     "after": " ill.",
-    "credit": "Martin Luther",
+    "credit": "Martin Luther, translated by John Nicholas Lenker",
     "options": [
      "anxiously",
      "decisively",
@@ -17940,7 +17940,7 @@
   "2027-08-23": {
    "quote": {
     "text": "The reckoning is simple: life has as much value as the happiness contained in it.",
-    "credit": "Henryk Sienkiewicz",
+    "credit": "Henryk Sienkiewicz, translated by Jeremiah Curtin",
     "id": "Q672963"
    },
    "verse": {
@@ -17951,7 +17951,7 @@
    "missing": {
     "before": "The ",
     "after": " is simple: life has as much value as the happiness contained in it.",
-    "credit": "Henryk Sienkiewicz",
+    "credit": "Henryk Sienkiewicz, translated by Jeremiah Curtin",
     "options": [
      "presenting",
      "reckoning",
@@ -18378,17 +18378,17 @@
     "source": "webster"
    },
    "fact": {
-    "question": "Which painting did Leonardo da Vinci paint?",
+    "question": "Who painted the Arnolfini Portrait?",
     "options": [
-     "The Night Watch",
-     "Netherlandish Proverbs",
-     "Madonna Litta",
-     "Lamentation of Christ"
+     "Leonardo da Vinci",
+     "Rembrandt",
+     "Jan van Eyck",
+     "Sandro Botticelli"
     ],
     "answer": 2,
-    "why": "Madonna Litta was painted by Leonardo da Vinci in 1490.",
+    "why": "Arnolfini Portrait was painted by Jan van Eyck in 1434.",
     "topic": "Famous paintings",
-    "id": "F007435"
+    "id": "F007478"
    },
    "history": {
     "headline": "Born on this day: Johann Wolfgang von Goethe, German writer, artist, natural scientist and politician",
@@ -18407,9 +18407,9 @@
   },
   "2027-08-29": {
    "quote": {
-    "text": "Every year, I always fear, When the goblins are drawing near.",
-    "credit": "Laura Rountree Smith",
-    "id": "Q802194"
+    "text": "Praise enervates, flattery poisons; but a smart, brisk snub is always rather wholesome.",
+    "credit": "William Dean Howells",
+    "id": "Q127123"
    },
    "verse": {
     "text": "Show me your ways, LORD. Teach me your paths. Guide me in your truth, and teach me, for you are the God of my salvation. I wait for you all day long.",
@@ -18417,17 +18417,17 @@
     "id": "Q255724"
    },
    "missing": {
-    "before": "Every year, I always fear, When the ",
-    "after": " are drawing near.",
-    "credit": "Laura Rountree Smith",
+    "before": "Praise enervates, flattery ",
+    "after": "; but a smart, brisk snub is always rather wholesome.",
+    "credit": "William Dean Howells",
     "options": [
-     "relates",
-     "conquers",
-     "quickens",
-     "goblins"
+     "gallops",
+     "whistles",
+     "poisons",
+     "sneezes"
     ],
-    "answer": 3,
-    "id": "Q802194"
+    "answer": 2,
+    "id": "Q127123"
    },
    "word": {
     "word": "gloppen",
@@ -19409,7 +19409,7 @@
   "2027-09-11": {
    "quote": {
     "text": "Wisdom must be combined with generosity and valour.",
-    "credit": "Eugene Daumas",
+    "credit": "Eugène Daumas, translated by James Hutton",
     "id": "Q756883"
    },
    "verse": {
@@ -19420,7 +19420,7 @@
    "missing": {
     "before": "Wisdom must be combined with generosity and ",
     "after": ".",
-    "credit": "Eugene Daumas",
+    "credit": "Eugène Daumas, translated by James Hutton",
     "options": [
      "whit",
      "haven",
@@ -19799,7 +19799,7 @@
   "2027-09-16": {
    "quote": {
     "text": "Every one knows how the extremes of pain and pleasure pass into each other: the heart overflowing with joy seeks relief in tears, and the deepest melancholy will at times betray its presence by a smile.",
-    "credit": "Georg Wilhelm Friedrich Hegel",
+    "credit": "Georg Wilhelm Friedrich Hegel, translated by William Wallace",
     "id": "Q943855"
    },
    "verse": {
@@ -19810,7 +19810,7 @@
    "missing": {
     "before": "Every one knows how the ",
     "after": " of pain and pleasure pass into each other: the heart overflowing with joy seeks relief in tears, and the deepest melancholy will at times betray its presence by a smile.",
-    "credit": "Georg Wilhelm Friedrich Hegel",
+    "credit": "Georg Wilhelm Friedrich Hegel, translated by William Wallace",
     "options": [
      "conceals",
      "extremes",
@@ -20032,9 +20032,9 @@
   },
   "2027-09-19": {
    "quote": {
-    "text": "Love, with most men, is the pastime and gladdener of life; with me it is life itself.",
-    "credit": "Caroline Lee Hentz",
-    "id": "Q478096"
+    "text": "Character is a unity, and all the virtues must advance together to make the perfect man.",
+    "credit": "Henry Drummond",
+    "id": "Q69535"
    },
    "verse": {
     "text": "but those who wait for the LORD will renew their strength. They will mount up with wings like eagles. They will run, and not be weary. They will walk, and not faint.",
@@ -20042,17 +20042,17 @@
     "id": "Q255303"
    },
    "missing": {
-    "before": "Love, with most men, is the ",
-    "after": " and gladdener of life; with me it is life itself.",
-    "credit": "Caroline Lee Hentz",
+    "before": "Character is a unity, and all the ",
+    "after": " must advance together to make the perfect man.",
+    "credit": "Henry Drummond",
     "options": [
-     "befell",
-     "doeth",
-     "pastime",
-     "amidst"
+     "virtues",
+     "kettles",
+     "curtains",
+     "buttons"
     ],
-    "answer": 2,
-    "id": "Q478096"
+    "answer": 0,
+    "id": "Q69535"
    },
    "word": {
     "word": "rosier",
@@ -20189,7 +20189,7 @@
   "2027-09-21": {
    "quote": {
     "text": "What are called love-matches always end in disappointment.",
-    "credit": "E. Werner",
+    "credit": "E. Werner, translated by Mrs. A. L. Wister",
     "id": "Q650151"
    },
    "verse": {
@@ -20200,7 +20200,7 @@
    "missing": {
     "before": "What are called love-",
     "after": " always end in disappointment.",
-    "credit": "E. Werner",
+    "credit": "E. Werner, translated by Mrs. A. L. Wister",
     "options": [
      "leagues",
      "breezes",
@@ -20984,7 +20984,7 @@
     "options": [
      "A salmon in its second year.",
      "A rope used for tying or hobbling the legs of a horse or cow.",
-     "The meadow pipit..",
+     "The meadow pipit.",
      "A mass or lump of fat rolled up by the butcher."
     ],
     "answer": 3,
@@ -21112,7 +21112,7 @@
   "2027-10-03": {
    "quote": {
     "text": "Who from such youth could hope considerate care? In youth and beauty wisdom is but rare!",
-    "credit": "Homer",
+    "credit": "Homer, translated by Alexander Pope",
     "id": "Q121950"
    },
    "verse": {
@@ -21123,7 +21123,7 @@
    "missing": {
     "before": "Who from such youth could hope ",
     "after": " care? In youth and beauty wisdom is but rare!",
-    "credit": "Homer",
+    "credit": "Homer, translated by Alexander Pope",
     "options": [
      "repugnant",
      "abhorrent",
@@ -21268,7 +21268,7 @@
   "2027-10-05": {
    "quote": {
     "text": "The existence of one injustice can never be accepted as a reason for committing another.",
-    "credit": "Jean-Antoine-Nicolas de Caritat de Condorcet",
+    "credit": "Marquis de Condorcet, translated by Alice Drysdale Vickery",
     "id": "Q230600"
    },
    "verse": {
@@ -21279,7 +21279,7 @@
    "missing": {
     "before": "The existence of one injustice can never be accepted as a reason for ",
     "after": " another.",
-    "credit": "Jean-Antoine-Nicolas de Caritat de Condorcet",
+    "credit": "Marquis de Condorcet, translated by Alice Drysdale Vickery",
     "options": [
      "committing",
      "fluttering",
@@ -22541,9 +22541,9 @@
   },
   "2027-10-22": {
    "quote": {
-    "text": "It is a sad fact that the lives of these humble friends, our inferior brothers, are not better proportioned to those of their masters.",
-    "credit": "Theophile Gautier",
-    "id": "Q1015209"
+    "text": "Every man who has seen the world knows that nothing is so useless as a general maxim.",
+    "credit": "Thomas Babington Macaulay",
+    "id": "Q65346"
    },
    "verse": {
     "text": "He said, \"Naked I came out of my mother's womb, and naked will I return there. The LORD gave, and the LORD has taken away. Blessed be the LORD's name.\"",
@@ -22551,17 +22551,17 @@
     "id": "Q255286"
    },
    "missing": {
-    "before": "It is a sad fact that the lives of these humble friends, our inferior ",
-    "after": ", are not better proportioned to those of their masters.",
-    "credit": "Theophile Gautier",
+    "before": "Every man who has seen the world knows that nothing is so useless as a general ",
+    "after": ".",
+    "credit": "Thomas Babington Macaulay",
     "options": [
-     "differs",
-     "brothers",
-     "crisis",
-     "affects"
+     "pocket",
+     "candle",
+     "maxim",
+     "turnip"
     ],
-    "answer": 1,
-    "id": "Q1015209"
+    "answer": 2,
+    "id": "Q65346"
    },
    "word": {
     "word": "reechy",
@@ -22570,7 +22570,7 @@
     "options": [
      "Publicly or solemnly declaratory.",
      "Wet; moist; marshy.",
-     "Resembling, or used.",
+     "Resembling, or used as, a stela; columnar.",
      "Smoky; reeky; hence, begrimed with dirt."
     ],
     "answer": 3,
@@ -22620,7 +22620,7 @@
   "2027-10-23": {
    "quote": {
     "text": "Every part of me then will be reduced by change into some part of the universe, and that again will change into another part of the universe, and so on forever.",
-    "credit": "Marcus Aurelius",
+    "credit": "Marcus Aurelius, translated by George Long",
     "id": "Q75117"
    },
    "verse": {
@@ -23231,7 +23231,7 @@
   "2027-10-31": {
    "quote": {
     "text": "Beauty, youth, virtue, every day, Death steals so ruthlessly away.",
-    "credit": "Jean de La Fontaine",
+    "credit": "Jean de La Fontaine, translated by Walter Thornbury",
     "id": "Q767787"
    },
    "verse": {
@@ -23242,7 +23242,7 @@
    "missing": {
     "before": "Beauty, youth, virtue, every day, Death steals so ",
     "after": " away.",
-    "credit": "Jean de La Fontaine",
+    "credit": "Jean de La Fontaine, translated by Walter Thornbury",
     "options": [
      "consciously",
      "ruthlessly",
@@ -23542,9 +23542,9 @@
   },
   "2027-11-04": {
    "quote": {
-    "text": "The bliss of lovers is so unstable, that in every case lovers have more woes than the moon has changes.",
-    "credit": "Geoffrey Chaucer",
-    "id": "Q769170"
+    "text": "We are growing old; but this is between ourselves: the world knows nothing of the matter.",
+    "credit": "William Cowper",
+    "id": "Q792430"
    },
    "verse": {
     "text": "I love the LORD, because he listens to my voice, and my cries for mercy.",
@@ -23552,17 +23552,17 @@
     "id": "Q255821"
    },
    "missing": {
-    "before": "The bliss of lovers is so ",
-    "after": ", that in every case lovers have more woes than the moon has changes.",
-    "credit": "Geoffrey Chaucer",
+    "before": "We are growing old; but this is between ourselves: the world knows nothing of the ",
+    "after": ".",
+    "credit": "William Cowper",
     "options": [
-     "unstable",
-     "navigable",
-     "inviolable",
-     "inimitable"
+     "butter",
+     "ladder",
+     "hammer",
+     "matter"
     ],
-    "answer": 0,
-    "id": "Q769170"
+    "answer": 3,
+    "id": "Q792430"
    },
    "word": {
     "word": "raddock",
@@ -23699,7 +23699,7 @@
   "2027-11-06": {
    "quote": {
     "text": "One may dream a harmonious world, but how far the real world will leave it behind!",
-    "credit": "Henri Poincare",
+    "credit": "Henri Poincaré, translated by George Bruce Halsted",
     "id": "Q86417"
    },
    "verse": {
@@ -23710,7 +23710,7 @@
    "missing": {
     "before": "One may dream a ",
     "after": " world, but how far the real world will leave it behind!",
-    "credit": "Henri Poincare",
+    "credit": "Henri Poincaré, translated by George Bruce Halsted",
     "options": [
      "harmonious",
      "infamous",
@@ -23933,7 +23933,7 @@
   "2027-11-09": {
    "quote": {
     "text": "Ev'n time, that changes all, yet changes us in vain: The body, not the mind; nor can control Th' immortal vigour, or abate the soul.",
-    "credit": "Virgil",
+    "credit": "Virgil, translated by John Dryden",
     "id": "Q10357"
    },
    "verse": {
@@ -23944,7 +23944,7 @@
    "missing": {
     "before": "Ev'n time, that changes all, yet changes us in vain: The body, not the mind; nor can control Th' immortal vigour, or ",
     "after": " the soul.",
-    "credit": "Virgil",
+    "credit": "Virgil, translated by John Dryden",
     "options": [
      "comport",
      "accost",
@@ -24323,7 +24323,7 @@
   "2027-11-14": {
    "quote": {
     "text": "When a man grows old, has attempted much, and finds that the world cannot be made to move according to his will, he must needs grow weary of it at last.",
-    "credit": "Johann Wolfgang von Goethe",
+    "credit": "Johann Wolfgang von Goethe, translated by Anna Swanwick",
     "id": "Q55626"
    },
    "verse": {
@@ -24508,7 +24508,7 @@
      "Rebellowing; resounding loudly.",
      "Out of one's senses; distracted; mad.",
      "Rounded; arched.",
-     "Resembling, or used."
+     "Resembling, or used as, a stela; columnar."
     ],
     "answer": 2,
     "source": "webster"
@@ -24868,9 +24868,9 @@
   },
   "2027-11-21": {
    "quote": {
-    "text": "Beauty is rare in all nature's works, and in all works of art.",
-    "credit": "Voltaire",
-    "id": "Q95895"
+    "text": "You can give the truth only by giving the whole truth.",
+    "credit": "Thomas De Quincey",
+    "id": "Q542778"
    },
    "verse": {
     "text": "I will give thanks to the LORD with my whole heart. I will tell of all your marvelous works.",
@@ -25181,7 +25181,7 @@
   "2027-11-25": {
    "quote": {
     "text": "It is the privilege of old age alone to delight in memories, and always to find fresh pleasure in the contemplation of woods and fields.",
-    "credit": "Eugene-Emmanuel Viollet-le-Duc",
+    "credit": "Eugène-Emmanuel Viollet-le-Duc, translated by Benjamin Bucknall",
     "id": "Q1061817"
    },
    "verse": {
@@ -25192,7 +25192,7 @@
    "missing": {
     "before": "It is the privilege of old age alone to delight in ",
     "after": ", and always to find fresh pleasure in the contemplation of woods and fields.",
-    "credit": "Eugene-Emmanuel Viollet-le-Duc",
+    "credit": "Eugène-Emmanuel Viollet-le-Duc, translated by Benjamin Bucknall",
     "options": [
      "differs",
      "carries",
@@ -25414,9 +25414,9 @@
   },
   "2027-11-28": {
    "quote": {
-    "text": "All the women appeared to be in their natural element; and all the men appeared to be out of it.",
-    "credit": "Wilkie Collins",
-    "id": "Q44714"
+    "text": "A man's worst difficulties begin when he is able to do as he likes.",
+    "credit": "Thomas Henry Huxley",
+    "id": "Q86047"
    },
    "verse": {
     "text": "The wicked flee when no one pursues; but the righteous are as bold as a lion.",
@@ -27340,7 +27340,7 @@
     "definition": "Arabia; the land of the Arabs.",
     "options": [
      "Craftiness; astuteness.",
-     "A peculiar strong soup or broth, made in.",
+     "A peculiar strong soup or broth, made in Scotland.",
      "Arabia; the land of the Arabs.",
      "A bleacher of linen; a whitener; a whitster."
     ],
@@ -27468,9 +27468,9 @@
   },
   "2027-12-25": {
    "quote": {
-    "text": "Outside, the keen, Christmas stars shone coldly, and the world lay white in its chill winding sheet of snow.",
-    "credit": "May Agnes Fleming",
-    "id": "Q801006"
+    "text": "I heard the bells on Christmas Day Their old, familiar carols play, And wild and sweet The words repeat Of peace on earth, good-will to men!",
+    "credit": "Henry Wadsworth Longfellow",
+    "id": "Q106658"
    },
    "verse": {
     "text": "\"Glory to God in the highest, on earth peace, good will toward men.\"",
@@ -27478,17 +27478,17 @@
     "id": "Q255373"
    },
    "missing": {
-    "before": "Outside, the keen, Christmas stars shone ",
-    "after": ", and the world lay white in its chill winding sheet of snow.",
-    "credit": "May Agnes Fleming",
+    "before": "I heard the bells on Christmas Day Their old, familiar ",
+    "after": " play, And wild and sweet The words repeat Of peace on earth, good-will to men!",
+    "credit": "Henry Wadsworth Longfellow",
     "options": [
-     "coldly",
-     "firstly",
-     "haply",
-     "tacitly"
+     "carols",
+     "anchors",
+     "onions",
+     "lanterns"
     ],
     "answer": 0,
-    "id": "Q801006"
+    "id": "Q106658"
    },
    "word": {
     "word": "lorimer",
@@ -27702,9 +27702,9 @@
   },
   "2027-12-28": {
    "quote": {
-    "text": "In suffering and in enjoyment the soul renders itself a strict account of all it experiences and convinces itself that such things must be.",
-    "credit": "Mikhail Iurevich Lermontov",
-    "id": "Q28120"
+    "text": "A man's troubles are always half disposed of, when he finds endurance his only remedy.",
+    "credit": "Frederick Douglass",
+    "id": "Q9806"
    },
    "verse": {
     "text": "The LORD is on my side. I will not be afraid. What can man do to me?",
@@ -27712,17 +27712,17 @@
     "id": "Q255824"
    },
    "missing": {
-    "before": "In suffering and in enjoyment the soul renders itself a strict account of all it experiences and ",
-    "after": " itself that such things must be.",
-    "credit": "Mikhail Iurevich Lermontov",
+    "before": "A man's troubles are always half disposed of, when he finds endurance his only ",
+    "after": ".",
+    "credit": "Frederick Douglass",
     "options": [
-     "convinces",
-     "sorceress",
-     "postures",
-     "sheaves"
+     "comedy",
+     "remedy",
+     "parody",
+     "melody"
     ],
-    "answer": 0,
-    "id": "Q28120"
+    "answer": 1,
+    "id": "Q9806"
    },
    "word": {
     "word": "helmwind",

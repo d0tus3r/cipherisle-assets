@@ -10281,7 +10281,7 @@
   "2026-12-27": {
    "quote": {
     "text": "Avarice, however, is usually a very good preservative against falling in love.",
-    "credit": "August Wilhelm von Schlegel",
+    "credit": "August Wilhelm von Schlegel, translated by John Black",
     "id": "Q207041"
    },
    "verse": {
@@ -10292,7 +10292,7 @@
    "missing": {
     "before": "Avarice, however, is usually a very good ",
     "after": " against falling in love.",
-    "credit": "August Wilhelm von Schlegel",
+    "credit": "August Wilhelm von Schlegel, translated by John Black",
     "options": [
      "nominative",
      "consumptive",
@@ -10346,7 +10346,7 @@
   "2026-12-28": {
    "quote": {
     "text": "A man is perhaps ungrateful, but often less chargeable with ingratitude than his benefactor is.",
-    "credit": "Francois de La Rochefoucauld",
+    "credit": "François de La Rochefoucauld, translated by J. W. Willis Bund and J. Hain Friswell",
     "id": "Q2726"
    },
    "verse": {
@@ -10357,7 +10357,7 @@
    "missing": {
     "before": "A man is perhaps ungrateful, but often less chargeable with ingratitude than his ",
     "after": " is.",
-    "credit": "Francois de La Rochefoucauld",
+    "credit": "François de La Rochefoucauld, translated by J. W. Willis Bund and J. Hain Friswell",
     "options": [
      "concourse",
      "tradesmen",
