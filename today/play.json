@@ -1,23 +1,23 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "feeds": {
   "quote": {
    "title": "Quote of the Day",
-   "cipher": "YTSMTM SYV GACLTM IC CNM DTSMIL JT IDT GDMZLIXSL LBZMZI, UDZGD ZL IDT LBZMZI CE SGIZOT NLTENAYTLL, BTMLTOTMSYGT, GDTTMENA VZLGDSMPT CE VNIF, QZYVYTLL SYV ECMJTSMSYGT!",
-   "text": "Nearer and closer to our hearts be the Christmas spirit, which is the spirit of active usefulness, perseverance, cheerful discharge of duty, kindness and forbearance!",
-   "credit": "Charles Dickens",
+   "cipher": "UHE SV OFTH EKRV F CHY PRQEKGFX NM TRCGCHVV FCG UNJH EKFE VKFUU HCGSQH. EKFE RV F DKQRVEOFV KNLH, F DKQRVEOFV YRVK.",
+   "text": "Let us make this a new birthday of kindness and love that shall endure. That is a Christmas hope, a Christmas wish.",
+   "credit": "Cyrus Townsend Brady",
    "hint": [
-    "T",
-    "E"
+    "V",
+    "S"
    ]
   },
   "verse": {
    "title": "Verse of the Day",
-   "cipher": "XBG CYAGA RO SBGE CB UBI CBZPU, RE ZPMRZ'O DRCU, P OPMRBG, FYB RO DYGROC CYA KBGZ.",
-   "text": "For there is born to you today, in David's city, a Savior, who is Christ the Lord.",
-   "credit": "Luke 2:11",
+   "cipher": "\"UPHNJ GH UHA RY GVQ VRUVQFG, HY QINGV SQIZQ, UHHA BRPP GHBINA CQY.\"",
+   "text": "\"Glory to God in the highest, on earth peace, good will toward men.\"",
+   "credit": "Luke 2:14",
    "hint": [
-    "B",
+    "H",
     "O"
    ]
   }
@@ -26,45 +26,45 @@
   {
    "name": "word",
    "title": "Forgotten word of the day",
-   "big": "despisement",
-   "sub": "noun",
+   "big": "effulge",
+   "sub": "verb",
    "prompt": "What does it mean?",
    "options": [
-    "A despising.",
-    "A little horn.",
-    "A crowd; a throng; a concourse.",
-    "Damage; injury; harm."
+    "To scold vociferously; to cry down.",
+    "To restore after hunger or fatigue; to refresh.",
+    "To change in physical properties but not in substance.",
+    "To cause to shine; to radiate; to beam."
    ],
-   "answer": 0,
-   "note": "A despising."
+   "answer": 3,
+   "note": "To cause to shine; to radiate; to beam."
   },
   {
    "name": "fact",
    "title": "Fact of the day",
-   "big": "Who was the 4th President of the United States?",
+   "big": "Frankfort is the capital of which US state?",
    "options": [
-    "James Madison",
-    "James Monroe",
-    "Thomas Jefferson",
-    "John Adams"
+    "Vermont",
+    "Louisiana",
+    "Oklahoma",
+    "Kentucky"
    ],
-   "answer": 0,
-   "note": "James Madison was the 4th President of the United States, taking office in 1809."
+   "answer": 3,
+   "note": "The capital of Kentucky is Frankfort."
   },
   {
    "name": "history",
    "title": "Today in history",
-   "big": "December 24",
-   "sub": "Born on this day: Matthew Arnold, British poet and cultural critic",
+   "big": "December 25",
+   "sub": "Born on this day: Clara Barton, American Civil War nurse",
    "prompt": "What year was it?",
    "options": [
-    "1802",
-    "1822",
-    "1837",
-    "1852"
+    "1806",
+    "1816",
+    "1821",
+    "1846"
    ],
-   "answer": 1,
-   "note": "December 24, 1822"
+   "answer": 2,
+   "note": "December 25, 1821"
   }
  ]
 }
