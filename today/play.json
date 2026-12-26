@@ -1,24 +1,24 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "feeds": {
   "quote": {
    "title": "Quote of the Day",
-   "cipher": "UHE SV OFTH EKRV F CHY PRQEKGFX NM TRCGCHVV FCG UNJH EKFE VKFUU HCGSQH. EKFE RV F DKQRVEOFV KNLH, F DKQRVEOFV YRVK.",
-   "text": "Let us make this a new birthday of kindness and love that shall endure. That is a Christmas hope, a Christmas wish.",
-   "credit": "Cyrus Townsend Brady",
+   "cipher": "CJBPTFLL, NTP IJXDNRF, NTP SJTFLHW, NDF CBFLLFP HSOTRL, CXH HSFW LSJXBP CF RXOPFP NTP VJPFDNHFP CW ISNDOHW.",
+   "text": "Boldness, and courage, and honesty, are blessed things, but they should be guided and moderated by charity.",
+   "credit": "George Thomas Stokes",
    "hint": [
-    "V",
-    "S"
+    "F",
+    "E"
    ]
   },
   "verse": {
    "title": "Verse of the Day",
-   "cipher": "\"UPHNJ GH UHA RY GVQ VRUVQFG, HY QINGV SQIZQ, UHHA BRPP GHBINA CQY.\"",
-   "text": "\"Glory to God in the highest, on earth peace, good will toward men.\"",
-   "credit": "Luke 2:14",
+   "cipher": "K ZKRR YKPQ VXLOHD VW SWI, GWE K LN GQLEGIRRS LOB ZWOBQEGIRRS NLBQ. SWIE ZWEHD LEQ ZWOBQEGIR. NS DWIR HOWZD VXLV PQES ZQRR.",
+   "text": "I will give thanks to you, for I am fearfully and wonderfully made. Your works are wonderful. My soul knows that very well.",
+   "credit": "Psalm 139:14",
    "hint": [
-    "H",
-    "O"
+    "R",
+    "L"
    ]
   }
  },
@@ -26,45 +26,45 @@
   {
    "name": "word",
    "title": "Forgotten word of the day",
-   "big": "effulge",
-   "sub": "verb",
+   "big": "imping",
+   "sub": "noun",
    "prompt": "What does it mean?",
    "options": [
-    "To scold vociferously; to cry down.",
-    "To restore after hunger or fatigue; to refresh.",
-    "To change in physical properties but not in substance.",
-    "To cause to shine; to radiate; to beam."
+    "A small lake; a pond.",
+    "A sea bird, the puffin.",
+    "The act or process of grafting or mending.",
+    "The common perch."
    ],
-   "answer": 3,
-   "note": "To cause to shine; to radiate; to beam."
+   "answer": 2,
+   "note": "The act or process of grafting or mending."
   },
   {
    "name": "fact",
    "title": "Fact of the day",
-   "big": "Frankfort is the capital of which US state?",
+   "big": "What is the capital of Finland?",
    "options": [
-    "Vermont",
-    "Louisiana",
-    "Oklahoma",
-    "Kentucky"
+    "Ljubljana",
+    "Skopje",
+    "Helsinki",
+    "Minsk"
    ],
-   "answer": 3,
-   "note": "The capital of Kentucky is Frankfort."
+   "answer": 2,
+   "note": "The capital of Finland is Helsinki."
   },
   {
    "name": "history",
    "title": "Today in history",
-   "big": "December 25",
-   "sub": "Born on this day: Clara Barton, American Civil War nurse",
+   "big": "December 26",
+   "sub": "Born on this day: Charles Babbage, English mathematician, philosopher, and engineer",
    "prompt": "What year was it?",
    "options": [
-    "1806",
-    "1816",
-    "1821",
-    "1846"
+    "1771",
+    "1791",
+    "1796",
+    "1801"
    ],
-   "answer": 2,
-   "note": "December 25, 1821"
+   "answer": 1,
+   "note": "December 26, 1791"
   }
  ]
 }

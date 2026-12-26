@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-27",
+ "feeds": {
+  "quote": {
+   "title": "Quote of the Day",
+   "cipher": "MTMNVUA, IGDATAN, VP BPBMKKF M TANF XGGZ JNAPANTMRVTA MXMVLPR YMKKVLX VL KGTA.",
+   "text": "Avarice, however, is usually a very good preservative against falling in love.",
+   "credit": "August Wilhelm von Schlegel, translated by John Black",
+   "hint": [
+    "A",
+    "E"
+   ]
+  },
+  "verse": {
+   "title": "Verse of the Day",
+   "cipher": "FBZP EBA, REY QPS'N HPRNBE SBVPSKPH, NRCN SKP QBHY: SKBLVK CBLH NWEN RHP RN NFRHQPS, SKPC NKRQQ DP RN AKWSP RN NEBA. SKBLVK SKPC RHP HPY QWTP FHWZNBE, SKPC NKRQQ DP RN ABBQ.",
+   "text": "Come now, and let's reason together, says the LORD: Though your sins are as scarlet, they shall be as white as snow. Though they are red like crimson, they shall be as wool.",
+   "credit": "Isaiah 1:18",
+   "hint": [
+    "P",
+    "E"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "name": "word",
+   "title": "Forgotten word of the day",
+   "big": "repasture",
+   "sub": "noun",
+   "prompt": "What does it mean?",
+   "options": [
+    "A foreboding; an omen.",
+    "Food; entertainment.",
+    "A secret enemy.",
+    "A shoemaker's awl."
+   ],
+   "answer": 1,
+   "note": "Food; entertainment."
+  },
+  {
+   "name": "fact",
+   "title": "Fact of the day",
+   "big": "What year was A Bar at the Folies-Bergere painted?",
+   "options": [
+    "1874",
+    "1883",
+    "1882",
+    "1885"
+   ],
+   "answer": 2,
+   "note": "A Bar at the Folies-Bergere was painted by Edouard Manet in 1882."
+  },
+  {
+   "name": "history",
+   "title": "Today in history",
+   "big": "December 27",
+   "sub": "Born on this day: Louis Pasteur, French chemist and microbiologist",
+   "prompt": "What year was it?",
+   "options": [
+    "1792",
+    "1812",
+    "1822",
+    "1842"
+   ],
+   "answer": 2,
+   "note": "December 27, 1822"
+  }
+ ]
+}
