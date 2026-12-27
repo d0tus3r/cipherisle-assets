@@ -1,24 +1,24 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "feeds": {
   "quote": {
    "title": "Quote of the Day",
-   "cipher": "CJBPTFLL, NTP IJXDNRF, NTP SJTFLHW, NDF CBFLLFP HSOTRL, CXH HSFW LSJXBP CF RXOPFP NTP VJPFDNHFP CW ISNDOHW.",
-   "text": "Boldness, and courage, and honesty, are blessed things, but they should be guided and moderated by charity.",
-   "credit": "George Thomas Stokes",
+   "cipher": "MTMNVUA, IGDATAN, VP BPBMKKF M TANF XGGZ JNAPANTMRVTA MXMVLPR YMKKVLX VL KGTA.",
+   "text": "Avarice, however, is usually a very good preservative against falling in love.",
+   "credit": "August Wilhelm von Schlegel, translated by John Black",
    "hint": [
-    "F",
-    "E"
+    "M",
+    "A"
    ]
   },
   "verse": {
    "title": "Verse of the Day",
-   "cipher": "K ZKRR YKPQ VXLOHD VW SWI, GWE K LN GQLEGIRRS LOB ZWOBQEGIRRS NLBQ. SWIE ZWEHD LEQ ZWOBQEGIR. NS DWIR HOWZD VXLV PQES ZQRR.",
-   "text": "I will give thanks to you, for I am fearfully and wonderfully made. Your works are wonderful. My soul knows that very well.",
-   "credit": "Psalm 139:14",
+   "cipher": "FBZP EBA, REY QPS'N HPRNBE SBVPSKPH, NRCN SKP QBHY: SKBLVK CBLH NWEN RHP RN NFRHQPS, SKPC NKRQQ DP RN AKWSP RN NEBA. SKBLVK SKPC RHP HPY QWTP FHWZNBE, SKPC NKRQQ DP RN ABBQ.",
+   "text": "Come now, and let's reason together, says the LORD: Though your sins are as scarlet, they shall be as white as snow. Though they are red like crimson, they shall be as wool.",
+   "credit": "Isaiah 1:18",
    "hint": [
-    "R",
-    "L"
+    "P",
+    "E"
    ]
   }
  },
@@ -26,45 +26,45 @@
   {
    "name": "word",
    "title": "Forgotten word of the day",
-   "big": "imping",
+   "big": "repasture",
    "sub": "noun",
    "prompt": "What does it mean?",
    "options": [
-    "A small lake; a pond.",
-    "A sea bird, the puffin.",
-    "The act or process of grafting or mending.",
-    "The common perch."
+    "A foreboding; an omen.",
+    "Food; entertainment.",
+    "A secret enemy.",
+    "A shoemaker's awl."
    ],
-   "answer": 2,
-   "note": "The act or process of grafting or mending."
+   "answer": 1,
+   "note": "Food; entertainment."
   },
   {
    "name": "fact",
    "title": "Fact of the day",
-   "big": "What is the capital of Finland?",
+   "big": "What year was A Bar at the Folies-Bergere painted?",
    "options": [
-    "Ljubljana",
-    "Skopje",
-    "Helsinki",
-    "Minsk"
+    "1874",
+    "1883",
+    "1882",
+    "1885"
    ],
    "answer": 2,
-   "note": "The capital of Finland is Helsinki."
+   "note": "A Bar at the Folies-Bergere was painted by Edouard Manet in 1882."
   },
   {
    "name": "history",
    "title": "Today in history",
-   "big": "December 26",
-   "sub": "Born on this day: Charles Babbage, English mathematician, philosopher, and engineer",
+   "big": "December 27",
+   "sub": "Born on this day: Louis Pasteur, French chemist and microbiologist",
    "prompt": "What year was it?",
    "options": [
-    "1771",
-    "1791",
-    "1796",
-    "1801"
+    "1792",
+    "1812",
+    "1822",
+    "1842"
    ],
-   "answer": 1,
-   "note": "December 26, 1791"
+   "answer": 2,
+   "note": "December 27, 1822"
   }
  ]
 }
