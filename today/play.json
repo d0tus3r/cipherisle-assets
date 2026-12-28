@@ -1,23 +1,23 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "feeds": {
   "quote": {
    "title": "Quote of the Day",
-   "cipher": "MTMNVUA, IGDATAN, VP BPBMKKF M TANF XGGZ JNAPANTMRVTA MXMVLPR YMKKVLX VL KGTA.",
-   "text": "Avarice, however, is usually a very good preservative against falling in love.",
-   "credit": "August Wilhelm von Schlegel, translated by John Black",
+   "cipher": "F HFV GZ USCEFUZ IVMCFASRIP, YIA LRASV PSZZ BEFCMSFYPS OGAE GVMCFAGAIQS AEFV EGZ YSVSRFBALC GZ.",
+   "text": "A man is perhaps ungrateful, but often less chargeable with ingratitude than his benefactor is.",
+   "credit": "François de La Rochefoucauld, translated by J. W. Willis Bund and J. Hain Friswell",
    "hint": [
-    "A",
-    "E"
+    "F",
+    "A"
    ]
   },
   "verse": {
    "title": "Verse of the Day",
-   "cipher": "FBZP EBA, REY QPS'N HPRNBE SBVPSKPH, NRCN SKP QBHY: SKBLVK CBLH NWEN RHP RN NFRHQPS, SKPC NKRQQ DP RN AKWSP RN NEBA. SKBLVK SKPC RHP HPY QWTP FHWZNBE, SKPC NKRQQ DP RN ABBQ.",
-   "text": "Come now, and let's reason together, says the LORD: Though your sins are as scarlet, they shall be as white as snow. Though they are red like crimson, they shall be as wool.",
-   "credit": "Isaiah 1:18",
+   "cipher": "LJVWV UP OB BOV NP JBCI NP LJV CBWX, SBW LJVWV UP OB BOV GVPUXVP IBT, OBW UP LJVWV NOI WBYD CUDV BTW HBX.",
+   "text": "There is no one as holy as the LORD, for there is no one besides you, nor is there any rock like our God.",
+   "credit": "1 Samuel 2:2",
    "hint": [
-    "P",
+    "V",
     "E"
    ]
   }
@@ -26,45 +26,45 @@
   {
    "name": "word",
    "title": "Forgotten word of the day",
-   "big": "repasture",
-   "sub": "noun",
+   "big": "pectize",
+   "sub": "verb",
    "prompt": "What does it mean?",
    "options": [
-    "A foreboding; an omen.",
-    "Food; entertainment.",
-    "A secret enemy.",
-    "A shoemaker's awl."
+    "To be in pain or sorrow.",
+    "To kiss closely.",
+    "To figure or variegate.",
+    "To congeal; to change into a gelatinous mass."
    ],
-   "answer": 1,
-   "note": "Food; entertainment."
+   "answer": 3,
+   "note": "To congeal; to change into a gelatinous mass."
   },
   {
    "name": "fact",
    "title": "Fact of the day",
-   "big": "What year was A Bar at the Folies-Bergere painted?",
+   "big": "In what year did the Battle of Bosworth Field take place?",
    "options": [
-    "1874",
-    "1883",
-    "1882",
-    "1885"
+    "1585",
+    "1485",
+    "1505",
+    "1435"
    ],
-   "answer": 2,
-   "note": "A Bar at the Folies-Bergere was painted by Edouard Manet in 1882."
+   "answer": 1,
+   "note": "The Battle of Bosworth Field took place in 1485."
   },
   {
    "name": "history",
    "title": "Today in history",
-   "big": "December 27",
-   "sub": "Born on this day: Louis Pasteur, French chemist and microbiologist",
+   "big": "December 28",
+   "sub": "Born on this day: Woodrow Wilson, 28th President of the United States",
    "prompt": "What year was it?",
    "options": [
-    "1792",
-    "1812",
-    "1822",
-    "1842"
+    "1831",
+    "1856",
+    "1866",
+    "1881"
    ],
-   "answer": 2,
-   "note": "December 27, 1822"
+   "answer": 1,
+   "note": "December 28, 1856"
   }
  ]
 }
