@@ -1,23 +1,23 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "feeds": {
   "quote": {
    "title": "Quote of the Day",
-   "cipher": "F HFV GZ USCEFUZ IVMCFASRIP, YIA LRASV PSZZ BEFCMSFYPS OGAE GVMCFAGAIQS AEFV EGZ YSVSRFBALC GZ.",
-   "text": "A man is perhaps ungrateful, but often less chargeable with ingratitude than his benefactor is.",
-   "credit": "François de La Rochefoucauld, translated by J. W. Willis Bund and J. Hain Friswell",
+   "cipher": "CR VGCNCQO ACINCYR RCRX VYYPQ YWN YA NXR OJBX OXFS WT FYBX JRS DJGGCJZX JQ NOX VX-JFF JRS XRS-JFF YA FCAX.",
+   "text": "In British fiction nine books out of ten have held up love and marriage as the be-all and end-all of life.",
+   "credit": "Arthur Conan Doyle",
    "hint": [
-    "S",
+    "X",
     "E"
    ]
   },
   "verse": {
    "title": "Verse of the Day",
-   "cipher": "LJVWV UP OB BOV NP JBCI NP LJV CBWX, SBW LJVWV UP OB BOV GVPUXVP IBT, OBW UP LJVWV NOI WBYD CUDV BTW HBX.",
-   "text": "There is no one as holy as the LORD, for there is no one besides you, nor is there any rock like our God.",
-   "credit": "1 Samuel 2:2",
+   "cipher": "MWNY WN TKLS MC MWNJ, \"BC HCPZ EKH. NKM MWN QKM, SZLYA MWN TENNM, KYS TNYS XCZMLCYT MC WLJ QCZ EWCJ YCMWLYB LT XZNXKZNS, QCZ MCSKH LT WCVH MC CPZ VCZS. SCY'M IN BZLNUNS, QCZ MWN DCH CQ MWN VCZS LT HCPZ TMZNYBMW.\"",
+   "text": "Then he said to them, \"Go your way. Eat the fat, drink the sweet, and send portions to him for whom nothing is prepared, for today is holy to our Lord. Don't be grieved, for the joy of the LORD is your strength.\"",
+   "credit": "Nehemiah 8:10",
    "hint": [
-    "B",
+    "C",
     "O"
    ]
   }
@@ -26,45 +26,45 @@
   {
    "name": "word",
    "title": "Forgotten word of the day",
-   "big": "pectize",
-   "sub": "verb",
+   "big": "dumbledor",
+   "sub": "noun",
    "prompt": "What does it mean?",
    "options": [
-    "To be in pain or sorrow.",
-    "To kiss closely.",
-    "To figure or variegate.",
-    "To congeal; to change into a gelatinous mass."
+    "A bumblebee; also, a cockchafer.",
+    "Agreement; reconcilement.",
+    "Frivolous or sophistical objection.",
+    "An obtaining or acquiring."
    ],
-   "answer": 3,
-   "note": "To congeal; to change into a gelatinous mass."
+   "answer": 0,
+   "note": "A bumblebee; also, a cockchafer."
   },
   {
    "name": "fact",
    "title": "Fact of the day",
-   "big": "In what year did the Battle of Bosworth Field take place?",
+   "big": "Which element has the chemical symbol Rn?",
    "options": [
-    "1585",
-    "1485",
-    "1505",
-    "1435"
+    "radon",
+    "polonium",
+    "astatine",
+    "thallium"
    ],
-   "answer": 1,
-   "note": "The Battle of Bosworth Field took place in 1485."
+   "answer": 0,
+   "note": "The chemical symbol for radon is Rn, and its atomic number is 86."
   },
   {
    "name": "history",
    "title": "Today in history",
-   "big": "December 28",
-   "sub": "Born on this day: Woodrow Wilson, 28th President of the United States",
+   "big": "December 29",
+   "sub": "Born on this day: Andrew Johnson, President of the United States from 1865 to 1869",
    "prompt": "What year was it?",
    "options": [
-    "1831",
-    "1856",
-    "1866",
-    "1881"
+    "1793",
+    "1798",
+    "1808",
+    "1813"
    ],
-   "answer": 1,
-   "note": "December 28, 1856"
+   "answer": 2,
+   "note": "December 29, 1808"
   }
  ]
 }
