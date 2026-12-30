@@ -1,23 +1,23 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "feeds": {
   "quote": {
    "title": "Quote of the Day",
-   "cipher": "CR VGCNCQO ACINCYR RCRX VYYPQ YWN YA NXR OJBX OXFS WT FYBX JRS DJGGCJZX JQ NOX VX-JFF JRS XRS-JFF YA FCAX.",
-   "text": "In British fiction nine books out of ten have held up love and marriage as the be-all and end-all of life.",
-   "credit": "Arthur Conan Doyle",
+   "cipher": "WKUUBRD BR UNZQ BF RNY KULKPF WKUUBRD BR YSQ QVTGKEQF NW ANVQFYBE WQUBEBYP.",
+   "text": "Falling in love is not always falling in the embraces of domestic felicity.",
+   "credit": "Samuel Philips",
    "hint": [
-    "X",
-    "E"
+    "B",
+    "I"
    ]
   },
   "verse": {
    "title": "Verse of the Day",
-   "cipher": "MWNY WN TKLS MC MWNJ, \"BC HCPZ EKH. NKM MWN QKM, SZLYA MWN TENNM, KYS TNYS XCZMLCYT MC WLJ QCZ EWCJ YCMWLYB LT XZNXKZNS, QCZ MCSKH LT WCVH MC CPZ VCZS. SCY'M IN BZLNUNS, QCZ MWN DCH CQ MWN VCZS LT HCPZ TMZNYBMW.\"",
-   "text": "Then he said to them, \"Go your way. Eat the fat, drink the sweet, and send portions to him for whom nothing is prepared, for today is holy to our Lord. Don't be grieved, for the joy of the LORD is your strength.\"",
-   "credit": "Nehemiah 8:10",
+   "cipher": "KSJYJGXYJ LXB'K CJ UBWZXPQ GXY KXDXYYXN, GXY KXDXYYXN NZAA CJ UBWZXPQ GXY ZKQJAG. JUFS LUR'Q XNB JHZA ZQ QPGGZFZJBK.",
+   "text": "Therefore don't be anxious for tomorrow, for tomorrow will be anxious for itself. Each day's own evil is sufficient.",
+   "credit": "Matthew 6:34",
    "hint": [
-    "C",
+    "X",
     "O"
    ]
   }
@@ -26,45 +26,45 @@
   {
    "name": "word",
    "title": "Forgotten word of the day",
-   "big": "dumbledor",
-   "sub": "noun",
+   "big": "bruckeled",
+   "sub": "adjective",
    "prompt": "What does it mean?",
    "options": [
-    "A bumblebee; also, a cockchafer.",
-    "Agreement; reconcilement.",
-    "Frivolous or sophistical objection.",
-    "An obtaining or acquiring."
+    "Ghastly; preternatural.",
+    "Wet and dirty; begrimed.",
+    "Not doubtful; evident; certain.",
+    "Capable of being sold; marketable."
    ],
-   "answer": 0,
-   "note": "A bumblebee; also, a cockchafer."
+   "answer": 1,
+   "note": "Wet and dirty; begrimed."
   },
   {
    "name": "fact",
    "title": "Fact of the day",
-   "big": "Which element has the chemical symbol Rn?",
+   "big": "Andrew Johnson was which President of the United States?",
    "options": [
-    "radon",
-    "polonium",
-    "astatine",
-    "thallium"
+    "23rd",
+    "19th",
+    "17th",
+    "18th"
    ],
-   "answer": 0,
-   "note": "The chemical symbol for radon is Rn, and its atomic number is 86."
+   "answer": 2,
+   "note": "Andrew Johnson was the 17th President of the United States, taking office in 1865."
   },
   {
    "name": "history",
    "title": "Today in history",
-   "big": "December 29",
-   "sub": "Born on this day: Andrew Johnson, President of the United States from 1865 to 1869",
+   "big": "December 30",
+   "sub": "Born on this day: Stephen Leacock, Canadian writer and economist",
    "prompt": "What year was it?",
    "options": [
-    "1793",
-    "1798",
-    "1808",
-    "1813"
+    "1864",
+    "1869",
+    "1874",
+    "1879"
    ],
-   "answer": 2,
-   "note": "December 29, 1808"
+   "answer": 1,
+   "note": "December 30, 1869"
   }
  ]
 }

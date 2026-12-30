@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-31",
+ "feeds": {
+  "quote": {
+   "title": "Quote of the Day",
+   "cipher": "XK EMY WSRC S ZDSJC XB OXKC, XD XZ AMIDW UOSEXBF DWC FSLC KMI SOO DWCIC XZ XB XD.",
+   "text": "If you have a stake in life, it is worth playing the game for all there is in it.",
+   "credit": "Walter Camp",
+   "hint": [
+    "X",
+    "I"
+   ]
+  },
+  "verse": {
+   "title": "Verse of the Day",
+   "cipher": "KYNT NT KYV VSM QH KYV OLKKVZ. LPP YLT JVVS YVLZM. HVLZ AQM LSM WVVR YNT UQOOLSMOVSKT; HQZ KYNT NT KYV XYQPV MBKE QH OLS.",
+   "text": "This is the end of the matter. All has been heard. Fear God and keep his commandments; for this is the whole duty of man.",
+   "credit": "Ecclesiastes 12:13",
+   "hint": [
+    "V",
+    "E"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "name": "word",
+   "title": "Forgotten word of the day",
+   "big": "plasmatic",
+   "sub": "adjective",
+   "prompt": "What does it mean?",
+   "options": [
+    "Forming; shaping; molding.",
+    "Firmly placed or fixed.",
+    "Coming before others, or before the usual time; early.",
+    "Crabbed; peevish."
+   ],
+   "answer": 0,
+   "note": "Forming; shaping; molding."
+  },
+  {
+   "name": "fact",
+   "title": "Fact of the day",
+   "big": "What is the capital of New Hampshire?",
+   "options": [
+    "Concord",
+    "Little Rock",
+    "Montpelier",
+    "Charleston"
+   ],
+   "answer": 0,
+   "note": "The capital of New Hampshire is Concord."
+  },
+  {
+   "name": "history",
+   "title": "Today in history",
+   "big": "December 31",
+   "sub": "Born on this day: Henri Matisse, French painter",
+   "prompt": "What year was it?",
+   "options": [
+    "1849",
+    "1859",
+    "1869",
+    "1884"
+   ],
+   "answer": 2,
+   "note": "December 31, 1869"
+  }
+ ]
+}
