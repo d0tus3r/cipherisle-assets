@@ -1,24 +1,24 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "feeds": {
   "quote": {
    "title": "Quote of the Day",
-   "cipher": "WKUUBRD BR UNZQ BF RNY KULKPF WKUUBRD BR YSQ QVTGKEQF NW ANVQFYBE WQUBEBYP.",
-   "text": "Falling in love is not always falling in the embraces of domestic felicity.",
-   "credit": "Samuel Philips",
+   "cipher": "XK EMY WSRC S ZDSJC XB OXKC, XD XZ AMIDW UOSEXBF DWC FSLC KMI SOO DWCIC XZ XB XD.",
+   "text": "If you have a stake in life, it is worth playing the game for all there is in it.",
+   "credit": "Walter Camp",
    "hint": [
-    "B",
+    "X",
     "I"
    ]
   },
   "verse": {
    "title": "Verse of the Day",
-   "cipher": "KSJYJGXYJ LXB'K CJ UBWZXPQ GXY KXDXYYXN, GXY KXDXYYXN NZAA CJ UBWZXPQ GXY ZKQJAG. JUFS LUR'Q XNB JHZA ZQ QPGGZFZJBK.",
-   "text": "Therefore don't be anxious for tomorrow, for tomorrow will be anxious for itself. Each day's own evil is sufficient.",
-   "credit": "Matthew 6:34",
+   "cipher": "KYNT NT KYV VSM QH KYV OLKKVZ. LPP YLT JVVS YVLZM. HVLZ AQM LSM WVVR YNT UQOOLSMOVSKT; HQZ KYNT NT KYV XYQPV MBKE QH OLS.",
+   "text": "This is the end of the matter. All has been heard. Fear God and keep his commandments; for this is the whole duty of man.",
+   "credit": "Ecclesiastes 12:13",
    "hint": [
-    "X",
-    "O"
+    "V",
+    "E"
    ]
   }
  },
@@ -26,45 +26,45 @@
   {
    "name": "word",
    "title": "Forgotten word of the day",
-   "big": "bruckeled",
+   "big": "plasmatic",
    "sub": "adjective",
    "prompt": "What does it mean?",
    "options": [
-    "Ghastly; preternatural.",
-    "Wet and dirty; begrimed.",
-    "Not doubtful; evident; certain.",
-    "Capable of being sold; marketable."
+    "Forming; shaping; molding.",
+    "Firmly placed or fixed.",
+    "Coming before others, or before the usual time; early.",
+    "Crabbed; peevish."
    ],
-   "answer": 1,
-   "note": "Wet and dirty; begrimed."
+   "answer": 0,
+   "note": "Forming; shaping; molding."
   },
   {
    "name": "fact",
    "title": "Fact of the day",
-   "big": "Andrew Johnson was which President of the United States?",
+   "big": "What is the capital of New Hampshire?",
    "options": [
-    "23rd",
-    "19th",
-    "17th",
-    "18th"
+    "Concord",
+    "Little Rock",
+    "Montpelier",
+    "Charleston"
    ],
-   "answer": 2,
-   "note": "Andrew Johnson was the 17th President of the United States, taking office in 1865."
+   "answer": 0,
+   "note": "The capital of New Hampshire is Concord."
   },
   {
    "name": "history",
    "title": "Today in history",
-   "big": "December 30",
-   "sub": "Born on this day: Stephen Leacock, Canadian writer and economist",
+   "big": "December 31",
+   "sub": "Born on this day: Henri Matisse, French painter",
    "prompt": "What year was it?",
    "options": [
-    "1864",
+    "1849",
+    "1859",
     "1869",
-    "1874",
-    "1879"
+    "1884"
    ],
-   "answer": 1,
-   "note": "December 30, 1869"
+   "answer": 2,
+   "note": "December 31, 1869"
   }
  ]
 }
