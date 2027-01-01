@@ -1,0 +1,70 @@
+{
+ "date": "2027-01-02",
+ "feeds": {
+  "quote": {
+   "title": "Quote of the Day",
+   "cipher": "KCKAD URZ IRZZPQ JK R IRWQRTZ PB TZOLNQAD, JLQ R URZ PB WFLIS RZO KOLIRQTPZ ZKKO ZPQ AKURTZ R WATCRQK TZ QYK ARZSN CKAD FPZV.",
+   "text": "Every man cannot be a captain of industry, but a man of pluck and education need not remain a private in the ranks very long.",
+   "credit": "Henry Clews",
+   "hint": [
+    "Z",
+    "N"
+   ]
+  },
+  "verse": {
+   "title": "Verse of the Day",
+   "cipher": "SUVL, OQ GXB HUVQOQW MUF ZOSS XBCV HM YUOEB. OQ GXB HUVQOQW O ZOSS SCM HM VBTFBRGR KBAUVB MUF, CQL ZOSS ZCGEX BJNBEGCQGSM.",
+   "text": "LORD, in the morning you will hear my voice. In the morning I will lay my requests before you, and will watch expectantly.",
+   "credit": "Psalm 5:3",
+   "hint": [
+    "B",
+    "E"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "name": "word",
+   "title": "Forgotten word of the day",
+   "big": "plenipotent",
+   "sub": "adjective",
+   "prompt": "What does it mean?",
+   "options": [
+    "Hairy.",
+    "Applicable; also, compliant.",
+    "Merry; cheerful; lively.",
+    "Possessing full power."
+   ],
+   "answer": 3,
+   "note": "Possessing full power."
+  },
+  {
+   "name": "fact",
+   "title": "Fact of the day",
+   "big": "Who painted Venus of Urbino?",
+   "options": [
+    "Pieter Bruegel the Elder",
+    "Andrea Mantegna",
+    "Rembrandt",
+    "Titian"
+   ],
+   "answer": 3,
+   "note": "Venus of Urbino was painted by Titian."
+  },
+  {
+   "name": "history",
+   "title": "Today in history",
+   "big": "January 2",
+   "sub": "Born on this day: Apsley Cherry-Garrard, British explorer",
+   "prompt": "What year was it?",
+   "options": [
+    "1861",
+    "1886",
+    "1901",
+    "1906"
+   ],
+   "answer": 1,
+   "note": "January 2, 1886"
+  }
+ ]
+}

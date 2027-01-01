@@ -1,23 +1,23 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "feeds": {
   "quote": {
    "title": "Quote of the Day",
-   "cipher": "XK EMY WSRC S ZDSJC XB OXKC, XD XZ AMIDW UOSEXBF DWC FSLC KMI SOO DWCIC XZ XB XD.",
-   "text": "If you have a stake in life, it is worth playing the game for all there is in it.",
-   "credit": "Walter Camp",
+   "cipher": "NMUTU XTU FLWLZZLNRAUZ KMLWM ZMBRQA VU GXWUA NBPUNMUT VI NMBZU KMB QBFU.",
+   "text": "There are vicissitudes which should be faced together by those who love.",
+   "credit": "Frank Richard Stockton",
    "hint": [
-    "X",
-    "I"
+    "U",
+    "E"
    ]
   },
   "verse": {
    "title": "Verse of the Day",
-   "cipher": "KYNT NT KYV VSM QH KYV OLKKVZ. LPP YLT JVVS YVLZM. HVLZ AQM LSM WVVR YNT UQOOLSMOVSKT; HQZ KYNT NT KYV XYQPV MBKE QH OLS.",
-   "text": "This is the end of the matter. All has been heard. Fear God and keep his commandments; for this is the whole duty of man.",
-   "credit": "Ecclesiastes 12:13",
+   "cipher": "GBGJVPTG WKGJGQPJG NKP KGYJX WKGXG NPJRX PQ EDTG YTR RPGX WKGE, D NDUU UDCGT KDE WP Y NDXG EYT NKP ZHDUW KDX KPHXG PT WKG JPSC.",
+   "text": "Everyone therefore who hears these words of mine and does them, I will liken him to a wise man who built his house on the rock.",
+   "credit": "Matthew 7:24",
    "hint": [
-    "V",
+    "G",
     "E"
    ]
   }
@@ -26,45 +26,45 @@
   {
    "name": "word",
    "title": "Forgotten word of the day",
-   "big": "plasmatic",
-   "sub": "adjective",
+   "big": "laund",
+   "sub": "noun",
    "prompt": "What does it mean?",
    "options": [
-    "Forming; shaping; molding.",
-    "Firmly placed or fixed.",
-    "Coming before others, or before the usual time; early.",
-    "Crabbed; peevish."
+    "A decoction or infusion.",
+    "Cineration; reduction to ashes.",
+    "A gatherer of cods or peas.",
+    "A plain sprinkled with trees or underbrush; a glade."
    ],
-   "answer": 0,
-   "note": "Forming; shaping; molding."
+   "answer": 3,
+   "note": "A plain sprinkled with trees or underbrush; a glade."
   },
   {
    "name": "fact",
    "title": "Fact of the day",
-   "big": "What is the capital of New Hampshire?",
+   "big": "What is the capital of Belgium?",
    "options": [
-    "Concord",
-    "Little Rock",
-    "Montpelier",
-    "Charleston"
+    "Budapest",
+    "Bucharest",
+    "Brussels",
+    "Minsk"
    ],
-   "answer": 0,
-   "note": "The capital of New Hampshire is Concord."
+   "answer": 2,
+   "note": "The capital of Belgium is Brussels."
   },
   {
    "name": "history",
    "title": "Today in history",
-   "big": "December 31",
-   "sub": "Born on this day: Henri Matisse, French painter",
+   "big": "January 1",
+   "sub": "Born on this day: E. M. Forster, English novelist",
    "prompt": "What year was it?",
    "options": [
     "1849",
-    "1859",
     "1869",
-    "1884"
+    "1879",
+    "1899"
    ],
    "answer": 2,
-   "note": "December 31, 1869"
+   "note": "January 1, 1879"
   }
  ]
 }
