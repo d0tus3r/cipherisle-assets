@@ -677,7 +677,7 @@
     "definition": "A human being fabled to have been changed into a wolf; a werewolf.",
     "options": [
      "A collection of, or a treatise on, maxims, grave sentences, or reflections.",
-     "A form of madness in which the patient conceives himself possessed of devils.",
+     "The time from dusk to dawn.",
      "An evil or mischievous spirit; a playful or malicious elf; a frightful phantom; a gnome.",
      "A human being fabled to have been changed into a wolf; a werewolf."
     ],
@@ -973,11 +973,11 @@
    "word": {
     "word": "penned",
     "pos": "a",
-    "definition": "Winged; having plumes.",
+    "definition": "Winged; having plumes (an old sense).",
     "options": [
      "Delivered; committed in trust.",
      "Obtained by entreaty.",
-     "Winged; having plumes.",
+     "Winged; having plumes (an old sense).",
      "Ugly; offensive; loathsome."
     ],
     "answer": 2,
@@ -1066,7 +1066,7 @@
     "pos": "a",
     "definition": "Secret; hence, lonely; sad; mournful.",
     "options": [
-     "Dismal; gloomy with solitude.",
+     "A somewhat mischievous fairy.",
      "Free from dread; fearless; intrepid; dauntless.",
      "Secret; hence, lonely; sad; mournful.",
      "Formidable; dread."
