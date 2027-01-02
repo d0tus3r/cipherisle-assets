@@ -480,9 +480,9 @@
   },
   "2027-01-07": {
    "quote": {
-    "text": "There is no use trying to hold your own with the world when your pocket is empty.",
-    "credit": "Mrs. Alexander",
-    "id": "Q453427"
+    "text": "All men descend from the same original stock; no one is better born than another, except in so far as his disposition is nobler and better suited for the performance of good actions.",
+    "credit": "Lucius Annaeus Seneca",
+    "id": "Q73900"
    },
    "verse": {
     "text": "The grass withers, the flower fades; but the word of our God stands forever.",
@@ -490,17 +490,17 @@
     "id": "Q255300"
    },
    "missing": {
-    "before": "The grass ",
-    "after": ", the flower fades; but the word of our God stands forever.",
-    "credit": "Isaiah 40:8",
+    "before": "All men ",
+    "after": " from the same original stock; no one is better born than another, except in so far as his disposition is nobler and better suited for the performance of good actions.",
+    "credit": "Lucius Annaeus Seneca",
     "options": [
-     "withers",
-     "borrows",
-     "argues",
-     "whistles"
+     "beheld",
+     "imitate",
+     "descend",
+     "recommend"
     ],
-    "answer": 0,
-    "id": "Q255300"
+    "answer": 2,
+    "id": "Q73900"
    },
    "word": {
     "word": "strawed",
@@ -636,9 +636,9 @@
   },
   "2027-01-09": {
    "quote": {
-    "text": "The greatest lessons that are learned in life come through the failures that are made.",
-    "credit": "Levi H. Dowling",
-    "id": "Q843730"
+    "text": "The man with a new idea is a Crank until the idea succeeds.",
+    "credit": "Mark Twain",
+    "id": "Q108433"
    },
    "verse": {
     "text": "The fear of the LORD is the beginning of wisdom. All those who do his work have a good understanding. His praise endures forever!",
@@ -646,17 +646,17 @@
     "id": "Q255817"
    },
    "missing": {
-    "before": "The greatest lessons that are learned in life come through the ",
-    "after": " that are made.",
-    "credit": "Levi H. Dowling",
+    "before": "The man with a new idea is a Crank until the idea ",
+    "after": ".",
+    "credit": "Mark Twain",
     "options": [
-     "sustains",
-     "failures",
-     "develops",
-     "protects"
+     "sneezes",
+     "succeeds",
+     "whistles",
+     "unravels"
     ],
     "answer": 1,
-    "id": "Q843730"
+    "id": "Q108433"
    },
    "word": {
     "word": "concrescence",
@@ -750,14 +750,14 @@
     "source": "webster"
    },
    "afterdark_word": {
-    "word": "teratogeny",
+    "word": "necromancer",
     "pos": "n",
-    "definition": "The formation of monsters.",
+    "definition": "One who practices necromancy; a sorcerer; a wizard.",
     "options": [
-     "An enchantress.",
-     "Invocation of evil spirits; witchcraft.",
-     "The formation of monsters.",
-     "Dreadful ugliness; horrible repulsiveness."
+     "An abode or a haunt of owls.",
+     "A funeral song; an elegy.",
+     "One who practices necromancy; a sorcerer; a wizard.",
+     "Twilight (of morning or evening); the gloaming."
     ],
     "answer": 2,
     "source": "webster"
@@ -14706,7 +14706,7 @@
      "Someone with a habitually sullen or gloomy expression.",
      "A ghostly appearing figure.",
      "Calling up a spirit or devil.",
-     "A story about mythical or supernatural beings or events."
+     "A story about fairies; told to amuse children."
     ],
     "answer": 0,
     "source": "wordnet"
@@ -27914,7 +27914,7 @@
      "An imaginary monster used to frighten children.",
      "A ghostly double of a living person that haunts its living counterpart.",
      "A panegyrical funeral oration.",
-     "A specter mentioned to frighten children."
+     "A sorcerer or magician."
     ],
     "answer": 0,
     "source": "wordnet"
