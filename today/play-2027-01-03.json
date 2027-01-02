@@ -1,0 +1,70 @@
+{
+ "date": "2027-01-03",
+ "feeds": {
+  "quote": {
+   "title": "Quote of the Day",
+   "cipher": "ESB KABWEBGE EAWKBTR PH ESB UQAZT PG EQ FB XPGLHTBAGEQQT, WHT UB WAB WZZ XPGLHTBAGEQQT.",
+   "text": "The greatest tragedy in the world is to be misunderstood, and we are all misunderstood.",
+   "credit": "Peter McArthur",
+   "hint": [
+    "B",
+    "E"
+   ]
+  },
+  "verse": {
+   "title": "Verse of the Day",
+   "cipher": "HLBTBGKTB VG JURKUB VY VU QLTVYH, LB VY J UBF QTBJHVKU. HLB KZE HLVUMY LJSB DJYYBE JFJR. XBLKZE, JZZ HLVUMY LJSB XBQKPB UBF.",
+   "text": "Therefore if anyone is in Christ, he is a new creation. The old things have passed away. Behold, all things have become new.",
+   "credit": "2 Corinthians 5:17",
+   "hint": [
+    "B",
+    "E"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "name": "word",
+   "title": "Forgotten word of the day",
+   "big": "bawbling",
+   "sub": "adjective",
+   "prompt": "What does it mean?",
+   "options": [
+    "Terrifying; frightful.",
+    "Insignificant; contemptible.",
+    "Bungling; awkward.",
+    "Controversial."
+   ],
+   "answer": 1,
+   "note": "Insignificant; contemptible."
+  },
+  {
+   "name": "fact",
+   "title": "Fact of the day",
+   "big": "In what year did the Battle of Marathon take place?",
+   "options": [
+    "540 BC",
+    "490 BC",
+    "510 BC",
+    "500 BC"
+   ],
+   "answer": 1,
+   "note": "The Battle of Marathon took place in 490 BC."
+  },
+  {
+   "name": "history",
+   "title": "Today in history",
+   "big": "January 3",
+   "sub": "Born on this day: Douglas William Jerrold, English dramatist and writer",
+   "prompt": "What year was it?",
+   "options": [
+    "1788",
+    "1793",
+    "1798",
+    "1803"
+   ],
+   "answer": 3,
+   "note": "January 3, 1803"
+  }
+ ]
+}
