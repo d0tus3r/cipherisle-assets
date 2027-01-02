@@ -480,9 +480,9 @@
   },
   "2027-01-07": {
    "quote": {
-    "text": "All men descend from the same original stock; no one is better born than another, except in so far as his disposition is nobler and better suited for the performance of good actions.",
-    "credit": "Lucius Annaeus Seneca",
-    "id": "Q73900"
+    "text": "The art of friendship is the greatest art in life.",
+    "credit": "James Bryce",
+    "id": "Q603063"
    },
    "verse": {
     "text": "The grass withers, the flower fades; but the word of our God stands forever.",
@@ -490,17 +490,17 @@
     "id": "Q255300"
    },
    "missing": {
-    "before": "All men ",
-    "after": " from the same original stock; no one is better born than another, except in so far as his disposition is nobler and better suited for the performance of good actions.",
-    "credit": "Lucius Annaeus Seneca",
+    "before": "The art of ",
+    "after": " is the greatest art in life.",
+    "credit": "James Bryce",
     "options": [
-     "beheld",
-     "imitate",
-     "descend",
-     "recommend"
+     "plumbing",
+     "arithmetic",
+     "friendship",
+     "umbrellas"
     ],
     "answer": 2,
-    "id": "Q73900"
+    "id": "Q603063"
    },
    "word": {
     "word": "strawed",
